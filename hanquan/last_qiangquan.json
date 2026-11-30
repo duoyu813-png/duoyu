@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-11-30 07:57:51",
+ "generated_at": "2026-11-30 08:11:54",
  "source": "live",
  "bonds": [
   {
@@ -1264,96 +1264,6 @@
    "per_share_allotment": 2.4384
   },
   {
-   "stock_code": "301479",
-   "stock_name": "弘景光电",
-   "bond_name": "弘景光电转债",
-   "industry": "AI/科技",
-   "total_scale": 6.3,
-   "per_share_amount": 12.9,
-   "progress": "交易所受理",
-   "progress_date": "2026-10-15",
-   "registration_date": "2026-10-15",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 42.54,
-   "cb_amount": 12.9,
-   "b_shares": 0.0,
-   "price": 39.2,
-   "change_pct": 12.1,
-   "pb": 3.66,
-   "ma20_price": 42.54,
-   "circ_mv": 3.61,
-   "circ_mv_score_factor": 3.61,
-   "pe": 34.17,
-   "turnover_rate": null,
-   "amount": 6.3,
-   "q1_growth": -26.33,
-   "major_shareholder_ratio": 0.4275,
-   "one_hand_shares": 198,
-   "per_hand_shares": 197.70073968253968,
-   "market": "深",
-   "total_score": 73,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤35.28 | 卖出≥45.08 | 安全垫3.9%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "12.90元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.61亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-26.33%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-10"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=34.17"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.3亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 12.9,
-   "hidden_circulation": 3.61,
-   "total": 73,
-   "issue_amount": 6.3,
-   "safety_pct": 3.9,
-   "per_share_allotment": 5.0582
-  },
-  {
    "stock_code": "301376",
    "stock_name": "致欧科技",
    "bond_name": "致欧科技转债",
@@ -1712,6 +1622,96 @@
    "issue_amount": 8.0,
    "safety_pct": 2.0,
    "per_share_allotment": 5.4737
+  },
+  {
+   "stock_code": "301479",
+   "stock_name": "弘景光电",
+   "bond_name": "弘景光电转债",
+   "industry": "AI/科技",
+   "total_scale": 6.3,
+   "per_share_amount": 12.9,
+   "progress": "交易所受理",
+   "progress_date": "2026-10-15",
+   "registration_date": "2026-10-15",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 42.54,
+   "cb_amount": 12.9,
+   "b_shares": 0.0,
+   "price": 39.2,
+   "change_pct": 12.1,
+   "pb": 3.66,
+   "ma20_price": 42.54,
+   "circ_mv": 3.61,
+   "circ_mv_score_factor": 3.61,
+   "pe": 34.17,
+   "turnover_rate": null,
+   "amount": 6.3,
+   "q1_growth": -26.33,
+   "major_shareholder_ratio": 0.4275,
+   "one_hand_shares": 198,
+   "per_hand_shares": 197.70073968253968,
+   "market": "深",
+   "total_score": 70,
+   "rating": "A",
+   "action": "关注建仓",
+   "action_reason": "高分+交易所通过，等待注册后加仓",
+   "action_price": "买入≤35.28 | 卖出≥45.08 | 安全垫3.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "12.90元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.61亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-26.33%"
+    },
+    "潜伏期扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "2026-10"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=34.17"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.3亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 12.9,
+   "hidden_circulation": 3.61,
+   "total": 70,
+   "issue_amount": 6.3,
+   "safety_pct": 3.9,
+   "per_share_allotment": 5.0582
   },
   {
    "stock_code": "300680",
