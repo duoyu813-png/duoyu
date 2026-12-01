@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-01 07:52:55",
+ "generated_at": "2026-12-01 08:14:56",
  "source": "live",
  "bonds": [
   {
@@ -542,96 +542,6 @@
    "issue_amount": 7.45,
    "safety_pct": 2.9,
    "per_share_allotment": 8.8008
-  },
-  {
-   "stock_code": "301585",
-   "stock_name": "蓝宇股份",
-   "bond_name": "蓝宇股份转债",
-   "industry": "其他",
-   "total_scale": 4.73,
-   "per_share_amount": 18.53,
-   "progress": "交易所受理",
-   "progress_date": "2026-10-16",
-   "registration_date": "2026-10-16",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 24.86,
-   "cb_amount": 18.53,
-   "b_shares": 0.0,
-   "price": 24.54,
-   "change_pct": 3.41,
-   "pb": 2.5,
-   "ma20_price": 24.86,
-   "circ_mv": 3.1,
-   "circ_mv_score_factor": 3.1,
-   "pe": 47.19,
-   "turnover_rate": null,
-   "amount": 4.73,
-   "q1_growth": 2.34,
-   "major_shareholder_ratio": 0.3451,
-   "one_hand_shares": 220,
-   "per_hand_shares": 219.87315010570822,
-   "market": "深",
-   "total_score": 75,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤22.09 | 卖出≥28.22 | 安全垫5.6%",
-   "score_details": {
-    "含权量评分": {
-     "score": 20,
-     "max": 30,
-     "factor": "18.53元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.10亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长2.34%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-10"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=47.19"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交4.7亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 18.53,
-   "hidden_circulation": 3.1,
-   "total": 75,
-   "issue_amount": 4.73,
-   "safety_pct": 5.6,
-   "per_share_allotment": 4.5481
   },
   {
    "stock_code": "001389",
@@ -1262,6 +1172,96 @@
    "issue_amount": 5.14,
    "safety_pct": 1.7,
    "per_share_allotment": 1.2771
+  },
+  {
+   "stock_code": "301585",
+   "stock_name": "蓝宇股份",
+   "bond_name": "蓝宇股份转债",
+   "industry": "其他",
+   "total_scale": 4.73,
+   "per_share_amount": 18.53,
+   "progress": "交易所受理",
+   "progress_date": "2026-10-16",
+   "registration_date": "2026-10-16",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 24.86,
+   "cb_amount": 18.53,
+   "b_shares": 0.0,
+   "price": 24.54,
+   "change_pct": 3.41,
+   "pb": 2.5,
+   "ma20_price": 24.86,
+   "circ_mv": 3.1,
+   "circ_mv_score_factor": 3.1,
+   "pe": 47.19,
+   "turnover_rate": null,
+   "amount": 4.73,
+   "q1_growth": 2.34,
+   "major_shareholder_ratio": 0.3451,
+   "one_hand_shares": 220,
+   "per_hand_shares": 219.87315010570822,
+   "market": "深",
+   "total_score": 72,
+   "rating": "A",
+   "action": "关注建仓",
+   "action_reason": "高分+交易所通过，等待注册后加仓",
+   "action_price": "买入≤22.09 | 卖出≥28.22 | 安全垫5.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 20,
+     "max": 30,
+     "factor": "18.53元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.10亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长2.34%"
+    },
+    "潜伏期扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "2026-10"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=47.19"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交4.7亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 18.53,
+   "hidden_circulation": 3.1,
+   "total": 72,
+   "issue_amount": 4.73,
+   "safety_pct": 5.6,
+   "per_share_allotment": 4.5481
   },
   {
    "stock_code": "300932",
@@ -2524,96 +2524,6 @@
    "per_share_allotment": 1.5505
   },
   {
-   "stock_code": "605020",
-   "stock_name": "永和股份",
-   "bond_name": "永和股份转债",
-   "industry": "其他",
-   "total_scale": 20.5,
-   "per_share_amount": 14.76,
-   "progress": "交易所受理",
-   "progress_date": "2026-08-17",
-   "registration_date": "2026-08-17",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 27.39,
-   "cb_amount": 14.76,
-   "b_shares": 0.0,
-   "price": 27.19,
-   "change_pct": 2.03,
-   "pb": 2.3,
-   "ma20_price": 27.39,
-   "circ_mv": 14.35,
-   "circ_mv_score_factor": 14.35,
-   "pe": 19.42,
-   "turnover_rate": null,
-   "amount": 20.5,
-   "q1_growth": 85.11,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 200,
-   "per_hand_shares": 249.1798648780488,
-   "market": "沪",
-   "total_score": 62,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤24.47 | 卖出≥31.27 | 安全垫5.5%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "14.76元"
-    },
-    "隐形流通量评分": {
-     "score": 8,
-     "max": 40,
-     "factor": "14.35亿"
-    },
-    "业绩评分": {
-     "score": 35,
-     "max": 40,
-     "factor": "Q1增长85.11%"
-    },
-    "潜伏期扣分": {
-     "score": -6,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=19.42"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交20.5亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 14.76,
-   "hidden_circulation": 14.35,
-   "total": 62,
-   "issue_amount": 20.5,
-   "safety_pct": 5.5,
-   "per_share_allotment": 4.0132
-  },
-  {
    "stock_code": "301522",
    "stock_name": "上大股份",
    "bond_name": "上大股份转债",
@@ -3242,6 +3152,96 @@
    "issue_amount": 6.5,
    "safety_pct": 7.8,
    "per_share_allotment": 5.6333
+  },
+  {
+   "stock_code": "605020",
+   "stock_name": "永和股份",
+   "bond_name": "永和股份转债",
+   "industry": "其他",
+   "total_scale": 20.5,
+   "per_share_amount": 14.76,
+   "progress": "交易所受理",
+   "progress_date": "2026-08-17",
+   "registration_date": "2026-08-17",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 27.39,
+   "cb_amount": 14.76,
+   "b_shares": 0.0,
+   "price": 27.19,
+   "change_pct": 2.03,
+   "pb": 2.3,
+   "ma20_price": 27.39,
+   "circ_mv": 14.35,
+   "circ_mv_score_factor": 14.35,
+   "pe": 19.42,
+   "turnover_rate": null,
+   "amount": 20.5,
+   "q1_growth": 85.11,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 200,
+   "per_hand_shares": 249.1798648780488,
+   "market": "沪",
+   "total_score": 59,
+   "rating": "B",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤25.01 | 卖出≥29.91 | 安全垫5.5%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "14.76元"
+    },
+    "隐形流通量评分": {
+     "score": 8,
+     "max": 40,
+     "factor": "14.35亿"
+    },
+    "业绩评分": {
+     "score": 35,
+     "max": 40,
+     "factor": "Q1增长85.11%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=19.42"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交20.5亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 14.76,
+   "hidden_circulation": 14.35,
+   "total": 59,
+   "issue_amount": 20.5,
+   "safety_pct": 5.5,
+   "per_share_allotment": 4.0132
   },
   {
    "stock_code": "301379",
