@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-03 08:42:21",
+ "generated_at": "2026-12-03 08:56:02",
  "source": "live",
  "bonds": [
   {
@@ -1090,9 +1090,9 @@
    "industry": "AI/科技",
    "total_scale": 5.14,
    "per_share_amount": 5.78,
-   "progress": "股东大会通过",
-   "progress_date": "2026-09-14",
-   "registration_date": "",
+   "progress": "交易所受理",
+   "progress_date": "2026-12-03",
+   "registration_date": "2026-12-03",
    "approval_date": "",
    "board": "主板",
    "rating_cd": "",
@@ -1138,7 +1138,7 @@
     "潜伏期扣分": {
      "score": 0,
      "max": 0,
-     "factor": "未知"
+     "factor": "2026-12"
     },
     "300/688折扣": {
      "score": 0,
@@ -2254,6 +2254,96 @@
    "per_share_allotment": 11.8288
   },
   {
+   "stock_code": "301252",
+   "stock_name": "同星科技",
+   "bond_name": "同星科技转债",
+   "industry": "AI/科技",
+   "total_scale": 6.5,
+   "per_share_amount": 8.56,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-03",
+   "registration_date": "2026-12-03",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 39.93,
+   "cb_amount": 8.56,
+   "b_shares": 0.0,
+   "price": 44.85,
+   "change_pct": 2.28,
+   "pb": 5.87,
+   "ma20_price": 39.93,
+   "circ_mv": 4.55,
+   "circ_mv_score_factor": 4.55,
+   "pe": 86.25,
+   "turnover_rate": null,
+   "amount": 6.5,
+   "q1_growth": -38.55,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 261,
+   "per_hand_shares": 260.3468307692308,
+   "market": "深",
+   "total_score": 65,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤40.37 | 卖出≥51.58 | 安全垫2.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "8.56元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.55亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-38.55%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=86.25"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.5亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 8.56,
+   "hidden_circulation": 4.55,
+   "total": 65,
+   "issue_amount": 6.5,
+   "safety_pct": 2.6,
+   "per_share_allotment": 3.841
+  },
+  {
    "stock_code": "301310",
    "stock_name": "鑫宏业",
    "bond_name": "鑫宏业转债",
@@ -2342,96 +2432,6 @@
    "issue_amount": 11.0,
    "safety_pct": 4.2,
    "per_share_allotment": 5.7338
-  },
-  {
-   "stock_code": "301252",
-   "stock_name": "同星科技",
-   "bond_name": "同星科技转债",
-   "industry": "AI/科技",
-   "total_scale": 6.5,
-   "per_share_amount": 8.56,
-   "progress": "股东大会通过",
-   "progress_date": "2026-09-10",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 39.93,
-   "cb_amount": 8.56,
-   "b_shares": 0.0,
-   "price": 44.85,
-   "change_pct": 2.28,
-   "pb": 5.87,
-   "ma20_price": 39.93,
-   "circ_mv": 4.55,
-   "circ_mv_score_factor": 4.55,
-   "pe": 86.25,
-   "turnover_rate": null,
-   "amount": 6.5,
-   "q1_growth": -38.55,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 261,
-   "per_hand_shares": 260.3468307692308,
-   "market": "深",
-   "total_score": 65,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤40.37 | 卖出≥51.58 | 安全垫2.6%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "8.56元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "4.55亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-38.55%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "PE=86.25"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.5亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 8.56,
-   "hidden_circulation": 4.55,
-   "total": 65,
-   "issue_amount": 6.5,
-   "safety_pct": 2.6,
-   "per_share_allotment": 3.841
   },
   {
    "stock_code": "603166",
@@ -6130,8 +6130,8 @@
    "industry": "其他",
    "total_scale": 40.52,
    "per_share_amount": 14.59,
-   "progress": "上市委通过",
-   "progress_date": "2026-11-06",
+   "progress": "同意注册",
+   "progress_date": "2026-12-03",
    "registration_date": "2026-06-22",
    "approval_date": "",
    "board": "主板",
