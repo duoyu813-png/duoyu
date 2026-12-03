@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-03 12:44:45",
+ "generated_at": "2026-12-03 12:58:11",
  "source": "live",
  "bonds": [
   {
@@ -1714,96 +1714,6 @@
    "per_share_allotment": 2.4242
   },
   {
-   "stock_code": "600928",
-   "stock_name": "西安银行",
-   "bond_name": "西安银行转债",
-   "industry": "金融",
-   "total_scale": 80.0,
-   "per_share_amount": 47.87,
-   "progress": "股东大会通过",
-   "progress_date": "2025-05-31",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 3.76,
-   "cb_amount": 47.87,
-   "b_shares": 0.0,
-   "price": 3.76,
-   "change_pct": 0.53,
-   "pb": 0.4,
-   "ma20_price": 3.76,
-   "circ_mv": 56.0,
-   "circ_mv_score_factor": 56.0,
-   "pe": 5.53,
-   "turnover_rate": null,
-   "amount": 80.0,
-   "q1_growth": 6.16,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 300,
-   "per_hand_shares": 555.555555625,
-   "market": "沪",
-   "total_score": 69,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤3.38 | 卖出≥4.32 | 安全垫26.6%",
-   "score_details": {
-    "含权量评分": {
-     "score": 30,
-     "max": 30,
-     "factor": "47.87元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "56.00亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长6.16%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=5.53"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "金融"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交80.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "金融"
-    }
-   },
-   "weighted_amount": 47.87,
-   "hidden_circulation": 56.0,
-   "total": 69,
-   "issue_amount": 80.0,
-   "safety_pct": 26.6,
-   "per_share_allotment": 1.8
-  },
-  {
    "stock_code": "603499",
    "stock_name": "翔港科技",
    "bond_name": "翔港科技转债",
@@ -3242,6 +3152,96 @@
    "issue_amount": 20.5,
    "safety_pct": 5.1,
    "per_share_allotment": 4.0132
+  },
+  {
+   "stock_code": "600928",
+   "stock_name": "西安银行",
+   "bond_name": "西安银行转债",
+   "industry": "金融",
+   "total_scale": 80.0,
+   "per_share_amount": 47.87,
+   "progress": "股东大会通过",
+   "progress_date": "2025-05-31",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 3.76,
+   "cb_amount": 47.87,
+   "b_shares": 0.0,
+   "price": 3.76,
+   "change_pct": 0.53,
+   "pb": 0.4,
+   "ma20_price": 3.76,
+   "circ_mv": 56.0,
+   "circ_mv_score_factor": 56.0,
+   "pe": null,
+   "turnover_rate": null,
+   "amount": 80.0,
+   "q1_growth": null,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 300,
+   "per_hand_shares": 555.555555625,
+   "market": "沪",
+   "total_score": 59,
+   "rating": "B",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤3.46 | 卖出≥4.14 | 安全垫26.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 30,
+     "max": 30,
+     "factor": "47.87元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "56.00亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "暂无数据"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "无"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "金融"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交80.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "金融"
+    }
+   },
+   "weighted_amount": 47.87,
+   "hidden_circulation": 56.0,
+   "total": 59,
+   "issue_amount": 80.0,
+   "safety_pct": 26.6,
+   "per_share_allotment": 1.8
   },
   {
    "stock_code": "301379",
