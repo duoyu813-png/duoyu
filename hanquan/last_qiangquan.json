@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-05 20:59:29",
+ "generated_at": "2026-12-05 21:17:16",
  "source": "live",
  "bonds": [
   {
@@ -4234,6 +4234,96 @@
    "per_share_allotment": 4.0331
   },
   {
+   "stock_code": "002948",
+   "stock_name": "青岛银行",
+   "bond_name": "青岛银行转债",
+   "industry": "金融",
+   "total_scale": 48.0,
+   "per_share_amount": 12.22,
+   "progress": "董事会预案",
+   "progress_date": "2025-08-29",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 6.52,
+   "cb_amount": 20.15,
+   "b_shares": 0.0,
+   "price": 6.75,
+   "change_pct": 0.0,
+   "pb": 0.69,
+   "ma20_price": 6.52,
+   "circ_mv": 29.05,
+   "circ_mv_score_factor": 29.05,
+   "pe": 6.49,
+   "turnover_rate": null,
+   "amount": 48.0,
+   "q1_growth": 21.16,
+   "major_shareholder_ratio": 0.3948,
+   "one_hand_shares": 1213,
+   "per_hand_shares": 1212.5739008333333,
+   "market": "深",
+   "total_score": 54,
+   "rating": "B",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤6.21 | 卖出≥7.43 | 安全垫3.7%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "12.22元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "29.05亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长21.16%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=6.49"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "金融"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交48.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "金融"
+    }
+   },
+   "weighted_amount": 12.22,
+   "hidden_circulation": 29.05,
+   "total": 54,
+   "issue_amount": 48.0,
+   "safety_pct": 3.7,
+   "per_share_allotment": 0.8247
+  },
+  {
    "stock_code": "300304",
    "stock_name": "云意电气",
    "bond_name": "云意电气转债",
@@ -5402,96 +5492,6 @@
    "issue_amount": 8.96,
    "safety_pct": 3.5,
    "per_share_allotment": 0.4015
-  },
-  {
-   "stock_code": "002948",
-   "stock_name": "青岛银行",
-   "bond_name": "青岛银行转债",
-   "industry": "金融",
-   "total_scale": 48.0,
-   "per_share_amount": 12.22,
-   "progress": "董事会预案",
-   "progress_date": "2025-08-29",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 6.52,
-   "cb_amount": 20.15,
-   "b_shares": 0.0,
-   "price": 6.75,
-   "change_pct": 0.0,
-   "pb": 0.69,
-   "ma20_price": 6.52,
-   "circ_mv": 29.05,
-   "circ_mv_score_factor": 29.05,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 48.0,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3948,
-   "one_hand_shares": 1213,
-   "per_hand_shares": 1212.5739008333333,
-   "market": "深",
-   "total_score": 44,
-   "rating": "C",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤6.21 | 卖出≥7.43 | 安全垫3.7%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "12.22元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "29.05亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "金融"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交48.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "金融"
-    }
-   },
-   "weighted_amount": 12.22,
-   "hidden_circulation": 29.05,
-   "total": 44,
-   "issue_amount": 48.0,
-   "safety_pct": 3.7,
-   "per_share_allotment": 0.8247
   },
   {
    "stock_code": "300739",
