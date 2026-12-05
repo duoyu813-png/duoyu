@@ -66,12 +66,25 @@ jobs:
             python huikui.py scan || echo "huikui scan failed, keeping last snapshot"
           fi
 
+      - name: Restore CB backtest history cache
+        uses: actions/cache@v4
+        with:
+          path: cb_history_cache.json
+          key: cb-history-v1
+
       - name: Generate static dashboard
         env:
           JISILU_COOKIE: ${{ secrets.JISILU_COOKIE }}
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           SITEGEN_FORCE: ${{ inputs.force }}
         run: python sitegen.py
+
+      - name: Save CB backtest history cache
+        if: always() && hashFiles('cb_history_cache.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: cb_history_cache.json
+          key: cb-history-v1
 
       # 穿透财报分析页（自包含静态页，数据由浏览器端实时拉取）
       - name: Generate caibao analysis page

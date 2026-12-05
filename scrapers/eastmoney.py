@@ -3,7 +3,7 @@ import requests
 import json
 import re
 import time
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 
 
 def safe_float(v):
@@ -842,6 +842,50 @@ class EastMoneyScraper:
             return round(face / 1e8, 4)
         except Exception:
             return None
+
+    @classmethod
+    def fetch_cb_history(cls, code: str, beg: str = None, page_size: int = 400) -> list[dict]:
+        """抓取单只转债的历史每日指标（用于轮动回测）。
+
+        数据源 RPTA_WEB_KZZ_LS：DATE=日期, SYFE=剩余份额(元), SWAPVALUE=转股价值(元),
+        SWAPOR=转股溢价率(%)。价格 = 转股价值 × (1 + 溢价率/100)，与行情 K 线收盘价一致
+        （实测误差 < 0.01）。返回按日期升序的 list[{"date","price","premium","size"}]；
+        size 前向填充（剩余份额只在转股/赎回事件时才变化），price/premium 缺失日保持 None。
+        """
+        if beg is None:
+            beg = (date.today() - timedelta(days=400)).strftime("%Y-%m-%d")
+        params = {
+            "reportName": "RPTA_WEB_KZZ_LS",
+            "columns": "DATE,SYFE,SWAPVALUE,SWAPOR,ZCODE",
+            "source": "WEB", "client": "WEB",
+            "filter": f'(zcode="{code}")(DATE>=\'{beg}\')',
+            "pageNumber": "1", "pageSize": str(page_size),
+            "sortColumns": "DATE", "sortTypes": "1",
+        }
+        rows = []
+        try:
+            d = cls._get_json(cls.DC_URL, params)
+            rows = (d or {}).get("result") and d["result"].get("data") or []
+        except Exception:
+            rows = []
+        out = []
+        last_size = None
+        for r in rows:
+            dt = str(r.get("DATE") or "")[:10]
+            if not dt:
+                continue
+            swapv = _sf(r.get("SWAPVALUE"))
+            swapor = _sf(r.get("SWAPOR"))
+            price = None
+            if swapv is not None and swapor is not None and swapv > 0:
+                price = round(swapv * (1.0 + swapor / 100.0), 3)
+            syfe = _sf(r.get("SYFE"))
+            size = round(syfe / 1e8, 4) if syfe else None
+            if size is not None:
+                last_size = size
+            out.append({"date": dt, "price": price, "premium": swapor, "size": last_size})
+        out.sort(key=lambda x: x["date"])
+        return out
 
     @classmethod
     def fetch_traded_funds(cls) -> list[dict]:

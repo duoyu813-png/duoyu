@@ -178,6 +178,7 @@ def merge_cb_data(live_bonds: list[dict], fundamentals: list[dict],
             # 到期赎回价（含补偿金）：从东财 REDEEM_CLAUSE 解析；解析失败退回面值 100
             redeem_clause = info.get("REDEEM_CLAUSE")
             redeem_price = parse_redeem_price(redeem_clause) if redeem_clause else None
+            bond["redeem_price"] = redeem_price
             price = bond.get("price")
             ry = bond.get("remaining_years")
             if coupon_rate is not None and price is not None and ry is not None:

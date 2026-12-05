@@ -508,6 +508,18 @@ def main() -> int:
     strategies = run_all_strategies(bonds)
     cb_count = len(merged)
 
+    # ---------- 轮动回测：本年收益率 + 最大回撤（月度轮动 · 等权 · 价格收益） ----------
+    # 历史数据按当日缓存复用；抓取/计算失败时降级为占位 0，不影响榜单生成与部署。
+    try:
+        from strategies.cb_backtest import compute_metrics
+        metrics = compute_metrics(bonds)
+        for k, m in metrics.items():
+            if k in strategies:
+                strategies[k]["ytd_return"] = m.get("ytd_return", 0.0)
+                strategies[k]["max_backtest"] = m.get("max_backtest", 0.0)
+    except Exception as e:
+        print(f"[sitegen] 回测计算失败（降级为占位 0）: {e}")
+
     # ---------- 2) 待发可转债（抢权）计数：优先取抢权数据，兜底用东财 ----------
     issue_count = 0
     for cand in (os.path.join(DIST, "qiangquan.json"),
