@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-06 17:57:58",
+ "generated_at": "2026-12-06 18:11:36",
  "source": "live",
  "bonds": [
   {
@@ -2344,6 +2344,96 @@
    "per_share_allotment": 3.841
   },
   {
+   "stock_code": "301310",
+   "stock_name": "鑫宏业",
+   "bond_name": "鑫宏业转债",
+   "industry": "其他",
+   "total_scale": 11.0,
+   "per_share_amount": 14.64,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-02",
+   "registration_date": "2026-12-02",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 41.78,
+   "cb_amount": 14.64,
+   "b_shares": 0.0,
+   "price": 39.16,
+   "change_pct": -7.16,
+   "pb": 3.17,
+   "ma20_price": 41.78,
+   "circ_mv": 7.46,
+   "circ_mv_score_factor": 7.46,
+   "pe": 36.18,
+   "turnover_rate": null,
+   "amount": 11.0,
+   "q1_growth": 7.33,
+   "major_shareholder_ratio": 0.3222,
+   "one_hand_shares": 175,
+   "per_hand_shares": 174.40557818181819,
+   "market": "深",
+   "total_score": 65,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤35.24 | 卖出≥45.03 | 安全垫4.4%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "14.64元"
+    },
+    "隐形流通量评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "7.46亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长7.33%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=36.18"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交11.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 14.64,
+   "hidden_circulation": 7.46,
+   "total": 65,
+   "issue_amount": 11.0,
+   "safety_pct": 4.4,
+   "per_share_allotment": 5.7338
+  },
+  {
    "stock_code": "688390",
    "stock_name": "固德威",
    "bond_name": "固德威转债",
@@ -3692,96 +3782,6 @@
    "issue_amount": 6.2,
    "safety_pct": 5.5,
    "per_share_allotment": 2.7905
-  },
-  {
-   "stock_code": "301310",
-   "stock_name": "鑫宏业",
-   "bond_name": "鑫宏业转债",
-   "industry": "其他",
-   "total_scale": 11.0,
-   "per_share_amount": 14.64,
-   "progress": "交易所受理",
-   "progress_date": "2026-12-02",
-   "registration_date": "2026-12-02",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 41.78,
-   "cb_amount": 14.64,
-   "b_shares": 0.0,
-   "price": 39.16,
-   "change_pct": -7.16,
-   "pb": 3.17,
-   "ma20_price": 41.78,
-   "circ_mv": 7.46,
-   "circ_mv_score_factor": 7.46,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 11.0,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3222,
-   "one_hand_shares": 175,
-   "per_hand_shares": 174.40557818181819,
-   "market": "深",
-   "total_score": 55,
-   "rating": "B",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤36.03 | 卖出≥43.08 | 安全垫4.4%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "14.64元"
-    },
-    "隐形流通量评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "7.46亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-12"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交11.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 14.64,
-   "hidden_circulation": 7.46,
-   "total": 55,
-   "issue_amount": 11.0,
-   "safety_pct": 4.4,
-   "per_share_allotment": 5.7338
   },
   {
    "stock_code": "603043",
