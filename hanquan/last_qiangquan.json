@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-06 07:55:46",
+ "generated_at": "2026-12-06 08:13:18",
  "source": "live",
  "bonds": [
   {
@@ -2434,96 +2434,6 @@
    "per_share_allotment": 5.7338
   },
   {
-   "stock_code": "300389",
-   "stock_name": "艾比森",
-   "bond_name": "艾比森转债",
-   "industry": "其他",
-   "total_scale": 8.1,
-   "per_share_amount": 20.19,
-   "progress": "交易所受理",
-   "progress_date": "2026-10-21",
-   "registration_date": "2026-10-21",
-   "approval_date": "",
-   "board": "创业板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 11.19,
-   "cb_amount": 20.19,
-   "b_shares": 0.0,
-   "price": 10.79,
-   "change_pct": -4.93,
-   "pb": 2.12,
-   "ma20_price": 11.19,
-   "circ_mv": 5.67,
-   "circ_mv_score_factor": 5.67,
-   "pe": 25.35,
-   "turnover_rate": null,
-   "amount": 8.1,
-   "q1_growth": 7.87,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 459,
-   "per_hand_shares": 458.9241358024692,
-   "market": "深",
-   "total_score": 65,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤9.71 | 卖出≥12.41 | 安全垫6.1%",
-   "score_details": {
-    "含权量评分": {
-     "score": 25,
-     "max": 30,
-     "factor": "20.19元"
-    },
-    "隐形流通量评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "5.67亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长7.87%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-10"
-    },
-    "300/688折扣": {
-     "score": -10,
-     "max": 0,
-     "factor": "创业板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=25.35"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交8.1亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 20.19,
-   "hidden_circulation": 5.67,
-   "total": 65,
-   "issue_amount": 8.1,
-   "safety_pct": 6.1,
-   "per_share_allotment": 2.179
-  },
-  {
    "stock_code": "688390",
    "stock_name": "固德威",
    "bond_name": "固德威转债",
@@ -2882,6 +2792,96 @@
    "issue_amount": 6.5,
    "safety_pct": 3.1,
    "per_share_allotment": 3.7578
+  },
+  {
+   "stock_code": "300389",
+   "stock_name": "艾比森",
+   "bond_name": "艾比森转债",
+   "industry": "其他",
+   "total_scale": 8.1,
+   "per_share_amount": 20.19,
+   "progress": "交易所受理",
+   "progress_date": "2026-10-21",
+   "registration_date": "2026-10-21",
+   "approval_date": "",
+   "board": "创业板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 11.19,
+   "cb_amount": 20.19,
+   "b_shares": 0.0,
+   "price": 10.79,
+   "change_pct": -4.93,
+   "pb": 2.12,
+   "ma20_price": 11.19,
+   "circ_mv": 5.67,
+   "circ_mv_score_factor": 5.67,
+   "pe": 25.35,
+   "turnover_rate": null,
+   "amount": 8.1,
+   "q1_growth": 7.87,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 459,
+   "per_hand_shares": 458.9241358024692,
+   "market": "深",
+   "total_score": 62,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤9.71 | 卖出≥12.41 | 安全垫6.1%",
+   "score_details": {
+    "含权量评分": {
+     "score": 25,
+     "max": 30,
+     "factor": "20.19元"
+    },
+    "隐形流通量评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "5.67亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长7.87%"
+    },
+    "潜伏期扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "2026-10"
+    },
+    "300/688折扣": {
+     "score": -10,
+     "max": 0,
+     "factor": "创业板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=25.35"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交8.1亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 20.19,
+   "hidden_circulation": 5.67,
+   "total": 62,
+   "issue_amount": 8.1,
+   "safety_pct": 6.1,
+   "per_share_allotment": 2.179
   },
   {
    "stock_code": "603166",
