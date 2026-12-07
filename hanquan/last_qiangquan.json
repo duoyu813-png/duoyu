@@ -1,6 +1,6 @@
 {
  "total": 74,
- "generated_at": "2026-12-07 08:56:22",
+ "generated_at": "2026-12-07 09:11:46",
  "source": "live",
  "bonds": [
   {
@@ -5694,13 +5694,13 @@
    "change_pct": -3.9,
    "pb": 5.93,
    "ma20_price": 48.23,
-   "circ_mv": 3.28,
-   "circ_mv_score_factor": 3.28,
+   "circ_mv": 3.6,
+   "circ_mv_score_factor": 3.6,
    "pe": 130.02,
    "turnover_rate": null,
    "amount": 5.14,
    "q1_growth": 24.5,
-   "major_shareholder_ratio": 0.3624,
+   "major_shareholder_ratio": 0.3,
    "one_hand_shares": 200,
    "per_hand_shares": 238.5952937743191,
    "market": "沪",
@@ -5718,7 +5718,7 @@
     "隐形流通量评分": {
      "score": 20,
      "max": 40,
-     "factor": "3.28亿"
+     "factor": "3.60亿"
     },
     "业绩评分": {
      "score": 25,
@@ -5757,7 +5757,7 @@
     }
    },
    "weighted_amount": 8.06,
-   "hidden_circulation": 3.28,
+   "hidden_circulation": 3.6,
    "total": 41,
    "issue_amount": 5.14,
    "safety_pct": 2.9,
