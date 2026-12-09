@@ -1,6 +1,6 @@
 {
  "total": 74,
- "generated_at": "2026-12-09 18:28:28",
+ "generated_at": "2026-12-09 18:45:48",
  "source": "live",
  "bonds": [
   {
@@ -3244,96 +3244,6 @@
    "per_share_allotment": 5.6333
   },
   {
-   "stock_code": "002941",
-   "stock_name": "新疆交建",
-   "bond_name": "新疆交建转债",
-   "industry": "交通运输",
-   "total_scale": 15.0,
-   "per_share_amount": 21.75,
-   "progress": "董事会预案",
-   "progress_date": "2026-09-16",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 10.0,
-   "cb_amount": 21.75,
-   "b_shares": 0.0,
-   "price": 9.45,
-   "change_pct": -1.56,
-   "pb": 1.39,
-   "ma20_price": 10.0,
-   "circ_mv": 10.5,
-   "circ_mv_score_factor": 10.5,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 15.0,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 487,
-   "per_hand_shares": 486.5007813333333,
-   "market": "深",
-   "total_score": 60,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤8.5 | 卖出≥10.87 | 安全垫6.5%",
-   "score_details": {
-    "含权量评分": {
-     "score": 25,
-     "max": 30,
-     "factor": "21.75元"
-    },
-    "隐形流通量评分": {
-     "score": 10,
-     "max": 40,
-     "factor": "10.50亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "交通运输"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交15.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "交通运输"
-    }
-   },
-   "weighted_amount": 21.75,
-   "hidden_circulation": 10.5,
-   "total": 60,
-   "issue_amount": 15.0,
-   "safety_pct": 6.5,
-   "per_share_allotment": 2.0555
-  },
-  {
    "stock_code": "605020",
    "stock_name": "永和股份",
    "bond_name": "永和股份转债",
@@ -4952,6 +4862,96 @@
    "issue_amount": 5.78,
    "safety_pct": 2.7,
    "per_share_allotment": 3.0961
+  },
+  {
+   "stock_code": "002941",
+   "stock_name": "新疆交建",
+   "bond_name": "新疆交建转债",
+   "industry": "交通运输",
+   "total_scale": 15.0,
+   "per_share_amount": 21.75,
+   "progress": "董事会预案",
+   "progress_date": "2026-09-16",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 10.0,
+   "cb_amount": 21.75,
+   "b_shares": 0.0,
+   "price": 9.45,
+   "change_pct": -1.56,
+   "pb": 1.39,
+   "ma20_price": 10.0,
+   "circ_mv": 10.5,
+   "circ_mv_score_factor": 10.5,
+   "pe": null,
+   "turnover_rate": null,
+   "amount": 15.0,
+   "q1_growth": -114.55,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 487,
+   "per_hand_shares": 486.5007813333333,
+   "market": "深",
+   "total_score": 50,
+   "rating": "B",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤8.69 | 卖出≥10.39 | 安全垫6.5%",
+   "score_details": {
+    "含权量评分": {
+     "score": 25,
+     "max": 30,
+     "factor": "21.75元"
+    },
+    "隐形流通量评分": {
+     "score": 10,
+     "max": 40,
+     "factor": "10.50亿"
+    },
+    "业绩评分": {
+     "score": 5,
+     "max": 40,
+     "factor": "Q1增长-114.55%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "无"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "交通运输"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交15.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "交通运输"
+    }
+   },
+   "weighted_amount": 21.75,
+   "hidden_circulation": 10.5,
+   "total": 50,
+   "issue_amount": 15.0,
+   "safety_pct": 6.5,
+   "per_share_allotment": 2.0555
   },
   {
    "stock_code": "601528",
