@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-10 07:52:47",
+ "generated_at": "2026-12-10 08:18:03",
  "source": "live",
  "bonds": [
   {
@@ -1984,96 +1984,6 @@
    "per_share_allotment": 1.8
   },
   {
-   "stock_code": "603499",
-   "stock_name": "翔港科技",
-   "bond_name": "翔港科技转债",
-   "industry": "AI/科技",
-   "total_scale": 4.7,
-   "per_share_amount": 11.79,
-   "progress": "交易所受理",
-   "progress_date": "2026-08-26",
-   "registration_date": "2026-08-26",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 9.71,
-   "cb_amount": 11.79,
-   "b_shares": 0.0,
-   "price": 9.41,
-   "change_pct": -0.11,
-   "pb": 4.03,
-   "ma20_price": 9.71,
-   "circ_mv": 3.29,
-   "circ_mv_score_factor": 3.29,
-   "pe": 23.25,
-   "turnover_rate": null,
-   "amount": 4.7,
-   "q1_growth": -25.66,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 500,
-   "per_hand_shares": 901.3449914893617,
-   "market": "沪",
-   "total_score": 67,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤8.47 | 卖出≥10.82 | 安全垫6.4%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "11.79元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.29亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-25.66%"
-    },
-    "潜伏期扣分": {
-     "score": -6,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=23.25"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交4.7亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 11.79,
-   "hidden_circulation": 3.29,
-   "total": 67,
-   "issue_amount": 4.7,
-   "safety_pct": 6.4,
-   "per_share_allotment": 1.1095
-  },
-  {
    "stock_code": "603867",
    "stock_name": "新化股份",
    "bond_name": "新化股份转债",
@@ -2254,96 +2164,6 @@
    "per_share_allotment": 1.8158
   },
   {
-   "stock_code": "688372",
-   "stock_name": "伟测科技",
-   "bond_name": "伟测科技转债",
-   "industry": "AI/科技",
-   "total_scale": 20.0,
-   "per_share_amount": 11.37,
-   "progress": "同意注册",
-   "progress_date": "2026-11-13",
-   "registration_date": "2026-08-26",
-   "approval_date": "",
-   "board": "科创板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 93.76,
-   "cb_amount": 11.37,
-   "b_shares": 0.0,
-   "price": 104.0,
-   "change_pct": -1.38,
-   "pb": 4.05,
-   "ma20_price": 93.76,
-   "circ_mv": 14.0,
-   "circ_mv_score_factor": 14.0,
-   "pe": 54.69,
-   "turnover_rate": null,
-   "amount": 20.0,
-   "q1_growth": 173.39,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 100,
-   "per_hand_shares": 84.53941,
-   "market": "沪",
-   "total_score": 65,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤93.6 | 卖出≥119.6 | 安全垫2.9%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "11.37元"
-    },
-    "隐形流通量评分": {
-     "score": 8,
-     "max": 40,
-     "factor": "14.00亿"
-    },
-    "业绩评分": {
-     "score": 40,
-     "max": 40,
-     "factor": "Q1增长173.39%"
-    },
-    "潜伏期扣分": {
-     "score": -6,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": -15,
-     "max": 0,
-     "factor": "科创板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=54.69"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交20.0亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 11.37,
-   "hidden_circulation": 14.0,
-   "total": 65,
-   "issue_amount": 20.0,
-   "safety_pct": 2.9,
-   "per_share_allotment": 11.8288
-  },
-  {
    "stock_code": "688390",
    "stock_name": "固德威",
    "bond_name": "固德威转债",
@@ -2434,6 +2254,96 @@
    "per_share_allotment": 6.3754
   },
   {
+   "stock_code": "603499",
+   "stock_name": "翔港科技",
+   "bond_name": "翔港科技转债",
+   "industry": "AI/科技",
+   "total_scale": 4.7,
+   "per_share_amount": 11.79,
+   "progress": "交易所受理",
+   "progress_date": "2026-08-26",
+   "registration_date": "2026-08-26",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 9.71,
+   "cb_amount": 11.79,
+   "b_shares": 0.0,
+   "price": 9.41,
+   "change_pct": -0.11,
+   "pb": 4.03,
+   "ma20_price": 9.71,
+   "circ_mv": 3.29,
+   "circ_mv_score_factor": 3.29,
+   "pe": 23.25,
+   "turnover_rate": null,
+   "amount": 4.7,
+   "q1_growth": -25.66,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 500,
+   "per_hand_shares": 901.3449914893617,
+   "market": "沪",
+   "total_score": 64,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤8.47 | 卖出≥10.82 | 安全垫6.4%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "11.79元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.29亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-25.66%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=23.25"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交4.7亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 11.79,
+   "hidden_circulation": 3.29,
+   "total": 64,
+   "issue_amount": 4.7,
+   "safety_pct": 6.4,
+   "per_share_allotment": 1.1095
+  },
+  {
    "stock_code": "301252",
    "stock_name": "同星科技",
    "bond_name": "同星科技转债",
@@ -2522,6 +2432,96 @@
    "issue_amount": 6.5,
    "safety_pct": 2.2,
    "per_share_allotment": 3.841
+  },
+  {
+   "stock_code": "688372",
+   "stock_name": "伟测科技",
+   "bond_name": "伟测科技转债",
+   "industry": "AI/科技",
+   "total_scale": 20.0,
+   "per_share_amount": 11.37,
+   "progress": "同意注册",
+   "progress_date": "2026-11-13",
+   "registration_date": "2026-08-26",
+   "approval_date": "",
+   "board": "科创板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 93.76,
+   "cb_amount": 11.37,
+   "b_shares": 0.0,
+   "price": 104.0,
+   "change_pct": -1.38,
+   "pb": 4.05,
+   "ma20_price": 93.76,
+   "circ_mv": 14.0,
+   "circ_mv_score_factor": 14.0,
+   "pe": 54.69,
+   "turnover_rate": null,
+   "amount": 20.0,
+   "q1_growth": 173.39,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 100,
+   "per_hand_shares": 84.53941,
+   "market": "沪",
+   "total_score": 62,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤93.6 | 卖出≥119.6 | 安全垫2.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "11.37元"
+    },
+    "隐形流通量评分": {
+     "score": 8,
+     "max": 40,
+     "factor": "14.00亿"
+    },
+    "业绩评分": {
+     "score": 40,
+     "max": 40,
+     "factor": "Q1增长173.39%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": -15,
+     "max": 0,
+     "factor": "科创板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=54.69"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交20.0亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 11.37,
+   "hidden_circulation": 14.0,
+   "total": 62,
+   "issue_amount": 20.0,
+   "safety_pct": 2.9,
+   "per_share_allotment": 11.8288
   },
   {
    "stock_code": "300909",
