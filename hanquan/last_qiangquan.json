@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-11 16:43:32",
+ "generated_at": "2026-12-11 16:56:49",
  "source": "live",
  "bonds": [
   {
@@ -1984,6 +1984,96 @@
    "per_share_allotment": 4.1382
   },
   {
+   "stock_code": "301279",
+   "stock_name": "金道科技",
+   "bond_name": "金道科技转债",
+   "industry": "AI/科技",
+   "total_scale": 3.06,
+   "per_share_amount": 7.22,
+   "progress": "同意注册",
+   "progress_date": "2026-11-24",
+   "registration_date": "2026-06-02",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 23.18,
+   "cb_amount": 7.22,
+   "b_shares": 0.0,
+   "price": 25.15,
+   "change_pct": 1.82,
+   "pb": 3.05,
+   "ma20_price": 23.18,
+   "circ_mv": 2.14,
+   "circ_mv_score_factor": 2.14,
+   "pe": 52.4,
+   "turnover_rate": null,
+   "amount": 3.06,
+   "q1_growth": 4.12,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 551,
+   "per_hand_shares": 550.7344379084967,
+   "market": "深",
+   "total_score": 65,
+   "rating": "B+",
+   "action": "关注",
+   "action_reason": "中高分+小流通盘，可参与",
+   "action_price": "买入≤22.63 | 卖出≥28.92 | 安全垫2.2%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "7.22元"
+    },
+    "隐形流通量评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "2.14亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长4.12%"
+    },
+    "潜伏期扣分": {
+     "score": -15,
+     "max": 0,
+     "factor": "2026-06"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=52.4"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交3.1亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 7.22,
+   "hidden_circulation": 2.14,
+   "total": 65,
+   "issue_amount": 3.06,
+   "safety_pct": 2.2,
+   "per_share_allotment": 1.8158
+  },
+  {
    "stock_code": "301252",
    "stock_name": "同星科技",
    "bond_name": "同星科技转债",
@@ -3152,96 +3242,6 @@
    "issue_amount": 20.5,
    "safety_pct": 5.2,
    "per_share_allotment": 4.0132
-  },
-  {
-   "stock_code": "301279",
-   "stock_name": "金道科技",
-   "bond_name": "金道科技转债",
-   "industry": "AI/科技",
-   "total_scale": 3.06,
-   "per_share_amount": 7.22,
-   "progress": "同意注册",
-   "progress_date": "2026-11-24",
-   "registration_date": "2026-06-02",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 23.18,
-   "cb_amount": 7.22,
-   "b_shares": 0.0,
-   "price": 25.15,
-   "change_pct": 1.82,
-   "pb": 3.05,
-   "ma20_price": 23.18,
-   "circ_mv": 2.14,
-   "circ_mv_score_factor": 2.14,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 3.06,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 551,
-   "per_hand_shares": 550.7344379084967,
-   "market": "深",
-   "total_score": 58,
-   "rating": "B",
-   "action": "关注",
-   "action_reason": "中高分+小流通盘，可参与",
-   "action_price": "买入≤23.14 | 卖出≥27.66 | 安全垫2.2%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "7.22元"
-    },
-    "隐形流通量评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "2.14亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": -15,
-     "max": 0,
-     "factor": "2026-06"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交3.1亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 7.22,
-   "hidden_circulation": 2.14,
-   "total": 58,
-   "issue_amount": 3.06,
-   "safety_pct": 2.2,
-   "per_share_allotment": 1.8158
   },
   {
    "stock_code": "301379",
