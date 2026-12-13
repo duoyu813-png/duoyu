@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-14 00:00:58",
+ "generated_at": "2026-12-14 00:29:25",
  "source": "live",
  "bonds": [
   {
@@ -362,6 +362,96 @@
    "issue_amount": 5.0,
    "safety_pct": 10.4,
    "per_share_allotment": 2.6627
+  },
+  {
+   "stock_code": "301603",
+   "stock_name": "乔锋智能",
+   "bond_name": "乔锋智能转债",
+   "industry": "AI/科技",
+   "total_scale": 11.5,
+   "per_share_amount": 10.47,
+   "progress": "股东大会通过",
+   "progress_date": "2026-05-19",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 86.25,
+   "cb_amount": 10.47,
+   "b_shares": 0.0,
+   "price": 90.96,
+   "change_pct": -0.75,
+   "pb": 3.85,
+   "ma20_price": 86.25,
+   "circ_mv": 3.59,
+   "circ_mv_score_factor": 3.59,
+   "pe": 25.84,
+   "turnover_rate": null,
+   "amount": 11.5,
+   "q1_growth": 41.98,
+   "major_shareholder_ratio": 0.6875,
+   "one_hand_shares": 106,
+   "per_hand_shares": 105.00869565217393,
+   "market": "深",
+   "total_score": 88,
+   "rating": "A+",
+   "action": "关注建仓",
+   "action_reason": "高分+交易所通过，等待注册后加仓",
+   "action_price": "买入≤81.86 | 卖出≥104.6 | 安全垫3.1%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "10.47元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.59亿"
+    },
+    "业绩评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "Q1增长41.98%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=25.84"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交11.5亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 10.47,
+   "hidden_circulation": 3.59,
+   "total": 88,
+   "issue_amount": 11.5,
+   "safety_pct": 3.1,
+   "per_share_allotment": 9.523
   },
   {
    "stock_code": "301563",
@@ -1174,96 +1264,6 @@
    "per_share_allotment": 1.2771
   },
   {
-   "stock_code": "301603",
-   "stock_name": "乔锋智能",
-   "bond_name": "乔锋智能转债",
-   "industry": "AI/科技",
-   "total_scale": 11.5,
-   "per_share_amount": 10.47,
-   "progress": "股东大会通过",
-   "progress_date": "2026-05-19",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 86.25,
-   "cb_amount": 10.47,
-   "b_shares": 0.0,
-   "price": 90.96,
-   "change_pct": -0.75,
-   "pb": 3.85,
-   "ma20_price": 86.25,
-   "circ_mv": 3.59,
-   "circ_mv_score_factor": 3.59,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 11.5,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.6875,
-   "one_hand_shares": 106,
-   "per_hand_shares": 105.00869565217393,
-   "market": "深",
-   "total_score": 73,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤81.86 | 卖出≥104.6 | 安全垫3.1%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "10.47元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.59亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交11.5亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 10.47,
-   "hidden_circulation": 3.59,
-   "total": 73,
-   "issue_amount": 11.5,
-   "safety_pct": 3.1,
-   "per_share_allotment": 9.523
-  },
-  {
    "stock_code": "301031",
    "stock_name": "中熔电气",
    "bond_name": "中熔电气转债",
@@ -1712,6 +1712,96 @@
    "issue_amount": 7.13,
    "safety_pct": 4.1,
    "per_share_allotment": 2.4242
+  },
+  {
+   "stock_code": "600928",
+   "stock_name": "西安银行",
+   "bond_name": "西安银行转债",
+   "industry": "金融",
+   "total_scale": 80.0,
+   "per_share_amount": 48.65,
+   "progress": "股东大会通过",
+   "progress_date": "2025-05-31",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 3.73,
+   "cb_amount": 48.65,
+   "b_shares": 0.0,
+   "price": 3.7,
+   "change_pct": 0.27,
+   "pb": 0.39,
+   "ma20_price": 3.73,
+   "circ_mv": 56.0,
+   "circ_mv_score_factor": 56.0,
+   "pe": 5.44,
+   "turnover_rate": null,
+   "amount": 80.0,
+   "q1_growth": 6.16,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 300,
+   "per_hand_shares": 555.555555625,
+   "market": "沪",
+   "total_score": 69,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤3.33 | 卖出≥4.25 | 安全垫27.0%",
+   "score_details": {
+    "含权量评分": {
+     "score": 30,
+     "max": 30,
+     "factor": "48.65元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "56.00亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长6.16%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=5.44"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "金融"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交80.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "金融"
+    }
+   },
+   "weighted_amount": 48.65,
+   "hidden_circulation": 56.0,
+   "total": 69,
+   "issue_amount": 80.0,
+   "safety_pct": 27.0,
+   "per_share_allotment": 1.8
   },
   {
    "stock_code": "301446",
@@ -3064,96 +3154,6 @@
    "per_share_allotment": 5.6333
   },
   {
-   "stock_code": "002941",
-   "stock_name": "新疆交建",
-   "bond_name": "新疆交建转债",
-   "industry": "交通运输",
-   "total_scale": 15.0,
-   "per_share_amount": 21.41,
-   "progress": "董事会预案",
-   "progress_date": "2026-09-16",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 9.52,
-   "cb_amount": 21.41,
-   "b_shares": 0.0,
-   "price": 9.6,
-   "change_pct": -0.1,
-   "pb": 1.41,
-   "ma20_price": 9.52,
-   "circ_mv": 10.5,
-   "circ_mv_score_factor": 10.5,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 15.0,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 487,
-   "per_hand_shares": 486.5007813333333,
-   "market": "深",
-   "total_score": 60,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤8.64 | 卖出≥11.04 | 安全垫6.4%",
-   "score_details": {
-    "含权量评分": {
-     "score": 25,
-     "max": 30,
-     "factor": "21.41元"
-    },
-    "隐形流通量评分": {
-     "score": 10,
-     "max": 40,
-     "factor": "10.50亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "交通运输"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交15.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "交通运输"
-    }
-   },
-   "weighted_amount": 21.41,
-   "hidden_circulation": 10.5,
-   "total": 60,
-   "issue_amount": 15.0,
-   "safety_pct": 6.4,
-   "per_share_allotment": 2.0555
-  },
-  {
    "stock_code": "605020",
    "stock_name": "永和股份",
    "bond_name": "永和股份转债",
@@ -3242,96 +3242,6 @@
    "issue_amount": 20.5,
    "safety_pct": 5.2,
    "per_share_allotment": 4.0132
-  },
-  {
-   "stock_code": "600928",
-   "stock_name": "西安银行",
-   "bond_name": "西安银行转债",
-   "industry": "金融",
-   "total_scale": 80.0,
-   "per_share_amount": 48.65,
-   "progress": "股东大会通过",
-   "progress_date": "2025-05-31",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 3.73,
-   "cb_amount": 48.65,
-   "b_shares": 0.0,
-   "price": 3.7,
-   "change_pct": 0.27,
-   "pb": 0.39,
-   "ma20_price": 3.73,
-   "circ_mv": 56.0,
-   "circ_mv_score_factor": 56.0,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 80.0,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 300,
-   "per_hand_shares": 555.555555625,
-   "market": "沪",
-   "total_score": 59,
-   "rating": "B",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤3.4 | 卖出≥4.07 | 安全垫27.0%",
-   "score_details": {
-    "含权量评分": {
-     "score": 30,
-     "max": 30,
-     "factor": "48.65元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "56.00亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "金融"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交80.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "金融"
-    }
-   },
-   "weighted_amount": 48.65,
-   "hidden_circulation": 56.0,
-   "total": 59,
-   "issue_amount": 80.0,
-   "safety_pct": 27.0,
-   "per_share_allotment": 1.8
   },
   {
    "stock_code": "301379",
@@ -4682,6 +4592,96 @@
    "issue_amount": 5.78,
    "safety_pct": 2.8,
    "per_share_allotment": 3.0961
+  },
+  {
+   "stock_code": "002941",
+   "stock_name": "新疆交建",
+   "bond_name": "新疆交建转债",
+   "industry": "交通运输",
+   "total_scale": 15.0,
+   "per_share_amount": 21.41,
+   "progress": "董事会预案",
+   "progress_date": "2026-09-16",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 9.52,
+   "cb_amount": 21.41,
+   "b_shares": 0.0,
+   "price": 9.6,
+   "change_pct": -0.1,
+   "pb": 1.41,
+   "ma20_price": 9.52,
+   "circ_mv": 10.5,
+   "circ_mv_score_factor": 10.5,
+   "pe": null,
+   "turnover_rate": null,
+   "amount": 15.0,
+   "q1_growth": -114.55,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 487,
+   "per_hand_shares": 486.5007813333333,
+   "market": "深",
+   "total_score": 50,
+   "rating": "B",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤8.83 | 卖出≥10.56 | 安全垫6.4%",
+   "score_details": {
+    "含权量评分": {
+     "score": 25,
+     "max": 30,
+     "factor": "21.41元"
+    },
+    "隐形流通量评分": {
+     "score": 10,
+     "max": 40,
+     "factor": "10.50亿"
+    },
+    "业绩评分": {
+     "score": 5,
+     "max": 40,
+     "factor": "Q1增长-114.55%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "无"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "交通运输"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交15.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "交通运输"
+    }
+   },
+   "weighted_amount": 21.41,
+   "hidden_circulation": 10.5,
+   "total": 50,
+   "issue_amount": 15.0,
+   "safety_pct": 6.4,
+   "per_share_allotment": 2.0555
   },
   {
    "stock_code": "601528",
