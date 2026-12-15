@@ -1,6 +1,6 @@
 {
- "total": 72,
- "generated_at": "2026-12-15 08:26:21",
+ "total": 73,
+ "generated_at": "2026-12-15 08:43:00",
  "source": "live",
  "bonds": [
   {
@@ -544,6 +544,96 @@
    "per_share_allotment": 8.8008
   },
   {
+   "stock_code": "001390",
+   "stock_name": "古麒绒材",
+   "bond_name": "古麒绒材转债",
+   "industry": "其他",
+   "total_scale": 8.3,
+   "per_share_amount": 28.15,
+   "progress": "董事会预案",
+   "progress_date": "2026-12-15",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 14.48,
+   "cb_amount": 28.15,
+   "b_shares": 0.0,
+   "price": 14.74,
+   "change_pct": 0.34,
+   "pb": 1.72,
+   "ma20_price": 14.48,
+   "circ_mv": 4.89,
+   "circ_mv_score_factor": 4.89,
+   "pe": 18.43,
+   "turnover_rate": null,
+   "amount": 8.3,
+   "q1_growth": 4.9,
+   "major_shareholder_ratio": 0.4112,
+   "one_hand_shares": 241,
+   "per_hand_shares": 240.96385542168673,
+   "market": "深",
+   "total_score": 80,
+   "rating": "A+",
+   "action": "关注",
+   "action_reason": "高分标的，等待更明确信号",
+   "action_price": "买入≤13.27 | 卖出≥16.95 | 安全垫8.4%",
+   "score_details": {
+    "含权量评分": {
+     "score": 25,
+     "max": 30,
+     "factor": "28.15元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.89亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长4.9%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=18.43"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交8.3亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 28.15,
+   "hidden_circulation": 4.89,
+   "total": 80,
+   "issue_amount": 8.3,
+   "safety_pct": 8.4,
+   "per_share_allotment": 4.15
+  },
+  {
    "stock_code": "301631",
    "stock_name": "壹连科技",
    "bond_name": "壹连科技转债",
@@ -728,8 +818,8 @@
    "stock_name": "恒工精密",
    "bond_name": "恒工精密转债",
    "industry": "化工/材料",
-   "total_scale": 8.1,
-   "per_share_amount": 10.37,
+   "total_scale": 7.9,
+   "per_share_amount": 10.12,
    "progress": "股东大会通过",
    "progress_date": "2026-10-09",
    "registration_date": "",
@@ -738,37 +828,37 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 75.16,
-   "cb_amount": 10.37,
+   "cb_amount": 10.12,
    "b_shares": 0.0,
    "price": 73.99,
    "change_pct": -0.24,
    "pb": 4.63,
    "ma20_price": 75.16,
-   "circ_mv": 5.67,
-   "circ_mv_score_factor": 5.67,
+   "circ_mv": 5.53,
+   "circ_mv_score_factor": 5.53,
    "pe": 26.43,
    "turnover_rate": null,
-   "amount": 8.1,
+   "amount": 7.9,
    "q1_growth": 210.56,
    "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 131,
-   "per_hand_shares": 130.3124975308642,
+   "one_hand_shares": 134,
+   "per_hand_shares": 133.6115481012658,
    "market": "深",
    "total_score": 77,
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤66.59 | 卖出≥85.09 | 安全垫3.1%",
+   "action_price": "买入≤66.59 | 卖出≥85.09 | 安全垫3.0%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.37元"
+     "factor": "10.12元"
     },
     "隐形流通量评分": {
      "score": 15,
      "max": 40,
-     "factor": "5.67亿"
+     "factor": "5.53亿"
     },
     "业绩评分": {
      "score": 40,
@@ -798,7 +888,7 @@
     "市场热度": {
      "score": 10,
      "max": 10,
-     "factor": "成交8.1亿"
+     "factor": "成交7.9亿"
     },
     "行业热度": {
      "score": 0,
@@ -806,12 +896,12 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 10.37,
-   "hidden_circulation": 5.67,
+   "weighted_amount": 10.12,
+   "hidden_circulation": 5.53,
    "total": 77,
-   "issue_amount": 8.1,
-   "safety_pct": 3.1,
-   "per_share_allotment": 7.6739
+   "issue_amount": 7.9,
+   "safety_pct": 3.0,
+   "per_share_allotment": 7.4844
   },
   {
    "stock_code": "001389",
@@ -3250,8 +3340,8 @@
    "industry": "AI/科技",
    "total_scale": 6.97,
    "per_share_amount": 16.59,
-   "progress": "交易所受理",
-   "progress_date": "2026-03-11",
+   "progress": "上市委通过",
+   "progress_date": "2026-12-15",
    "registration_date": "2026-03-11",
    "approval_date": "",
    "board": "主板",
@@ -3782,96 +3872,6 @@
    "issue_amount": 30.0,
    "safety_pct": 24.8,
    "per_share_allotment": 1.8638
-  },
-  {
-   "stock_code": "600298",
-   "stock_name": "安琪酵母",
-   "bond_name": "安琪酵母转债",
-   "industry": "其他",
-   "total_scale": 35.0,
-   "per_share_amount": 10.19,
-   "progress": "董事会预案",
-   "progress_date": "2026-09-25",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 37.82,
-   "cb_amount": 10.19,
-   "b_shares": 0.0,
-   "price": 39.59,
-   "change_pct": 2.41,
-   "pb": 2.68,
-   "ma20_price": 37.82,
-   "circ_mv": 24.5,
-   "circ_mv_score_factor": 24.5,
-   "pe": 19.8,
-   "turnover_rate": null,
-   "amount": 35.0,
-   "q1_growth": 15.08,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 200,
-   "per_hand_shares": 247.94733457142854,
-   "market": "沪",
-   "total_score": 54,
-   "rating": "B",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤36.42 | 卖出≥43.55 | 安全垫3.8%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "10.19元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "24.50亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长15.08%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=19.8"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交35.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 10.19,
-   "hidden_circulation": 24.5,
-   "total": 54,
-   "issue_amount": 35.0,
-   "safety_pct": 3.8,
-   "per_share_allotment": 4.0331
   },
   {
    "stock_code": "002948",
@@ -5042,6 +5042,96 @@
    "issue_amount": 22.59,
    "safety_pct": 4.2,
    "per_share_allotment": 1.7247
+  },
+  {
+   "stock_code": "600298",
+   "stock_name": "安琪酵母",
+   "bond_name": "安琪酵母转债",
+   "industry": "其他",
+   "total_scale": 34.2,
+   "per_share_amount": 9.95,
+   "progress": "董事会预案",
+   "progress_date": "2026-09-25",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 37.82,
+   "cb_amount": 9.95,
+   "b_shares": 0.0,
+   "price": 39.59,
+   "change_pct": 2.41,
+   "pb": 2.68,
+   "ma20_price": 37.82,
+   "circ_mv": 23.94,
+   "circ_mv_score_factor": 23.94,
+   "pe": 19.8,
+   "turnover_rate": null,
+   "amount": 34.2,
+   "q1_growth": 15.08,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 200,
+   "per_hand_shares": 253.7472722222222,
+   "market": "沪",
+   "total_score": 49,
+   "rating": "C",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤36.42 | 卖出≥43.55 | 安全垫3.8%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "9.95元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "23.94亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长15.08%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=19.8"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交34.2亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 9.95,
+   "hidden_circulation": 23.94,
+   "total": 49,
+   "issue_amount": 34.2,
+   "safety_pct": 3.8,
+   "per_share_allotment": 3.9409
   },
   {
    "stock_code": "300304",
