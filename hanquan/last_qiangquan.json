@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-16 07:54:45",
+ "generated_at": "2026-12-16 08:16:15",
  "source": "live",
  "bonds": [
   {
@@ -6394,96 +6394,6 @@
    "per_share_allotment": 2.2715
   },
   {
-   "stock_code": "603565",
-   "stock_name": "中谷物流",
-   "bond_name": "中谷物流转债",
-   "industry": "交通运输",
-   "total_scale": 27.3,
-   "per_share_amount": 9.95,
-   "progress": "上市委通过",
-   "progress_date": "2026-12-14",
-   "registration_date": "2026-07-03",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 12.61,
-   "cb_amount": 9.95,
-   "b_shares": 0.0,
-   "price": 13.06,
-   "change_pct": 3.08,
-   "pb": 2.32,
-   "ma20_price": 12.61,
-   "circ_mv": 19.11,
-   "circ_mv_score_factor": 19.11,
-   "pe": 13.06,
-   "turnover_rate": null,
-   "amount": 27.3,
-   "q1_growth": -3.63,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 400,
-   "per_hand_shares": 769.253883882784,
-   "market": "沪",
-   "total_score": 32,
-   "rating": "D",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤12.02 | 卖出≥14.37 | 安全垫5.7%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "9.95元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "19.11亿"
-    },
-    "业绩评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "Q1增长-3.63%"
-    },
-    "潜伏期扣分": {
-     "score": -12,
-     "max": 0,
-     "factor": "2026-07"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=13.06"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "交通运输"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交27.3亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "交通运输"
-    }
-   },
-   "weighted_amount": 9.95,
-   "hidden_circulation": 19.11,
-   "total": 32,
-   "issue_amount": 27.3,
-   "safety_pct": 5.7,
-   "per_share_allotment": 1.3
-  },
-  {
    "stock_code": "600089",
    "stock_name": "特变电工",
    "bond_name": "特变电工转债",
@@ -6572,6 +6482,96 @@
    "issue_amount": 80.0,
    "safety_pct": 4.1,
    "per_share_allotment": 1.5935
+  },
+  {
+   "stock_code": "603565",
+   "stock_name": "中谷物流",
+   "bond_name": "中谷物流转债",
+   "industry": "交通运输",
+   "total_scale": 27.3,
+   "per_share_amount": 9.95,
+   "progress": "上市委通过",
+   "progress_date": "2026-12-14",
+   "registration_date": "2026-07-03",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 12.61,
+   "cb_amount": 9.95,
+   "b_shares": 0.0,
+   "price": 13.06,
+   "change_pct": 3.08,
+   "pb": 2.32,
+   "ma20_price": 12.61,
+   "circ_mv": 19.11,
+   "circ_mv_score_factor": 19.11,
+   "pe": 13.06,
+   "turnover_rate": null,
+   "amount": 27.3,
+   "q1_growth": -3.63,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 400,
+   "per_hand_shares": 769.253883882784,
+   "market": "沪",
+   "total_score": 29,
+   "rating": "D",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤12.02 | 卖出≥14.37 | 安全垫5.7%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "9.95元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "19.11亿"
+    },
+    "业绩评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "Q1增长-3.63%"
+    },
+    "潜伏期扣分": {
+     "score": -15,
+     "max": 0,
+     "factor": "2026-07"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=13.06"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "交通运输"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交27.3亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "交通运输"
+    }
+   },
+   "weighted_amount": 9.95,
+   "hidden_circulation": 19.11,
+   "total": 29,
+   "issue_amount": 27.3,
+   "safety_pct": 5.7,
+   "per_share_allotment": 1.3
   }
  ]
 }
