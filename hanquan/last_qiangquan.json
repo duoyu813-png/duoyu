@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-17 06:30:23",
+ "generated_at": "2026-12-17 06:55:46",
  "source": "live",
  "bonds": [
   {
@@ -4238,8 +4238,8 @@
    "stock_name": "安宁股份",
    "bond_name": "安宁股份转债",
    "industry": "其他",
-   "total_scale": 25.0,
-   "per_share_amount": 24.02,
+   "total_scale": 24.84,
+   "per_share_amount": 23.87,
    "progress": "交易所受理",
    "progress_date": "2026-10-08",
    "registration_date": "2026-10-08",
@@ -4248,37 +4248,37 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 21.71,
-   "cb_amount": 24.02,
+   "cb_amount": 23.87,
    "b_shares": 0.0,
    "price": 22.05,
    "change_pct": 0.09,
    "pb": 1.16,
    "ma20_price": 21.71,
-   "circ_mv": 17.5,
-   "circ_mv_score_factor": 17.5,
+   "circ_mv": 17.39,
+   "circ_mv_score_factor": 17.39,
    "pe": 16.98,
    "turnover_rate": null,
-   "amount": 25.0,
+   "amount": 24.84,
    "q1_growth": -33.59,
    "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 189,
-   "per_hand_shares": 188.7959832,
+   "one_hand_shares": 191,
+   "per_hand_shares": 190.01206038647345,
    "market": "深",
    "total_score": 51,
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤20.29 | 卖出≥24.26 | 安全垫7.2%",
+   "action_price": "买入≤20.29 | 卖出≥24.26 | 安全垫7.1%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "24.02元"
+     "factor": "23.87元"
     },
     "隐形流通量评分": {
      "score": 4,
      "max": 40,
-     "factor": "17.50亿"
+     "factor": "17.39亿"
     },
     "业绩评分": {
      "score": 15,
@@ -4308,7 +4308,7 @@
     "市场热度": {
      "score": 10,
      "max": 10,
-     "factor": "成交25.0亿"
+     "factor": "成交24.8亿"
     },
     "行业热度": {
      "score": 0,
@@ -4316,12 +4316,12 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 24.02,
-   "hidden_circulation": 17.5,
+   "weighted_amount": 23.87,
+   "hidden_circulation": 17.39,
    "total": 51,
-   "issue_amount": 25.0,
-   "safety_pct": 7.2,
-   "per_share_allotment": 5.2967
+   "issue_amount": 24.84,
+   "safety_pct": 7.1,
+   "per_share_allotment": 5.2628
   },
   {
    "stock_code": "001221",
