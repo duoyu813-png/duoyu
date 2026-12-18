@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-18 11:56:14",
+ "generated_at": "2026-12-18 12:11:29",
  "source": "live",
  "bonds": [
   {
@@ -2884,96 +2884,6 @@
    "per_share_allotment": 1.6683
   },
   {
-   "stock_code": "301141",
-   "stock_name": "中科磁业",
-   "bond_name": "中科磁业转债",
-   "industry": "其他",
-   "total_scale": 6.09,
-   "per_share_amount": 13.38,
-   "progress": "股东大会通过",
-   "progress_date": "2026-11-13",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 37.05,
-   "cb_amount": 13.38,
-   "b_shares": 0.0,
-   "price": 36.69,
-   "change_pct": -2.16,
-   "pb": 3.58,
-   "ma20_price": 37.05,
-   "circ_mv": 3.89,
-   "circ_mv_score_factor": 3.89,
-   "pe": null,
-   "turnover_rate": null,
-   "amount": 6.09,
-   "q1_growth": null,
-   "major_shareholder_ratio": 0.3606,
-   "one_hand_shares": 204,
-   "per_hand_shares": 203.66601806239737,
-   "market": "深",
-   "total_score": 60,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤33.02 | 卖出≥42.19 | 安全垫4.0%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "13.38元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.89亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "暂无数据"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "无"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.1亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 13.38,
-   "hidden_circulation": 3.89,
-   "total": 60,
-   "issue_amount": 6.09,
-   "safety_pct": 4.0,
-   "per_share_allotment": 4.91
-  },
-  {
    "stock_code": "301263",
    "stock_name": "泰恩康",
    "bond_name": "泰恩康转债",
@@ -4592,6 +4502,96 @@
    "issue_amount": 12.0,
    "safety_pct": 2.0,
    "per_share_allotment": 2.9999
+  },
+  {
+   "stock_code": "301141",
+   "stock_name": "中科磁业",
+   "bond_name": "中科磁业转债",
+   "industry": "其他",
+   "total_scale": 6.09,
+   "per_share_amount": 13.38,
+   "progress": "股东大会通过",
+   "progress_date": "2026-11-13",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 37.05,
+   "cb_amount": 13.38,
+   "b_shares": 0.0,
+   "price": 36.69,
+   "change_pct": -2.16,
+   "pb": 3.58,
+   "ma20_price": 37.05,
+   "circ_mv": 3.89,
+   "circ_mv_score_factor": 3.89,
+   "pe": 183.45,
+   "turnover_rate": null,
+   "amount": 6.09,
+   "q1_growth": -54.04,
+   "major_shareholder_ratio": 0.3606,
+   "one_hand_shares": 204,
+   "per_hand_shares": 203.66601806239737,
+   "market": "深",
+   "total_score": 50,
+   "rating": "B",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤33.75 | 卖出≥40.36 | 安全垫4.0%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "13.38元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.89亿"
+    },
+    "业绩评分": {
+     "score": 10,
+     "max": 40,
+     "factor": "Q1增长-54.04%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -5,
+     "max": 0,
+     "factor": "PE=183.45"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.1亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 13.38,
+   "hidden_circulation": 3.89,
+   "total": 50,
+   "issue_amount": 6.09,
+   "safety_pct": 4.0,
+   "per_share_allotment": 4.91
   },
   {
    "stock_code": "301498",
