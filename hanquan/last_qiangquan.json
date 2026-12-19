@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-19 07:49:14",
+ "generated_at": "2026-12-19 08:17:11",
  "source": "live",
  "bonds": [
   {
@@ -3604,96 +3604,6 @@
    "per_share_allotment": 1.1559
   },
   {
-   "stock_code": "301092",
-   "stock_name": "争光股份",
-   "bond_name": "争光股份转债",
-   "industry": "其他",
-   "total_scale": 5.77,
-   "per_share_amount": 10.38,
-   "progress": "交易所受理",
-   "progress_date": "2026-09-04",
-   "registration_date": "2026-09-04",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 40.51,
-   "cb_amount": 10.38,
-   "b_shares": 0.0,
-   "price": 41.33,
-   "change_pct": -2.41,
-   "pb": 2.81,
-   "ma20_price": 40.51,
-   "circ_mv": 2.62,
-   "circ_mv_score_factor": 2.62,
-   "pe": 79.48,
-   "turnover_rate": null,
-   "amount": 5.77,
-   "q1_growth": -27.05,
-   "major_shareholder_ratio": 0.5467,
-   "one_hand_shares": 234,
-   "per_hand_shares": 233.16340381282498,
-   "market": "深",
-   "total_score": 56,
-   "rating": "B",
-   "action": "关注",
-   "action_reason": "中高分+小流通盘，等待注册",
-   "action_price": "买入≤38.02 | 卖出≥45.46 | 安全垫3.1%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "10.38元"
-    },
-    "隐形流通量评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "2.62亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-27.05%"
-    },
-    "潜伏期扣分": {
-     "score": -6,
-     "max": 0,
-     "factor": "2026-09"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "PE=79.48"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交5.8亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 10.38,
-   "hidden_circulation": 2.62,
-   "total": 56,
-   "issue_amount": 5.77,
-   "safety_pct": 3.1,
-   "per_share_allotment": 4.2888
-  },
-  {
    "stock_code": "001282",
    "stock_name": "三联锻造",
    "bond_name": "三联锻造转债",
@@ -4142,6 +4052,96 @@
    "issue_amount": 48.0,
    "safety_pct": 3.7,
    "per_share_allotment": 0.8247
+  },
+  {
+   "stock_code": "301092",
+   "stock_name": "争光股份",
+   "bond_name": "争光股份转债",
+   "industry": "其他",
+   "total_scale": 5.77,
+   "per_share_amount": 10.38,
+   "progress": "交易所受理",
+   "progress_date": "2026-09-04",
+   "registration_date": "2026-09-04",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 40.51,
+   "cb_amount": 10.38,
+   "b_shares": 0.0,
+   "price": 41.33,
+   "change_pct": -2.41,
+   "pb": 2.81,
+   "ma20_price": 40.51,
+   "circ_mv": 2.62,
+   "circ_mv_score_factor": 2.62,
+   "pe": 79.48,
+   "turnover_rate": null,
+   "amount": 5.77,
+   "q1_growth": -27.05,
+   "major_shareholder_ratio": 0.5467,
+   "one_hand_shares": 234,
+   "per_hand_shares": 233.16340381282498,
+   "market": "深",
+   "total_score": 53,
+   "rating": "B",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤38.02 | 卖出≥45.46 | 安全垫3.1%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "10.38元"
+    },
+    "隐形流通量评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "2.62亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-27.05%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-09"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=79.48"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交5.8亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 10.38,
+   "hidden_circulation": 2.62,
+   "total": 53,
+   "issue_amount": 5.77,
+   "safety_pct": 3.1,
+   "per_share_allotment": 4.2888
   },
   {
    "stock_code": "300304",
