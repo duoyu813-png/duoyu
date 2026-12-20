@@ -1,6 +1,6 @@
 {
- "total": 73,
- "generated_at": "2026-12-21 06:59:15",
+ "total": 75,
+ "generated_at": "2026-12-21 07:14:24",
  "source": "live",
  "bonds": [
   {
@@ -3154,6 +3154,96 @@
    "per_share_allotment": 4.0873
   },
   {
+   "stock_code": "002533",
+   "stock_name": "金杯电工",
+   "bond_name": "金杯电工转债",
+   "industry": "化工/材料",
+   "total_scale": 13.67,
+   "per_share_amount": 16.78,
+   "progress": "董事会预案",
+   "progress_date": "2026-12-19",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 10.57,
+   "cb_amount": 16.78,
+   "b_shares": 0.0,
+   "price": 11.1,
+   "change_pct": 1.37,
+   "pb": 1.75,
+   "ma20_price": 10.57,
+   "circ_mv": 9.57,
+   "circ_mv_score_factor": 9.57,
+   "pe": 15.33,
+   "turnover_rate": null,
+   "amount": 13.67,
+   "q1_growth": -3.52,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 537,
+   "per_hand_shares": 536.8990943672275,
+   "market": "深",
+   "total_score": 59,
+   "rating": "B",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤10.21 | 卖出≥12.21 | 安全垫5.0%",
+   "score_details": {
+    "含权量评分": {
+     "score": 20,
+     "max": 30,
+     "factor": "16.78元"
+    },
+    "隐形流通量评分": {
+     "score": 12,
+     "max": 40,
+     "factor": "9.57亿"
+    },
+    "业绩评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "Q1增长-3.52%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=15.33"
+    },
+    "行业加减分": {
+     "score": -3,
+     "max": 10,
+     "factor": "化工/材料"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交13.7亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "化工/材料"
+    }
+   },
+   "weighted_amount": 16.78,
+   "hidden_circulation": 9.57,
+   "total": 59,
+   "issue_amount": 13.67,
+   "safety_pct": 5.0,
+   "per_share_allotment": 1.8625
+  },
+  {
    "stock_code": "603061",
    "stock_name": "金海通",
    "bond_name": "金海通转债",
@@ -5312,6 +5402,96 @@
    "issue_amount": 11.8,
    "safety_pct": 2.6,
    "per_share_allotment": 1.7212
+  },
+  {
+   "stock_code": "688205",
+   "stock_name": "德科立",
+   "bond_name": "德科立转债",
+   "industry": "其他",
+   "total_scale": 12.0,
+   "per_share_amount": 8.83,
+   "progress": "董事会预案",
+   "progress_date": "2026-12-19",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "科创板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 90.82,
+   "cb_amount": 8.83,
+   "b_shares": 0.0,
+   "price": 85.39,
+   "change_pct": -4.7,
+   "pb": 5.65,
+   "ma20_price": 90.82,
+   "circ_mv": 8.4,
+   "circ_mv_score_factor": 8.4,
+   "pe": 177.9,
+   "turnover_rate": null,
+   "amount": 12.0,
+   "q1_growth": 35.08,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 100,
+   "per_hand_shares": 132.69790666666665,
+   "market": "沪",
+   "total_score": 47,
+   "rating": "C",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤78.56 | 卖出≥93.93 | 安全垫3.5%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "8.83元"
+    },
+    "隐形流通量评分": {
+     "score": 12,
+     "max": 40,
+     "factor": "8.40亿"
+    },
+    "业绩评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "Q1增长35.08%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": -15,
+     "max": 0,
+     "factor": "科创板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=177.9"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交12.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 8.83,
+   "hidden_circulation": 8.4,
+   "total": 47,
+   "issue_amount": 12.0,
+   "safety_pct": 3.5,
+   "per_share_allotment": 7.5359
   },
   {
    "stock_code": "600577",
