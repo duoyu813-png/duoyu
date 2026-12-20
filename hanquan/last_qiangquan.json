@@ -1,6 +1,6 @@
 {
  "total": 73,
- "generated_at": "2026-12-21 06:42:09",
+ "generated_at": "2026-12-21 06:59:15",
  "source": "live",
  "bonds": [
   {
@@ -1354,6 +1354,96 @@
    "per_share_allotment": 2.6617
   },
   {
+   "stock_code": "300932",
+   "stock_name": "三友联众",
+   "bond_name": "三友联众转债",
+   "industry": "其他",
+   "total_scale": 6.6,
+   "per_share_amount": 18.86,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-21",
+   "registration_date": "2026-12-21",
+   "approval_date": "",
+   "board": "创业板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 7.6,
+   "cb_amount": 18.86,
+   "b_shares": 0.0,
+   "price": 7.81,
+   "change_pct": -0.76,
+   "pb": 1.96,
+   "ma20_price": 7.6,
+   "circ_mv": 4.62,
+   "circ_mv_score_factor": 4.62,
+   "pe": 39.05,
+   "turnover_rate": null,
+   "amount": 6.6,
+   "q1_growth": 44.57,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 680,
+   "per_hand_shares": 679.0084803030303,
+   "market": "深",
+   "total_score": 72,
+   "rating": "A",
+   "action": "关注建仓",
+   "action_reason": "高分+交易所通过，等待注册后加仓",
+   "action_price": "买入≤7.03 | 卖出≥8.98 | 安全垫5.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 20,
+     "max": 30,
+     "factor": "18.86元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.62亿"
+    },
+    "业绩评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "Q1增长44.57%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": -8,
+     "max": 0,
+     "factor": "创业板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=39.05"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.6亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 18.86,
+   "hidden_circulation": 4.62,
+   "total": 72,
+   "issue_amount": 6.6,
+   "safety_pct": 5.6,
+   "per_share_allotment": 1.4727
+  },
+  {
    "stock_code": "301031",
    "stock_name": "中熔电气",
    "bond_name": "中熔电气转债",
@@ -1532,96 +1622,6 @@
    "issue_amount": 4.73,
    "safety_pct": 5.9,
    "per_share_allotment": 4.5481
-  },
-  {
-   "stock_code": "300932",
-   "stock_name": "三友联众",
-   "bond_name": "三友联众转债",
-   "industry": "其他",
-   "total_scale": 6.6,
-   "per_share_amount": 18.86,
-   "progress": "股东大会通过",
-   "progress_date": "2026-10-16",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "创业板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 7.6,
-   "cb_amount": 18.86,
-   "b_shares": 0.0,
-   "price": 7.81,
-   "change_pct": -0.76,
-   "pb": 1.96,
-   "ma20_price": 7.6,
-   "circ_mv": 4.62,
-   "circ_mv_score_factor": 4.62,
-   "pe": 39.05,
-   "turnover_rate": null,
-   "amount": 6.6,
-   "q1_growth": 44.57,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 680,
-   "per_hand_shares": 679.0084803030303,
-   "market": "深",
-   "total_score": 72,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤7.03 | 卖出≥8.98 | 安全垫5.6%",
-   "score_details": {
-    "含权量评分": {
-     "score": 20,
-     "max": 30,
-     "factor": "18.86元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "4.62亿"
-    },
-    "业绩评分": {
-     "score": 30,
-     "max": 40,
-     "factor": "Q1增长44.57%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": -8,
-     "max": 0,
-     "factor": "创业板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=39.05"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.6亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 18.86,
-   "hidden_circulation": 4.62,
-   "total": 72,
-   "issue_amount": 6.6,
-   "safety_pct": 5.6,
-   "per_share_allotment": 1.4727
   },
   {
    "stock_code": "301479",
@@ -4510,8 +4510,8 @@
    "industry": "其他",
    "total_scale": 12.0,
    "per_share_amount": 6.81,
-   "progress": "交易所受理",
-   "progress_date": "2026-06-08",
+   "progress": "上市委通过",
+   "progress_date": "2026-12-21",
    "registration_date": "2026-06-08",
    "approval_date": "",
    "board": "主板",
