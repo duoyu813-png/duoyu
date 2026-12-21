@@ -1,6 +1,6 @@
 {
  "total": 75,
- "generated_at": "2026-12-21 08:57:43",
+ "generated_at": "2026-12-21 09:11:41",
  "source": "live",
  "bonds": [
   {
@@ -1174,96 +1174,6 @@
    "per_share_allotment": 9.194
   },
   {
-   "stock_code": "301376",
-   "stock_name": "致欧科技",
-   "bond_name": "致欧科技转债",
-   "industry": "AI/科技",
-   "total_scale": 5.14,
-   "per_share_amount": 5.65,
-   "progress": "交易所受理",
-   "progress_date": "2026-12-03",
-   "registration_date": "2026-12-03",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 22.47,
-   "cb_amount": 5.65,
-   "b_shares": 0.0,
-   "price": 22.59,
-   "change_pct": 1.16,
-   "pb": 2.5,
-   "ma20_price": 22.47,
-   "circ_mv": 2.47,
-   "circ_mv_score_factor": 2.47,
-   "pe": 29.72,
-   "turnover_rate": null,
-   "amount": 5.14,
-   "q1_growth": -32.2,
-   "major_shareholder_ratio": 0.5189,
-   "one_hand_shares": 784,
-   "per_hand_shares": 783.0135700389105,
-   "market": "深",
-   "total_score": 73,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤20.33 | 卖出≥25.98 | 安全垫1.7%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "5.65元"
-    },
-    "隐形流通量评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "2.47亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-32.2%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-12"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=29.72"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交5.1亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 5.65,
-   "hidden_circulation": 2.47,
-   "total": 73,
-   "issue_amount": 5.14,
-   "safety_pct": 1.7,
-   "per_share_allotment": 1.2771
-  },
-  {
    "stock_code": "688360",
    "stock_name": "德马科技",
    "bond_name": "德马科技转债",
@@ -1892,6 +1802,96 @@
    "issue_amount": 80.0,
    "safety_pct": 27.7,
    "per_share_allotment": 1.8
+  },
+  {
+   "stock_code": "301376",
+   "stock_name": "致欧科技",
+   "bond_name": "致欧科技转债",
+   "industry": "AI/科技",
+   "total_scale": 5.14,
+   "per_share_amount": 5.65,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-03",
+   "registration_date": "2026-12-03",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 22.47,
+   "cb_amount": 5.65,
+   "b_shares": 0.0,
+   "price": 22.59,
+   "change_pct": 1.16,
+   "pb": 2.5,
+   "ma20_price": 22.47,
+   "circ_mv": 3.12,
+   "circ_mv_score_factor": 3.12,
+   "pe": 29.72,
+   "turnover_rate": null,
+   "amount": 5.14,
+   "q1_growth": -32.2,
+   "major_shareholder_ratio": 0.3939,
+   "one_hand_shares": 784,
+   "per_hand_shares": 783.0135700389105,
+   "market": "深",
+   "total_score": 68,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤20.33 | 卖出≥25.98 | 安全垫1.7%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "5.65元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.12亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-32.2%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=29.72"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交5.1亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 5.65,
+   "hidden_circulation": 3.12,
+   "total": 68,
+   "issue_amount": 5.14,
+   "safety_pct": 1.7,
+   "per_share_allotment": 1.2771
   },
   {
    "stock_code": "301446",
