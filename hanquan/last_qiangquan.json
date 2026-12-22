@@ -1,6 +1,6 @@
 {
- "total": 75,
- "generated_at": "2026-12-22 07:56:22",
+ "total": 77,
+ "generated_at": "2026-12-22 08:14:34",
  "source": "live",
  "bonds": [
   {
@@ -272,6 +272,96 @@
    "issue_amount": 7.0,
    "safety_pct": 6.8,
    "per_share_allotment": 4.7513
+  },
+  {
+   "stock_code": "688557",
+   "stock_name": "兰剑智能",
+   "bond_name": "兰剑智能转债",
+   "industry": "AI/科技",
+   "total_scale": 6.0,
+   "per_share_amount": 21.18,
+   "progress": "董事会预案",
+   "progress_date": "2026-12-22",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "科创板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 17.88,
+   "cb_amount": 21.18,
+   "b_shares": 0.0,
+   "price": 19.1,
+   "change_pct": 3.97,
+   "pb": 2.27,
+   "ma20_price": 17.88,
+   "circ_mv": 4.2,
+   "circ_mv_score_factor": 4.2,
+   "pe": 159.17,
+   "turnover_rate": null,
+   "amount": 6.0,
+   "q1_growth": 95.0,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 200,
+   "per_hand_shares": 247.20421333333334,
+   "market": "沪",
+   "total_score": 93,
+   "rating": "A+",
+   "action": "关注",
+   "action_reason": "高分标的，等待更明确信号",
+   "action_price": "买入≤17.19 | 卖出≥21.96 | 安全垫7.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 25,
+     "max": 30,
+     "factor": "21.18元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.20亿"
+    },
+    "业绩评分": {
+     "score": 35,
+     "max": 40,
+     "factor": "Q1增长95.0%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": -10,
+     "max": 0,
+     "factor": "科创板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=159.17"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.0亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 21.18,
+   "hidden_circulation": 4.2,
+   "total": 93,
+   "issue_amount": 6.0,
+   "safety_pct": 7.9,
+   "per_share_allotment": 4.0452
   },
   {
    "stock_code": "603409",
@@ -5222,6 +5312,96 @@
    "issue_amount": 22.59,
    "safety_pct": 3.9,
    "per_share_allotment": 1.7247
+  },
+  {
+   "stock_code": "603228",
+   "stock_name": "景旺电子",
+   "bond_name": "景旺电子转债",
+   "industry": "AI/科技",
+   "total_scale": 45.19,
+   "per_share_amount": 7.28,
+   "progress": "董事会预案",
+   "progress_date": "2026-12-22",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 61.2,
+   "cb_amount": 7.81,
+   "b_shares": 0.0,
+   "price": 57.7,
+   "change_pct": -0.22,
+   "pb": 3.33,
+   "ma20_price": 61.2,
+   "circ_mv": 31.63,
+   "circ_mv_score_factor": 31.63,
+   "pe": 60.1,
+   "turnover_rate": null,
+   "amount": 45.19,
+   "q1_growth": -28.37,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 200,
+   "per_hand_shares": 237.93543416685108,
+   "market": "沪",
+   "total_score": 49,
+   "rating": "C",
+   "action": "小仓关注",
+   "action_reason": "低分但属AI板块，小仓参与",
+   "action_price": "买入≤53.08 | 卖出≥63.47 | 安全垫2.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "7.28元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "31.63亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-28.37%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=60.1"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交45.2亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 7.28,
+   "hidden_circulation": 31.63,
+   "total": 49,
+   "issue_amount": 45.19,
+   "safety_pct": 2.6,
+   "per_share_allotment": 4.2028
   },
   {
    "stock_code": "300304",
