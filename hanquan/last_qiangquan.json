@@ -1,6 +1,6 @@
 {
- "total": 77,
- "generated_at": "2026-12-23 06:55:40",
+ "total": 76,
+ "generated_at": "2026-12-23 07:11:55",
  "source": "live",
  "bonds": [
   {
@@ -4504,96 +4504,6 @@
    "per_share_allotment": 1.3684
   },
   {
-   "stock_code": "002978",
-   "stock_name": "安宁股份",
-   "bond_name": "安宁股份转债",
-   "industry": "其他",
-   "total_scale": 24.84,
-   "per_share_amount": 23.97,
-   "progress": "交易所受理",
-   "progress_date": "2026-10-08",
-   "registration_date": "2026-10-08",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 21.74,
-   "cb_amount": 23.97,
-   "b_shares": 0.0,
-   "price": 21.96,
-   "change_pct": -0.72,
-   "pb": 1.16,
-   "ma20_price": 21.74,
-   "circ_mv": 17.39,
-   "circ_mv_score_factor": 17.39,
-   "pe": 16.91,
-   "turnover_rate": null,
-   "amount": 24.84,
-   "q1_growth": -33.59,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 191,
-   "per_hand_shares": 190.01206038647345,
-   "market": "深",
-   "total_score": 51,
-   "rating": "B",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤20.2 | 卖出≥24.16 | 安全垫7.2%",
-   "score_details": {
-    "含权量评分": {
-     "score": 25,
-     "max": 30,
-     "factor": "23.97元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "17.39亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-33.59%"
-    },
-    "潜伏期扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "2026-10"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=16.91"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交24.8亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 23.97,
-   "hidden_circulation": 17.39,
-   "total": 51,
-   "issue_amount": 24.84,
-   "safety_pct": 7.2,
-   "per_share_allotment": 5.2628
-  },
-  {
    "stock_code": "001221",
    "stock_name": "悍高集团",
    "bond_name": "悍高集团转债",
@@ -4954,6 +4864,96 @@
    "per_share_allotment": 2.0555
   },
   {
+   "stock_code": "603298",
+   "stock_name": "杭叉集团",
+   "bond_name": "杭叉集团转债",
+   "industry": "其他",
+   "total_scale": 22.59,
+   "per_share_amount": 6.53,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-23",
+   "registration_date": "2026-12-23",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 23.95,
+   "cb_amount": 6.53,
+   "b_shares": 0.0,
+   "price": 26.43,
+   "change_pct": 2.24,
+   "pb": 2.72,
+   "ma20_price": 23.95,
+   "circ_mv": 15.81,
+   "circ_mv_score_factor": 15.81,
+   "pe": 18.35,
+   "turnover_rate": null,
+   "amount": 22.59,
+   "q1_growth": 9.17,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 300,
+   "per_hand_shares": 579.8194108012394,
+   "market": "沪",
+   "total_score": 49,
+   "rating": "C",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤24.32 | 卖出≥29.07 | 安全垫3.8%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "6.53元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "15.81亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长9.17%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=18.35"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交22.6亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 6.53,
+   "hidden_circulation": 15.81,
+   "total": 49,
+   "issue_amount": 22.59,
+   "safety_pct": 3.8,
+   "per_share_allotment": 1.7247
+  },
+  {
    "stock_code": "601528",
    "stock_name": "瑞丰银行",
    "bond_name": "瑞丰银行转债",
@@ -5132,96 +5132,6 @@
    "issue_amount": 110.0,
    "safety_pct": 14.9,
    "per_share_allotment": 2.7353
-  },
-  {
-   "stock_code": "603298",
-   "stock_name": "杭叉集团",
-   "bond_name": "杭叉集团转债",
-   "industry": "其他",
-   "total_scale": 22.59,
-   "per_share_amount": 6.53,
-   "progress": "股东大会通过",
-   "progress_date": "2026-10-20",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 23.95,
-   "cb_amount": 6.53,
-   "b_shares": 0.0,
-   "price": 26.43,
-   "change_pct": 2.24,
-   "pb": 2.72,
-   "ma20_price": 23.95,
-   "circ_mv": 15.81,
-   "circ_mv_score_factor": 15.81,
-   "pe": 18.35,
-   "turnover_rate": null,
-   "amount": 22.59,
-   "q1_growth": 9.17,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 300,
-   "per_hand_shares": 579.8194108012394,
-   "market": "沪",
-   "total_score": 49,
-   "rating": "C",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤24.32 | 卖出≥29.07 | 安全垫3.8%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "6.53元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "15.81亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长9.17%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=18.35"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交22.6亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 6.53,
-   "hidden_circulation": 15.81,
-   "total": 49,
-   "issue_amount": 22.59,
-   "safety_pct": 3.8,
-   "per_share_allotment": 1.7247
   },
   {
    "stock_code": "603228",
