@@ -1,6 +1,6 @@
 {
  "total": 77,
- "generated_at": "2026-12-26 07:55:55",
+ "generated_at": "2026-12-26 08:09:38",
  "source": "live",
  "bonds": [
   {
@@ -5764,96 +5764,6 @@
    "per_share_allotment": 4.91
   },
   {
-   "stock_code": "300739",
-   "stock_name": "明阳电路",
-   "bond_name": "明阳电路转债",
-   "industry": "其他",
-   "total_scale": 12.0,
-   "per_share_amount": 18.33,
-   "progress": "交易所受理",
-   "progress_date": "2026-08-12",
-   "registration_date": "2026-08-12",
-   "approval_date": "",
-   "board": "创业板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 20.85,
-   "cb_amount": 18.33,
-   "b_shares": 0.0,
-   "price": 17.53,
-   "change_pct": -5.85,
-   "pb": 2.3,
-   "ma20_price": 20.85,
-   "circ_mv": 8.4,
-   "circ_mv_score_factor": 8.4,
-   "pe": 109.56,
-   "turnover_rate": null,
-   "amount": 12.0,
-   "q1_growth": 21.73,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 312,
-   "per_hand_shares": 311.1417975,
-   "market": "深",
-   "total_score": 43,
-   "rating": "C",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤16.13 | 卖出≥19.28 | 安全垫5.5%",
-   "score_details": {
-    "含权量评分": {
-     "score": 20,
-     "max": 30,
-     "factor": "18.33元"
-    },
-    "隐形流通量评分": {
-     "score": 12,
-     "max": 40,
-     "factor": "8.40亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长21.73%"
-    },
-    "潜伏期扣分": {
-     "score": -9,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": -10,
-     "max": 0,
-     "factor": "创业板"
-    },
-    "PE扣分": {
-     "score": -5,
-     "max": 0,
-     "factor": "PE=109.56"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交12.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 18.33,
-   "hidden_circulation": 8.4,
-   "total": 43,
-   "issue_amount": 12.0,
-   "safety_pct": 5.5,
-   "per_share_allotment": 3.214
-  },
-  {
    "stock_code": "300952",
    "stock_name": "恒辉安防",
    "bond_name": "恒辉安防转债",
@@ -6212,6 +6122,96 @@
    "issue_amount": 24.8,
    "safety_pct": 3.1,
    "per_share_allotment": 1.6177
+  },
+  {
+   "stock_code": "300739",
+   "stock_name": "明阳电路",
+   "bond_name": "明阳电路转债",
+   "industry": "其他",
+   "total_scale": 12.0,
+   "per_share_amount": 18.33,
+   "progress": "交易所受理",
+   "progress_date": "2026-08-12",
+   "registration_date": "2026-08-12",
+   "approval_date": "",
+   "board": "创业板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 20.85,
+   "cb_amount": 18.33,
+   "b_shares": 0.0,
+   "price": 17.53,
+   "change_pct": -5.85,
+   "pb": 2.3,
+   "ma20_price": 20.85,
+   "circ_mv": 8.4,
+   "circ_mv_score_factor": 8.4,
+   "pe": 109.56,
+   "turnover_rate": null,
+   "amount": 12.0,
+   "q1_growth": 21.73,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 312,
+   "per_hand_shares": 311.1417975,
+   "market": "深",
+   "total_score": 40,
+   "rating": "C",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤16.13 | 卖出≥19.28 | 安全垫5.5%",
+   "score_details": {
+    "含权量评分": {
+     "score": 20,
+     "max": 30,
+     "factor": "18.33元"
+    },
+    "隐形流通量评分": {
+     "score": 12,
+     "max": 40,
+     "factor": "8.40亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长21.73%"
+    },
+    "潜伏期扣分": {
+     "score": -12,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": -10,
+     "max": 0,
+     "factor": "创业板"
+    },
+    "PE扣分": {
+     "score": -5,
+     "max": 0,
+     "factor": "PE=109.56"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交12.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 18.33,
+   "hidden_circulation": 8.4,
+   "total": 40,
+   "issue_amount": 12.0,
+   "safety_pct": 5.5,
+   "per_share_allotment": 3.214
   },
   {
    "stock_code": "300893",
