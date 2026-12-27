@@ -251,6 +251,47 @@ def fetch_strategies(max_attempts: int = 6):
     return {}
 
 
+def fetch_strategies_from_snapshot():
+    """优先复用 sitegen 已生成的 dist/data.json（与网站同源同口径）。
+
+    背景：轮动推送若自己再抓一遍行情，「剩余规模」逐债抓取偶发失败会回退成
+    「发行规模」，把「发行>5亿但剩余<5亿」的债误杀，导致推送结果与网站不一致
+    （如网站 24 只、推送 17 只）。直接复用 sitegen 落盘的快照可彻底消除该偏差，
+    同时省去一次 300+ 请求的重复抓取。快照缺失 / 非今日 / 为空时回退独立抓取。
+    """
+    from strategies.cb_strategies import run_all_strategies
+    from sitegen import _build_bond_dicts
+
+    dist_path = os.path.join(BASE, "dist", "data.json")
+    snapshot = None
+    if os.path.exists(dist_path):
+        try:
+            with open(dist_path, "r", encoding="utf-8") as f:
+                snapshot = json.load(f)
+        except Exception as e:
+            print(f"[notify] 读取 dist/data.json 失败: {e}，回退到独立抓取")
+            snapshot = None
+
+    if snapshot:
+        gen = str(snapshot.get("generated_at") or "").strip()
+        cb = snapshot.get("cb") or []
+        fresh = False
+        try:
+            gen_dt = datetime.strptime(gen, "%Y-%m-%d %H:%M:%S")
+            fresh = gen_dt.date() == _now_bj().date()
+        except ValueError:
+            fresh = False
+        if not fresh:
+            print(f"[notify] dist/data.json 非今日生成（{gen or '无时间戳'}），回退到独立抓取")
+        elif not cb:
+            print("[notify] dist/data.json 中 cb 为空，回退到独立抓取")
+        else:
+            print(f"[notify] 复用 dist/data.json（生成于 {gen}，{len(cb)} 只），与网站同源")
+            return run_all_strategies(_build_bond_dicts(cb))
+
+    return fetch_strategies()
+
+
 def _now_bj() -> datetime:
     """当前北京时间（Actions runner 为 UTC，统一 +8 后使用）"""
     return datetime.utcnow() + timedelta(hours=8)
@@ -301,7 +342,7 @@ def push_rotation(force: bool = False):
         print(f"[notify] 本周 {ltd} 轮动已推送过，跳过去重")
         return True
 
-    results = fetch_strategies()
+    results = fetch_strategies_from_snapshot()
     if not results:
         print("[notify] 无策略数据，跳过轮动推送")
         return False
