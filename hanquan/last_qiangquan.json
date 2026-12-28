@@ -1,6 +1,6 @@
 {
  "total": 77,
- "generated_at": "2026-12-28 09:25:39",
+ "generated_at": "2026-12-28 09:40:59",
  "source": "live",
  "bonds": [
   {
@@ -9,7 +9,7 @@
    "bond_name": "天益医疗转债",
    "industry": "医药",
    "total_scale": 5.0,
-   "per_share_amount": 17.72,
+   "per_share_amount": 17.99,
    "progress": "董事会预案",
    "progress_date": "2026-11-11",
    "registration_date": "",
@@ -18,15 +18,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 34.53,
-   "cb_amount": 17.87,
+   "cb_amount": 17.99,
    "b_shares": 0.0,
-   "price": 34.58,
-   "change_pct": 0.88,
-   "pb": 2.71,
+   "price": 34.06,
+   "change_pct": -0.64,
+   "pb": 2.67,
    "ma20_price": 34.53,
    "circ_mv": 2.43,
    "circ_mv_score_factor": 2.43,
-   "pe": 54.75,
+   "pe": 53.93,
    "turnover_rate": null,
    "amount": 5.0,
    "q1_growth": 90.62,
@@ -38,12 +38,12 @@
    "rating": "A+",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤31.12 | 卖出≥39.77 | 安全垫5.3%",
+   "action_price": "买入≤30.65 | 卖出≥39.17 | 安全垫5.4%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "17.72元"
+     "factor": "17.99元"
     },
     "隐形流通量评分": {
      "score": 25,
@@ -68,7 +68,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=54.75"
+     "factor": "PE=53.93"
     },
     "行业加减分": {
      "score": 5,
@@ -86,11 +86,11 @@
      "factor": "医药"
     }
    },
-   "weighted_amount": 17.72,
+   "weighted_amount": 17.99,
    "hidden_circulation": 2.43,
    "total": 98,
    "issue_amount": 5.0,
-   "safety_pct": 5.3,
+   "safety_pct": 5.4,
    "per_share_allotment": 6.1267
   },
   {
@@ -99,7 +99,7 @@
    "bond_name": "信凯科技转债",
    "industry": "AI/科技",
    "total_scale": 4.23,
-   "per_share_amount": 16.71,
+   "per_share_amount": 16.58,
    "progress": "董事会预案",
    "progress_date": "2026-07-08",
    "registration_date": "",
@@ -110,13 +110,13 @@
    "convert_price": 27.36,
    "cb_amount": 16.54,
    "b_shares": 0.0,
-   "price": 27.0,
-   "change_pct": -1.03,
-   "pb": 2.46,
+   "price": 27.22,
+   "change_pct": -0.22,
+   "pb": 2.48,
    "ma20_price": 27.36,
    "circ_mv": 1.27,
    "circ_mv_score_factor": 1.27,
-   "pe": 25.96,
+   "pe": 26.17,
    "turnover_rate": null,
    "amount": 4.23,
    "q1_growth": 3.05,
@@ -128,12 +128,12 @@
    "rating": "A+",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤24.3 | 卖出≥31.05 | 安全垫5.0%",
+   "action_price": "买入≤24.5 | 卖出≥31.3 | 安全垫5.0%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "16.71元"
+     "factor": "16.58元"
     },
     "隐形流通量评分": {
      "score": 30,
@@ -158,7 +158,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=25.96"
+     "factor": "PE=26.17"
     },
     "行业加减分": {
      "score": 8,
@@ -176,7 +176,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 16.71,
+   "weighted_amount": 16.58,
    "hidden_circulation": 1.27,
    "total": 98,
    "issue_amount": 4.23,
@@ -189,7 +189,7 @@
    "bond_name": "中瑞股份转债",
    "industry": "其他",
    "total_scale": 7.0,
-   "per_share_amount": 23.84,
+   "per_share_amount": 23.77,
    "progress": "交易所受理",
    "progress_date": "2026-12-14",
    "registration_date": "2026-12-14",
@@ -198,15 +198,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 20.08,
-   "cb_amount": 24.0,
+   "cb_amount": 23.76,
    "b_shares": 0.0,
-   "price": 19.93,
-   "change_pct": 0.66,
+   "price": 19.99,
+   "change_pct": 0.96,
    "pb": 1.44,
    "ma20_price": 20.08,
    "circ_mv": 3.49,
    "circ_mv_score_factor": 3.49,
-   "pe": 48.56,
+   "pe": 48.71,
    "turnover_rate": null,
    "amount": 7.0,
    "q1_growth": 100.33,
@@ -218,12 +218,12 @@
    "rating": "A+",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤17.94 | 卖出≥22.92 | 安全垫7.1%",
+   "action_price": "买入≤17.99 | 卖出≥22.99 | 安全垫7.1%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "23.84元"
+     "factor": "23.77元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -248,7 +248,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=48.56"
+     "factor": "PE=48.71"
     },
     "行业加减分": {
      "score": 0,
@@ -266,7 +266,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 23.84,
+   "weighted_amount": 23.77,
    "hidden_circulation": 3.49,
    "total": 95,
    "issue_amount": 7.0,
@@ -279,7 +279,7 @@
    "bond_name": "兰剑智能转债",
    "industry": "AI/科技",
    "total_scale": 6.0,
-   "per_share_amount": 22.88,
+   "per_share_amount": 22.61,
    "progress": "董事会预案",
    "progress_date": "2026-12-22",
    "registration_date": "",
@@ -288,15 +288,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 18.46,
-   "cb_amount": 22.76,
+   "cb_amount": 22.61,
    "b_shares": 0.0,
-   "price": 17.68,
-   "change_pct": -0.51,
-   "pb": 2.1,
+   "price": 17.89,
+   "change_pct": 0.68,
+   "pb": 2.12,
    "ma20_price": 18.46,
    "circ_mv": 4.2,
    "circ_mv_score_factor": 4.2,
-   "pe": 147.33,
+   "pe": 149.08,
    "turnover_rate": null,
    "amount": 6.0,
    "q1_growth": 95.0,
@@ -308,12 +308,12 @@
    "rating": "A+",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤15.91 | 卖出≥20.33 | 安全垫8.5%",
+   "action_price": "买入≤16.1 | 卖出≥20.57 | 安全垫8.4%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "22.88元"
+     "factor": "22.61元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -338,7 +338,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=147.33"
+     "factor": "PE=149.08"
     },
     "行业加减分": {
      "score": 8,
@@ -356,11 +356,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 22.88,
+   "weighted_amount": 22.61,
    "hidden_circulation": 4.2,
    "total": 93,
    "issue_amount": 6.0,
-   "safety_pct": 8.5,
+   "safety_pct": 8.4,
    "per_share_allotment": 4.0452
   },
   {
@@ -369,7 +369,7 @@
    "bond_name": "汇通控股转债",
    "industry": "交通运输",
    "total_scale": 5.0,
-   "per_share_amount": 18.04,
+   "per_share_amount": 18.1,
    "progress": "股东大会通过",
    "progress_date": "2026-05-09",
    "registration_date": "",
@@ -378,15 +378,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 14.62,
-   "cb_amount": 17.93,
+   "cb_amount": 18.1,
    "b_shares": 0.0,
-   "price": 14.76,
-   "change_pct": -0.61,
-   "pb": 1.76,
+   "price": 14.71,
+   "change_pct": -0.94,
+   "pb": 1.75,
    "ma20_price": 14.62,
    "circ_mv": 1.5,
    "circ_mv_score_factor": 1.5,
-   "pe": 11.18,
+   "pe": 11.14,
    "turnover_rate": null,
    "amount": 5.0,
    "q1_growth": 43.14,
@@ -398,12 +398,12 @@
    "rating": "A+",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤13.28 | 卖出≥16.97 | 安全垫10.2%",
+   "action_price": "买入≤13.24 | 卖出≥16.92 | 安全垫10.2%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "18.04元"
+     "factor": "18.10元"
     },
     "隐形流通量评分": {
      "score": 30,
@@ -428,7 +428,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=11.18"
+     "factor": "PE=11.14"
     },
     "行业加减分": {
      "score": 0,
@@ -446,7 +446,7 @@
      "factor": "交通运输"
     }
    },
-   "weighted_amount": 18.04,
+   "weighted_amount": 18.1,
    "hidden_circulation": 1.5,
    "total": 90,
    "issue_amount": 5.0,
@@ -459,7 +459,7 @@
    "bond_name": "古麒绒材转债",
    "industry": "其他",
    "total_scale": 8.3,
-   "per_share_amount": 31.53,
+   "per_share_amount": 31.39,
    "progress": "董事会预案",
    "progress_date": "2026-12-15",
    "registration_date": "",
@@ -468,15 +468,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 14.28,
-   "cb_amount": 31.16,
+   "cb_amount": 31.42,
    "b_shares": 0.0,
-   "price": 13.16,
-   "change_pct": -1.2,
+   "price": 13.22,
+   "change_pct": -0.75,
    "pb": 1.54,
    "ma20_price": 14.28,
    "circ_mv": 4.89,
    "circ_mv_score_factor": 4.89,
-   "pe": 16.45,
+   "pe": 16.52,
    "turnover_rate": null,
    "amount": 8.3,
    "q1_growth": 4.9,
@@ -488,12 +488,12 @@
    "rating": "A+",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤11.84 | 卖出≥15.13 | 安全垫9.5%",
+   "action_price": "买入≤11.9 | 卖出≥15.2 | 安全垫9.4%",
    "score_details": {
     "含权量评分": {
      "score": 30,
      "max": 30,
-     "factor": "31.53元"
+     "factor": "31.39元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -518,7 +518,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=16.45"
+     "factor": "PE=16.52"
     },
     "行业加减分": {
      "score": 0,
@@ -536,11 +536,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 31.53,
+   "weighted_amount": 31.39,
    "hidden_circulation": 4.89,
    "total": 85,
    "issue_amount": 8.3,
-   "safety_pct": 9.5,
+   "safety_pct": 9.4,
    "per_share_allotment": 4.15
   },
   {
@@ -549,7 +549,7 @@
    "bond_name": "云汉芯城转债",
    "industry": "其他",
    "total_scale": 7.45,
-   "per_share_amount": 10.89,
+   "per_share_amount": 10.75,
    "progress": "董事会预案",
    "progress_date": "2026-11-20",
    "registration_date": "",
@@ -558,15 +558,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 85.09,
-   "cb_amount": 10.73,
+   "cb_amount": 10.77,
    "b_shares": 0.0,
-   "price": 80.84,
-   "change_pct": -1.47,
-   "pb": 4.58,
+   "price": 81.89,
+   "change_pct": -0.2,
+   "pb": 4.63,
    "ma20_price": 85.09,
    "circ_mv": 4.75,
    "circ_mv_score_factor": 4.75,
-   "pe": 25.58,
+   "pe": 25.91,
    "turnover_rate": null,
    "amount": 7.45,
    "q1_growth": 152.0,
@@ -578,12 +578,12 @@
    "rating": "A+",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤72.76 | 卖出≥92.97 | 安全垫3.3%",
+   "action_price": "买入≤73.7 | 卖出≥94.17 | 安全垫3.2%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.89元"
+     "factor": "10.75元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -608,7 +608,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=25.58"
+     "factor": "PE=25.91"
     },
     "行业加减分": {
      "score": 0,
@@ -626,11 +626,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 10.89,
+   "weighted_amount": 10.75,
    "hidden_circulation": 4.75,
    "total": 85,
    "issue_amount": 7.45,
-   "safety_pct": 3.3,
+   "safety_pct": 3.2,
    "per_share_allotment": 8.8008
   },
   {
@@ -639,7 +639,7 @@
    "bond_name": "乔锋智能转债",
    "industry": "AI/科技",
    "total_scale": 11.5,
-   "per_share_amount": 8.9,
+   "per_share_amount": 8.56,
    "progress": "股东大会通过",
    "progress_date": "2026-05-19",
    "registration_date": "",
@@ -648,15 +648,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 96.23,
-   "cb_amount": 8.69,
+   "cb_amount": 8.51,
    "b_shares": 0.0,
-   "price": 107.0,
-   "change_pct": -2.37,
-   "pb": 4.53,
+   "price": 111.21,
+   "change_pct": 1.47,
+   "pb": 4.74,
    "ma20_price": 96.23,
    "circ_mv": 3.59,
    "circ_mv_score_factor": 3.59,
-   "pe": 30.4,
+   "pe": 31.59,
    "turnover_rate": null,
    "amount": 11.5,
    "q1_growth": 41.98,
@@ -668,12 +668,12 @@
    "rating": "A+",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤96.3 | 卖出≥123.05 | 安全垫2.6%",
+   "action_price": "买入≤100.09 | 卖出≥127.89 | 安全垫2.5%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.90元"
+     "factor": "8.56元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -698,7 +698,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=30.4"
+     "factor": "PE=31.59"
     },
     "行业加减分": {
      "score": 8,
@@ -716,11 +716,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 8.9,
+   "weighted_amount": 8.56,
    "hidden_circulation": 3.59,
    "total": 83,
    "issue_amount": 11.5,
-   "safety_pct": 2.6,
+   "safety_pct": 2.5,
    "per_share_allotment": 9.523
   },
   {
@@ -729,7 +729,7 @@
    "bond_name": "壹连转债",
    "industry": "AI/科技",
    "total_scale": 11.8,
-   "per_share_amount": 22.26,
+   "per_share_amount": 21.97,
    "progress": "发行中",
    "progress_date": "2026-12-25",
    "registration_date": "2026-06-11",
@@ -740,13 +740,13 @@
    "convert_price": 48.48,
    "cb_amount": 19.62,
    "b_shares": 0.0,
-   "price": 41.31,
-   "change_pct": -1.01,
-   "pb": 1.98,
+   "price": 41.85,
+   "change_pct": 0.29,
+   "pb": 2.01,
    "ma20_price": 47.01,
    "circ_mv": 4.04,
    "circ_mv_score_factor": 4.04,
-   "pe": 13.41,
+   "pe": 13.59,
    "turnover_rate": null,
    "amount": 11.8,
    "q1_growth": 17.45,
@@ -758,12 +758,12 @@
    "rating": "A",
    "action": "关注",
    "action_reason": "高分标的，等待更明确信号",
-   "action_price": "买入≤37.18 | 卖出≥47.51 | 安全垫6.7%",
+   "action_price": "买入≤37.66 | 卖出≥48.13 | 安全垫6.6%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "22.26元"
+     "factor": "21.97元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -788,7 +788,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=13.41"
+     "factor": "PE=13.59"
     },
     "行业加减分": {
      "score": 8,
@@ -806,11 +806,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 22.26,
+   "weighted_amount": 21.97,
    "hidden_circulation": 4.04,
    "total": 78,
    "issue_amount": 11.8,
-   "safety_pct": 6.7,
+   "safety_pct": 6.6,
    "per_share_allotment": 9.194
   },
   {
@@ -819,7 +819,7 @@
    "bond_name": "德马科技转债",
    "industry": "AI/科技",
    "total_scale": 7.02,
-   "per_share_amount": 15.84,
+   "per_share_amount": 15.87,
    "progress": "股东大会通过",
    "progress_date": "2026-11-05",
    "registration_date": "",
@@ -828,15 +828,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 18.08,
-   "cb_amount": 15.89,
+   "cb_amount": 15.87,
    "b_shares": 0.0,
-   "price": 16.8,
-   "change_pct": 0.3,
-   "pb": 2.97,
+   "price": 16.77,
+   "change_pct": 0.12,
+   "pb": 2.96,
    "ma20_price": 18.08,
    "circ_mv": 4.91,
    "circ_mv_score_factor": 4.91,
-   "pe": 30.0,
+   "pe": 29.95,
    "turnover_rate": null,
    "amount": 7.02,
    "q1_growth": 17.14,
@@ -848,12 +848,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤15.12 | 卖出≥19.32 | 安全垫8.9%",
+   "action_price": "买入≤15.09 | 卖出≥19.29 | 安全垫8.9%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "15.84元"
+     "factor": "15.87元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -878,7 +878,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=30.0"
+     "factor": "PE=29.95"
     },
     "行业加减分": {
      "score": 8,
@@ -896,7 +896,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 15.84,
+   "weighted_amount": 15.87,
    "hidden_circulation": 4.91,
    "total": 78,
    "issue_amount": 7.02,
@@ -904,102 +904,12 @@
    "per_share_allotment": 2.6617
   },
   {
-   "stock_code": "300932",
-   "stock_name": "三友联众",
-   "bond_name": "三友联众转债",
-   "industry": "其他",
-   "total_scale": 6.6,
-   "per_share_amount": 20.09,
-   "progress": "交易所受理",
-   "progress_date": "2026-12-21",
-   "registration_date": "2026-12-21",
-   "approval_date": "",
-   "board": "创业板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 7.72,
-   "cb_amount": 19.9,
-   "b_shares": 0.0,
-   "price": 7.33,
-   "change_pct": -0.95,
-   "pb": 1.84,
-   "ma20_price": 7.72,
-   "circ_mv": 4.62,
-   "circ_mv_score_factor": 4.62,
-   "pe": 36.65,
-   "turnover_rate": null,
-   "amount": 6.6,
-   "q1_growth": 44.57,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 680,
-   "per_hand_shares": 679.0084803030303,
-   "market": "深",
-   "total_score": 77,
-   "rating": "A",
-   "action": "关注建仓",
-   "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤6.6 | 卖出≥8.43 | 安全垫6.0%",
-   "score_details": {
-    "含权量评分": {
-     "score": 25,
-     "max": 30,
-     "factor": "20.09元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "4.62亿"
-    },
-    "业绩评分": {
-     "score": 30,
-     "max": 40,
-     "factor": "Q1增长44.57%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-12"
-    },
-    "300/688折扣": {
-     "score": -8,
-     "max": 0,
-     "factor": "创业板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=36.65"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.6亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 20.09,
-   "hidden_circulation": 4.62,
-   "total": 77,
-   "issue_amount": 6.6,
-   "safety_pct": 6.0,
-   "per_share_allotment": 1.4727
-  },
-  {
    "stock_code": "301585",
    "stock_name": "蓝宇股份",
    "bond_name": "蓝宇股份转债",
    "industry": "其他",
    "total_scale": 4.231,
-   "per_share_amount": 18.38,
+   "per_share_amount": 18.33,
    "progress": "交易所受理",
    "progress_date": "2026-10-16",
    "registration_date": "2026-10-16",
@@ -1008,15 +918,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 24.02,
-   "cb_amount": 18.27,
+   "cb_amount": 18.33,
    "b_shares": 0.0,
-   "price": 22.14,
-   "change_pct": -0.58,
+   "price": 22.19,
+   "change_pct": -0.36,
    "pb": 2.26,
    "ma20_price": 24.02,
    "circ_mv": 2.77,
    "circ_mv_score_factor": 2.77,
-   "pe": 42.58,
+   "pe": 42.67,
    "turnover_rate": null,
    "amount": 4.231,
    "q1_growth": 2.34,
@@ -1028,12 +938,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤19.93 | 卖出≥25.46 | 安全垫5.5%",
+   "action_price": "买入≤19.97 | 卖出≥25.52 | 安全垫5.5%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "18.38元"
+     "factor": "18.33元"
     },
     "隐形流通量评分": {
      "score": 25,
@@ -1058,7 +968,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=42.58"
+     "factor": "PE=42.67"
     },
     "行业加减分": {
      "score": 0,
@@ -1076,7 +986,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 18.38,
+   "weighted_amount": 18.33,
    "hidden_circulation": 2.77,
    "total": 77,
    "issue_amount": 4.23,
@@ -1089,7 +999,7 @@
    "bond_name": "广合科技转债",
    "industry": "AI/科技",
    "total_scale": 36.0,
-   "per_share_amount": 10.67,
+   "per_share_amount": 10.55,
    "progress": "交易所受理",
    "progress_date": "2026-10-08",
    "registration_date": "2026-10-08",
@@ -1098,15 +1008,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 89.28,
-   "cb_amount": 11.68,
+   "cb_amount": 11.71,
    "b_shares": 0.0,
-   "price": 71.36,
-   "change_pct": -1.11,
-   "pb": 4.16,
+   "price": 72.11,
+   "change_pct": -0.07,
+   "pb": 4.19,
    "ma20_price": 89.28,
    "circ_mv": 11.67,
    "circ_mv_score_factor": 11.67,
-   "pe": 19.18,
+   "pe": 19.38,
    "turnover_rate": null,
    "amount": 36.0,
    "q1_growth": 63.31,
@@ -1118,12 +1028,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤64.22 | 卖出≥82.06 | 安全垫3.2%",
+   "action_price": "买入≤64.9 | 卖出≥82.93 | 安全垫3.2%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.67元"
+     "factor": "10.55元"
     },
     "隐形流通量评分": {
      "score": 10,
@@ -1148,7 +1058,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=19.18"
+     "factor": "PE=19.38"
     },
     "行业加减分": {
      "score": 8,
@@ -1166,7 +1076,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 10.67,
+   "weighted_amount": 10.55,
    "hidden_circulation": 11.67,
    "total": 77,
    "issue_amount": 36.0,
@@ -1179,7 +1089,7 @@
    "bond_name": "皖仪科技转债",
    "industry": "AI/科技",
    "total_scale": 3.17,
-   "per_share_amount": 9.61,
+   "per_share_amount": 9.67,
    "progress": "交易所受理",
    "progress_date": "2026-06-05",
    "registration_date": "2026-06-05",
@@ -1188,15 +1098,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 25.03,
-   "cb_amount": 9.56,
+   "cb_amount": 9.67,
    "b_shares": 0.0,
-   "price": 24.5,
-   "change_pct": -0.49,
-   "pb": 3.92,
+   "price": 24.33,
+   "change_pct": -1.18,
+   "pb": 3.9,
    "ma20_price": 25.03,
    "circ_mv": 2.22,
    "circ_mv_score_factor": 2.22,
-   "pe": 61.25,
+   "pe": 60.82,
    "turnover_rate": null,
    "amount": 3.17,
    "q1_growth": 324.98,
@@ -1208,12 +1118,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤22.05 | 卖出≥28.17 | 安全垫4.1%",
+   "action_price": "买入≤21.9 | 卖出≥27.98 | 安全垫4.1%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "9.61元"
+     "factor": "9.67元"
     },
     "隐形流通量评分": {
      "score": 25,
@@ -1238,7 +1148,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=61.25"
+     "factor": "PE=60.82"
     },
     "行业加减分": {
      "score": 8,
@@ -1256,7 +1166,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 9.61,
+   "weighted_amount": 9.67,
    "hidden_circulation": 2.22,
    "total": 75,
    "issue_amount": 3.17,
@@ -1269,7 +1179,7 @@
    "bond_name": "铭科精技转债",
    "industry": "其他",
    "total_scale": 5.8,
-   "per_share_amount": 22.16,
+   "per_share_amount": 22.2,
    "progress": "股东大会通过",
    "progress_date": "2026-11-24",
    "registration_date": "",
@@ -1278,15 +1188,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 18.48,
-   "cb_amount": 22.08,
+   "cb_amount": 22.2,
    "b_shares": 0.0,
-   "price": 18.51,
-   "change_pct": -0.38,
-   "pb": 1.87,
+   "price": 18.48,
+   "change_pct": -0.54,
+   "pb": 1.86,
    "ma20_price": 18.48,
    "circ_mv": 3.36,
    "circ_mv_score_factor": 3.36,
-   "pe": 28.22,
+   "pe": 28.17,
    "turnover_rate": null,
    "amount": 5.8,
    "q1_growth": -5.91,
@@ -1298,12 +1208,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤16.66 | 卖出≥21.29 | 安全垫6.6%",
+   "action_price": "买入≤16.63 | 卖出≥21.25 | 安全垫6.7%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "22.16元"
+     "factor": "22.20元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -1328,7 +1238,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=28.22"
+     "factor": "PE=28.17"
     },
     "行业加减分": {
      "score": 0,
@@ -1346,12 +1256,102 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 22.16,
+   "weighted_amount": 22.2,
    "hidden_circulation": 3.36,
    "total": 75,
    "issue_amount": 5.8,
-   "safety_pct": 6.6,
+   "safety_pct": 6.7,
    "per_share_allotment": 4.1018
+  },
+  {
+   "stock_code": "300932",
+   "stock_name": "三友联众",
+   "bond_name": "三友联众转债",
+   "industry": "其他",
+   "total_scale": 6.6,
+   "per_share_amount": 19.9,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-21",
+   "registration_date": "2026-12-21",
+   "approval_date": "",
+   "board": "创业板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 7.72,
+   "cb_amount": 19.93,
+   "b_shares": 0.0,
+   "price": 7.4,
+   "change_pct": 0.0,
+   "pb": 1.85,
+   "ma20_price": 7.72,
+   "circ_mv": 4.62,
+   "circ_mv_score_factor": 4.62,
+   "pe": 37.0,
+   "turnover_rate": null,
+   "amount": 6.6,
+   "q1_growth": 44.57,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 680,
+   "per_hand_shares": 679.0084803030303,
+   "market": "深",
+   "total_score": 72,
+   "rating": "A",
+   "action": "关注建仓",
+   "action_reason": "高分+交易所通过，等待注册后加仓",
+   "action_price": "买入≤6.66 | 卖出≥8.51 | 安全垫6.0%",
+   "score_details": {
+    "含权量评分": {
+     "score": 20,
+     "max": 30,
+     "factor": "19.90元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.62亿"
+    },
+    "业绩评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "Q1增长44.57%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": -8,
+     "max": 0,
+     "factor": "创业板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=37.0"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.6亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 19.9,
+   "hidden_circulation": 4.62,
+   "total": 72,
+   "issue_amount": 6.6,
+   "safety_pct": 6.0,
+   "per_share_allotment": 1.4727
   },
   {
    "stock_code": "301031",
@@ -1359,7 +1359,7 @@
    "bond_name": "中熔电气转债",
    "industry": "电力设备",
    "total_scale": 8.0,
-   "per_share_amount": 8.01,
+   "per_share_amount": 7.96,
    "progress": "交易所受理",
    "progress_date": "2026-11-25",
    "registration_date": "2026-11-25",
@@ -1368,15 +1368,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 75.42,
-   "cb_amount": 7.98,
+   "cb_amount": 7.96,
    "b_shares": 0.0,
-   "price": 68.32,
-   "change_pct": -0.39,
-   "pb": 5.09,
+   "price": 68.75,
+   "change_pct": 0.23,
+   "pb": 5.13,
    "ma20_price": 75.42,
    "circ_mv": 5.6,
    "circ_mv_score_factor": 5.6,
-   "pe": 14.75,
+   "pe": 14.84,
    "turnover_rate": null,
    "amount": 8.0,
    "q1_growth": 87.43,
@@ -1388,12 +1388,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤61.49 | 卖出≥78.57 | 安全垫2.4%",
+   "action_price": "买入≤61.88 | 卖出≥79.06 | 安全垫2.4%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.01元"
+     "factor": "7.96元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -1418,7 +1418,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=14.75"
+     "factor": "PE=14.84"
     },
     "行业加减分": {
      "score": 0,
@@ -1436,7 +1436,7 @@
      "factor": "电力设备"
     }
    },
-   "weighted_amount": 8.01,
+   "weighted_amount": 7.96,
    "hidden_circulation": 5.6,
    "total": 72,
    "issue_amount": 8.0,
@@ -1449,7 +1449,7 @@
    "bond_name": "恒工精密转债",
    "industry": "化工/材料",
    "total_scale": 7.9,
-   "per_share_amount": 8.81,
+   "per_share_amount": 8.36,
    "progress": "股东大会通过",
    "progress_date": "2026-10-09",
    "registration_date": "",
@@ -1458,15 +1458,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 79.16,
-   "cb_amount": 8.64,
+   "cb_amount": 8.39,
    "b_shares": 0.0,
-   "price": 84.93,
-   "change_pct": -2.0,
-   "pb": 5.32,
+   "price": 89.53,
+   "change_pct": 3.31,
+   "pb": 5.58,
    "ma20_price": 79.16,
    "circ_mv": 5.53,
    "circ_mv_score_factor": 5.53,
-   "pe": 30.33,
+   "pe": 31.98,
    "turnover_rate": null,
    "amount": 7.9,
    "q1_growth": 210.56,
@@ -1478,12 +1478,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤76.44 | 卖出≥97.67 | 安全垫2.6%",
+   "action_price": "买入≤80.58 | 卖出≥102.96 | 安全垫2.5%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.81元"
+     "factor": "8.36元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -1508,7 +1508,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=30.33"
+     "factor": "PE=31.98"
     },
     "行业加减分": {
      "score": -3,
@@ -1526,11 +1526,11 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 8.81,
+   "weighted_amount": 8.36,
    "hidden_circulation": 5.53,
    "total": 72,
    "issue_amount": 7.9,
-   "safety_pct": 2.6,
+   "safety_pct": 2.5,
    "per_share_allotment": 7.4844
   },
   {
@@ -1539,7 +1539,7 @@
    "bond_name": "朗坤科技转债",
    "industry": "AI/科技",
    "total_scale": 5.9,
-   "per_share_amount": 12.63,
+   "per_share_amount": 12.3,
    "progress": "交易所受理",
    "progress_date": "2026-08-11",
    "registration_date": "2026-08-11",
@@ -1548,15 +1548,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 18.83,
-   "cb_amount": 12.36,
+   "cb_amount": 12.3,
    "b_shares": 0.0,
-   "price": 19.3,
-   "change_pct": -2.18,
-   "pb": 1.17,
+   "price": 19.82,
+   "change_pct": 0.46,
+   "pb": 1.2,
    "ma20_price": 18.83,
    "circ_mv": 4.13,
    "circ_mv_score_factor": 4.13,
-   "pe": 12.47,
+   "pe": 12.81,
    "turnover_rate": null,
    "amount": 5.9,
    "q1_growth": 21.44,
@@ -1568,12 +1568,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤17.37 | 卖出≥22.2 | 安全垫3.8%",
+   "action_price": "买入≤17.84 | 卖出≥22.79 | 安全垫3.7%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "12.63元"
+     "factor": "12.30元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -1598,7 +1598,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=12.47"
+     "factor": "PE=12.81"
     },
     "行业加减分": {
      "score": 8,
@@ -1616,11 +1616,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 12.63,
+   "weighted_amount": 12.3,
    "hidden_circulation": 4.13,
    "total": 71,
    "issue_amount": 5.9,
-   "safety_pct": 3.8,
+   "safety_pct": 3.7,
    "per_share_allotment": 2.4384
   },
   {
@@ -1629,7 +1629,7 @@
    "bond_name": "鑫宏业转债",
    "industry": "其他",
    "total_scale": 11.0,
-   "per_share_amount": 16.89,
+   "per_share_amount": 16.77,
    "progress": "交易所受理",
    "progress_date": "2026-12-02",
    "registration_date": "2026-12-02",
@@ -1638,15 +1638,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 40.92,
-   "cb_amount": 16.69,
+   "cb_amount": 16.77,
    "b_shares": 0.0,
-   "price": 33.95,
-   "change_pct": -1.16,
-   "pb": 2.75,
+   "price": 34.2,
+   "change_pct": -0.44,
+   "pb": 2.77,
    "ma20_price": 40.92,
    "circ_mv": 7.46,
    "circ_mv_score_factor": 7.46,
-   "pe": 31.37,
+   "pe": 31.6,
    "turnover_rate": null,
    "amount": 11.0,
    "q1_growth": 7.33,
@@ -1658,12 +1658,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤30.56 | 卖出≥39.04 | 安全垫5.0%",
+   "action_price": "买入≤30.78 | 卖出≥39.33 | 安全垫5.0%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "16.89元"
+     "factor": "16.77元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -1688,7 +1688,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=31.37"
+     "factor": "PE=31.6"
     },
     "行业加减分": {
      "score": 0,
@@ -1706,7 +1706,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 16.89,
+   "weighted_amount": 16.77,
    "hidden_circulation": 7.46,
    "total": 70,
    "issue_amount": 11.0,
@@ -1719,7 +1719,7 @@
    "bond_name": "弘景光电转债",
    "industry": "AI/科技",
    "total_scale": 6.3,
-   "per_share_amount": 13.97,
+   "per_share_amount": 14.02,
    "progress": "交易所受理",
    "progress_date": "2026-10-15",
    "registration_date": "2026-10-15",
@@ -1728,15 +1728,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 39.23,
-   "cb_amount": 13.93,
+   "cb_amount": 14.02,
    "b_shares": 0.0,
-   "price": 36.2,
-   "change_pct": -0.33,
-   "pb": 3.38,
+   "price": 36.08,
+   "change_pct": -0.66,
+   "pb": 3.37,
    "ma20_price": 39.23,
    "circ_mv": 3.61,
    "circ_mv_score_factor": 3.61,
-   "pe": 31.56,
+   "pe": 31.45,
    "turnover_rate": null,
    "amount": 6.3,
    "q1_growth": -26.33,
@@ -1748,12 +1748,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤32.58 | 卖出≥41.63 | 安全垫4.2%",
+   "action_price": "买入≤32.47 | 卖出≥41.49 | 安全垫4.2%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "13.97元"
+     "factor": "14.02元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -1778,7 +1778,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=31.56"
+     "factor": "PE=31.45"
     },
     "行业加减分": {
      "score": 8,
@@ -1796,7 +1796,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 13.97,
+   "weighted_amount": 14.02,
    "hidden_circulation": 3.61,
    "total": 70,
    "issue_amount": 6.3,
@@ -1809,7 +1809,7 @@
    "bond_name": "隆盛科技转债",
    "industry": "AI/科技",
    "total_scale": 7.13,
-   "per_share_amount": 12.76,
+   "per_share_amount": 12.73,
    "progress": "股东大会通过",
    "progress_date": "2026-09-14",
    "registration_date": "",
@@ -1818,15 +1818,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 18.83,
-   "cb_amount": 12.64,
+   "cb_amount": 12.74,
    "b_shares": 0.0,
-   "price": 19.0,
-   "change_pct": -0.94,
-   "pb": 2.75,
+   "price": 19.04,
+   "change_pct": -0.73,
+   "pb": 2.76,
    "ma20_price": 18.83,
    "circ_mv": 4.99,
    "circ_mv_score_factor": 4.99,
-   "pe": 18.6,
+   "pe": 18.64,
    "turnover_rate": null,
    "amount": 7.13,
    "q1_growth": -0.89,
@@ -1838,12 +1838,12 @@
    "rating": "A",
    "action": "关注建仓",
    "action_reason": "高分+交易所通过，等待注册后加仓",
-   "action_price": "买入≤17.1 | 卖出≥21.85 | 安全垫3.8%",
+   "action_price": "买入≤17.14 | 卖出≥21.9 | 安全垫3.8%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "12.76元"
+     "factor": "12.73元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -1868,7 +1868,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=18.6"
+     "factor": "PE=18.64"
     },
     "行业加减分": {
      "score": 8,
@@ -1886,12 +1886,102 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 12.76,
+   "weighted_amount": 12.73,
    "hidden_circulation": 4.99,
    "total": 70,
    "issue_amount": 7.13,
    "safety_pct": 3.8,
    "per_share_allotment": 2.4242
+  },
+  {
+   "stock_code": "301446",
+   "stock_name": "福事特",
+   "bond_name": "福事特转债",
+   "industry": "其他",
+   "total_scale": 4.46,
+   "per_share_amount": 9.58,
+   "progress": "董事会预案",
+   "progress_date": "2026-11-13",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 46.18,
+   "cb_amount": 9.58,
+   "b_shares": 0.0,
+   "price": 44.75,
+   "change_pct": -0.42,
+   "pb": 3.83,
+   "ma20_price": 46.18,
+   "circ_mv": 1.36,
+   "circ_mv_score_factor": 1.36,
+   "pe": 49.79,
+   "turnover_rate": null,
+   "amount": 4.46,
+   "q1_growth": -4.38,
+   "major_shareholder_ratio": 0.6945,
+   "one_hand_shares": 234,
+   "per_hand_shares": 233.18385650224215,
+   "market": "深",
+   "total_score": 70,
+   "rating": "A",
+   "action": "关注",
+   "action_reason": "高分标的，等待更明确信号",
+   "action_price": "买入≤40.27 | 卖出≥51.46 | 安全垫2.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "9.58元"
+    },
+    "隐形流通量评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "1.36亿"
+    },
+    "业绩评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "Q1增长-4.38%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=49.79"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交4.5亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 9.58,
+   "hidden_circulation": 1.36,
+   "total": 70,
+   "issue_amount": 4.46,
+   "safety_pct": 2.9,
+   "per_share_allotment": 4.2885
   },
   {
    "stock_code": "600928",
@@ -1989,7 +2079,7 @@
    "bond_name": "金道科技转债",
    "industry": "AI/科技",
    "total_scale": 3.06,
-   "per_share_amount": 7.88,
+   "per_share_amount": 7.78,
    "progress": "同意注册",
    "progress_date": "2026-11-24",
    "registration_date": "2026-06-02",
@@ -1998,15 +2088,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 24.77,
-   "cb_amount": 7.88,
+   "cb_amount": 7.78,
    "b_shares": 0.0,
-   "price": 23.05,
-   "change_pct": 0.0,
-   "pb": 2.79,
+   "price": 23.34,
+   "change_pct": 1.26,
+   "pb": 2.83,
    "ma20_price": 24.77,
    "circ_mv": 2.14,
    "circ_mv_score_factor": 2.14,
-   "pe": 48.02,
+   "pe": 48.62,
    "turnover_rate": null,
    "amount": 3.06,
    "q1_growth": 4.12,
@@ -2018,12 +2108,12 @@
    "rating": "B+",
    "action": "关注",
    "action_reason": "中高分+小流通盘，可参与",
-   "action_price": "买入≤20.75 | 卖出≥26.51 | 安全垫2.4%",
+   "action_price": "买入≤21.01 | 卖出≥26.84 | 安全垫2.3%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "7.88元"
+     "factor": "7.78元"
     },
     "隐形流通量评分": {
      "score": 25,
@@ -2048,7 +2138,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=48.02"
+     "factor": "PE=48.62"
     },
     "行业加减分": {
      "score": 8,
@@ -2066,11 +2156,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 7.88,
+   "weighted_amount": 7.78,
    "hidden_circulation": 2.14,
    "total": 68,
    "issue_amount": 3.06,
-   "safety_pct": 2.4,
+   "safety_pct": 2.3,
    "per_share_allotment": 1.8158
   },
   {
@@ -2079,7 +2169,7 @@
    "bond_name": "致欧科技转债",
    "industry": "AI/科技",
    "total_scale": 5.14,
-   "per_share_amount": 5.52,
+   "per_share_amount": 5.33,
    "progress": "交易所受理",
    "progress_date": "2026-12-03",
    "registration_date": "2026-12-03",
@@ -2088,15 +2178,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 22.84,
-   "cb_amount": 5.48,
+   "cb_amount": 5.33,
    "b_shares": 0.0,
-   "price": 23.15,
-   "change_pct": -0.73,
-   "pb": 2.56,
+   "price": 23.98,
+   "change_pct": 2.83,
+   "pb": 2.65,
    "ma20_price": 22.84,
    "circ_mv": 3.12,
    "circ_mv_score_factor": 3.12,
-   "pe": 30.46,
+   "pe": 31.55,
    "turnover_rate": null,
    "amount": 5.14,
    "q1_growth": -32.2,
@@ -2108,12 +2198,12 @@
    "rating": "B+",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤20.84 | 卖出≥26.62 | 安全垫1.7%",
+   "action_price": "买入≤21.58 | 卖出≥27.58 | 安全垫1.6%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "5.52元"
+     "factor": "5.33元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -2138,7 +2228,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=30.46"
+     "factor": "PE=31.55"
     },
     "行业加减分": {
      "score": 8,
@@ -2156,102 +2246,12 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 5.52,
+   "weighted_amount": 5.33,
    "hidden_circulation": 3.12,
    "total": 68,
    "issue_amount": 5.14,
-   "safety_pct": 1.7,
+   "safety_pct": 1.6,
    "per_share_allotment": 1.2771
-  },
-  {
-   "stock_code": "301446",
-   "stock_name": "福事特",
-   "bond_name": "福事特转债",
-   "industry": "其他",
-   "total_scale": 4.46,
-   "per_share_amount": 9.51,
-   "progress": "董事会预案",
-   "progress_date": "2026-11-13",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 46.18,
-   "cb_amount": 9.54,
-   "b_shares": 0.0,
-   "price": 45.1,
-   "change_pct": 0.36,
-   "pb": 3.86,
-   "ma20_price": 46.18,
-   "circ_mv": 1.36,
-   "circ_mv_score_factor": 1.36,
-   "pe": 50.18,
-   "turnover_rate": null,
-   "amount": 4.46,
-   "q1_growth": -4.38,
-   "major_shareholder_ratio": 0.6945,
-   "one_hand_shares": 234,
-   "per_hand_shares": 233.18385650224215,
-   "market": "深",
-   "total_score": 67,
-   "rating": "B+",
-   "action": "关注",
-   "action_reason": "中高分+小流通盘，等待注册",
-   "action_price": "买入≤40.59 | 卖出≥51.86 | 安全垫2.8%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "9.51元"
-    },
-    "隐形流通量评分": {
-     "score": 30,
-     "max": 40,
-     "factor": "1.36亿"
-    },
-    "业绩评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "Q1增长-4.38%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "PE=50.18"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交4.5亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 9.51,
-   "hidden_circulation": 1.36,
-   "total": 67,
-   "issue_amount": 4.46,
-   "safety_pct": 2.8,
-   "per_share_allotment": 4.2885
   },
   {
    "stock_code": "603867",
@@ -2259,7 +2259,7 @@
    "bond_name": "新化股份转债",
    "industry": "化工/材料",
    "total_scale": 9.0,
-   "per_share_amount": 18.57,
+   "per_share_amount": 18.22,
    "progress": "董事会预案",
    "progress_date": "2026-09-24",
    "registration_date": "",
@@ -2268,15 +2268,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 23.89,
-   "cb_amount": 18.61,
+   "cb_amount": 18.22,
    "b_shares": 0.0,
-   "price": 22.28,
-   "change_pct": 0.18,
-   "pb": 1.56,
+   "price": 22.71,
+   "change_pct": 2.11,
+   "pb": 1.59,
    "ma20_price": 23.89,
    "circ_mv": 6.3,
    "circ_mv_score_factor": 6.3,
-   "pe": 15.05,
+   "pe": 15.34,
    "turnover_rate": null,
    "amount": 9.0,
    "q1_growth": 13.55,
@@ -2288,12 +2288,12 @@
    "rating": "B+",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤20.05 | 卖出≥25.62 | 安全垫6.7%",
+   "action_price": "买入≤20.44 | 卖出≥26.12 | 安全垫6.6%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "18.57元"
+     "factor": "18.22元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -2318,7 +2318,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=15.05"
+     "factor": "PE=15.34"
     },
     "行业加减分": {
      "score": -3,
@@ -2336,11 +2336,11 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 18.57,
+   "weighted_amount": 18.22,
    "hidden_circulation": 6.3,
    "total": 67,
    "issue_amount": 9.0,
-   "safety_pct": 6.7,
+   "safety_pct": 6.6,
    "per_share_allotment": 4.1382
   },
   {
@@ -2349,7 +2349,7 @@
    "bond_name": "固德威转债",
    "industry": "其他",
    "total_scale": 15.5,
-   "per_share_amount": 16.87,
+   "per_share_amount": 16.72,
    "progress": "股东大会通过",
    "progress_date": "2026-05-21",
    "registration_date": "",
@@ -2358,15 +2358,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 41.11,
-   "cb_amount": 16.84,
+   "cb_amount": 16.72,
    "b_shares": 0.0,
-   "price": 37.8,
-   "change_pct": -0.16,
-   "pb": 2.84,
+   "price": 38.13,
+   "change_pct": 0.71,
+   "pb": 2.87,
    "ma20_price": 41.11,
    "circ_mv": 10.85,
    "circ_mv_score_factor": 10.85,
-   "pe": 23.05,
+   "pe": 23.25,
    "turnover_rate": null,
    "amount": 15.5,
    "q1_growth": 462.04,
@@ -2378,12 +2378,12 @@
    "rating": "B+",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤34.02 | 卖出≥43.47 | 安全垫7.9%",
+   "action_price": "买入≤34.32 | 卖出≥43.85 | 安全垫7.9%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "16.87元"
+     "factor": "16.72元"
     },
     "隐形流通量评分": {
      "score": 10,
@@ -2408,7 +2408,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=23.05"
+     "factor": "PE=23.25"
     },
     "行业加减分": {
      "score": 0,
@@ -2426,7 +2426,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 16.87,
+   "weighted_amount": 16.72,
    "hidden_circulation": 10.85,
    "total": 65,
    "issue_amount": 15.5,
@@ -2439,7 +2439,7 @@
    "bond_name": "宏盛股份转债",
    "industry": "其他",
    "total_scale": 2.45,
-   "per_share_amount": 10.21,
+   "per_share_amount": 10.16,
    "progress": "董事会预案",
    "progress_date": "2026-12-24",
    "registration_date": "",
@@ -2448,15 +2448,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 27.22,
-   "cb_amount": 10.12,
+   "cb_amount": 10.16,
    "b_shares": 0.0,
-   "price": 24.0,
-   "change_pct": -0.91,
-   "pb": 3.71,
+   "price": 24.12,
+   "change_pct": -0.41,
+   "pb": 3.73,
    "ma20_price": 27.22,
    "circ_mv": 1.72,
    "circ_mv_score_factor": 1.72,
-   "pe": 35.29,
+   "pe": 35.47,
    "turnover_rate": null,
    "amount": 2.45,
    "q1_growth": -26.56,
@@ -2468,12 +2468,12 @@
    "rating": "B+",
    "action": "关注",
    "action_reason": "中高分+小流通盘，等待注册",
-   "action_price": "买入≤21.6 | 卖出≥27.6 | 安全垫4.2%",
+   "action_price": "买入≤21.71 | 卖出≥27.74 | 安全垫4.1%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.21元"
+     "factor": "10.16元"
     },
     "隐形流通量评分": {
      "score": 30,
@@ -2498,7 +2498,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=35.29"
+     "factor": "PE=35.47"
     },
     "行业加减分": {
      "score": 0,
@@ -2516,642 +2516,12 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 10.21,
+   "weighted_amount": 10.16,
    "hidden_circulation": 1.72,
    "total": 65,
    "issue_amount": 2.45,
-   "safety_pct": 4.2,
+   "safety_pct": 4.1,
    "per_share_allotment": 2.45
-  },
-  {
-   "stock_code": "603499",
-   "stock_name": "翔港科技",
-   "bond_name": "翔港科技转债",
-   "industry": "AI/科技",
-   "total_scale": 4.7,
-   "per_share_amount": 11.12,
-   "progress": "交易所受理",
-   "progress_date": "2026-08-26",
-   "registration_date": "2026-08-26",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 9.77,
-   "cb_amount": 11.79,
-   "b_shares": 0.0,
-   "price": 9.98,
-   "change_pct": 6.06,
-   "pb": 4.28,
-   "ma20_price": 9.77,
-   "circ_mv": 3.29,
-   "circ_mv_score_factor": 3.29,
-   "pe": 24.65,
-   "turnover_rate": null,
-   "amount": 4.7,
-   "q1_growth": -25.66,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 500,
-   "per_hand_shares": 901.3449914893617,
-   "market": "沪",
-   "total_score": 64,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤8.98 | 卖出≥11.48 | 安全垫6.0%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "11.12元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.29亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-25.66%"
-    },
-    "潜伏期扣分": {
-     "score": -9,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=24.65"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交4.7亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 11.12,
-   "hidden_circulation": 3.29,
-   "total": 64,
-   "issue_amount": 4.7,
-   "safety_pct": 6.0,
-   "per_share_allotment": 1.1095
-  },
-  {
-   "stock_code": "603061",
-   "stock_name": "金海通",
-   "bond_name": "金海转债",
-   "industry": "交通运输",
-   "total_scale": 8.5,
-   "per_share_amount": 5.06,
-   "progress": "发行中",
-   "progress_date": "2026-12-28",
-   "registration_date": "2026-07-31",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "AA",
-   "record_dt": "2026-12-25",
-   "convert_price": 226.97,
-   "cb_amount": 5.1,
-   "b_shares": 0.0,
-   "price": 193.0,
-   "change_pct": -0.29,
-   "pb": 8.56,
-   "ma20_price": 228.27,
-   "circ_mv": 5.95,
-   "circ_mv_score_factor": 5.95,
-   "pe": 33.98,
-   "turnover_rate": null,
-   "amount": 8.5,
-   "q1_growth": 221.54,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 100,
-   "per_hand_shares": 102.3529411764706,
-   "market": "沪",
-   "total_score": 63,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤173.7 | 卖出≥221.95 | 安全垫1.6%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "5.06元"
-    },
-    "隐形流通量评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "5.95亿"
-    },
-    "业绩评分": {
-     "score": 40,
-     "max": 40,
-     "factor": "Q1增长221.54%"
-    },
-    "潜伏期扣分": {
-     "score": -12,
-     "max": 0,
-     "factor": "2026-07"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=33.98"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "交通运输"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交8.5亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "交通运输"
-    }
-   },
-   "weighted_amount": 5.06,
-   "hidden_circulation": 5.95,
-   "total": 63,
-   "issue_amount": 8.5,
-   "safety_pct": 1.6,
-   "per_share_allotment": 9.7701
-  },
-  {
-   "stock_code": "301252",
-   "stock_name": "同星科技",
-   "bond_name": "同星科技转债",
-   "industry": "AI/科技",
-   "total_scale": 6.5,
-   "per_share_amount": 6.28,
-   "progress": "交易所受理",
-   "progress_date": "2026-12-03",
-   "registration_date": "2026-12-03",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 53.6,
-   "cb_amount": 6.21,
-   "b_shares": 0.0,
-   "price": 60.82,
-   "change_pct": -1.23,
-   "pb": 8.0,
-   "ma20_price": 53.6,
-   "circ_mv": 4.55,
-   "circ_mv_score_factor": 4.55,
-   "pe": 116.96,
-   "turnover_rate": null,
-   "amount": 6.5,
-   "q1_growth": -38.55,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 262,
-   "per_hand_shares": 261.67740153846154,
-   "market": "深",
-   "total_score": 63,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤54.74 | 卖出≥69.94 | 安全垫1.9%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "6.28元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "4.55亿"
-    },
-    "业绩评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "Q1增长-38.55%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "2026-12"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -5,
-     "max": 0,
-     "factor": "PE=116.96"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交6.5亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 6.28,
-   "hidden_circulation": 4.55,
-   "total": 63,
-   "issue_amount": 6.5,
-   "safety_pct": 1.9,
-   "per_share_allotment": 3.8215
-  },
-  {
-   "stock_code": "688372",
-   "stock_name": "伟测科技",
-   "bond_name": "伟测科技转债",
-   "industry": "AI/科技",
-   "total_scale": 20.0,
-   "per_share_amount": 14.77,
-   "progress": "同意注册",
-   "progress_date": "2026-11-13",
-   "registration_date": "2026-08-26",
-   "approval_date": "",
-   "board": "科创板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 101.64,
-   "cb_amount": 14.61,
-   "b_shares": 0.0,
-   "price": 80.11,
-   "change_pct": -1.05,
-   "pb": 3.12,
-   "ma20_price": 101.64,
-   "circ_mv": 14.0,
-   "circ_mv_score_factor": 14.0,
-   "pe": 42.13,
-   "turnover_rate": null,
-   "amount": 20.0,
-   "q1_growth": 173.39,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 100,
-   "per_hand_shares": 84.53941,
-   "market": "沪",
-   "total_score": 62,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤72.1 | 卖出≥92.13 | 安全垫3.7%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "14.77元"
-    },
-    "隐形流通量评分": {
-     "score": 8,
-     "max": 40,
-     "factor": "14.00亿"
-    },
-    "业绩评分": {
-     "score": 40,
-     "max": 40,
-     "factor": "Q1增长173.39%"
-    },
-    "潜伏期扣分": {
-     "score": -9,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": -15,
-     "max": 0,
-     "factor": "科创板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=42.13"
-    },
-    "行业加减分": {
-     "score": 8,
-     "max": 10,
-     "factor": "AI/科技"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交20.0亿"
-    },
-    "行业热度": {
-     "score": 5,
-     "max": 5,
-     "factor": "AI/科技"
-    }
-   },
-   "weighted_amount": 14.77,
-   "hidden_circulation": 14.0,
-   "total": 62,
-   "issue_amount": 20.0,
-   "safety_pct": 3.7,
-   "per_share_allotment": 11.8288
-  },
-  {
-   "stock_code": "301522",
-   "stock_name": "上大股份",
-   "bond_name": "上大股份转债",
-   "industry": "其他",
-   "total_scale": 8.0,
-   "per_share_amount": 14.08,
-   "progress": "股东大会通过",
-   "progress_date": "2026-05-20",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 16.48,
-   "cb_amount": 13.85,
-   "b_shares": 0.0,
-   "price": 15.28,
-   "change_pct": -1.61,
-   "pb": 2.92,
-   "ma20_price": 16.48,
-   "circ_mv": 5.6,
-   "circ_mv_score_factor": 5.6,
-   "pe": 58.95,
-   "turnover_rate": null,
-   "amount": 8.0,
-   "q1_growth": 6.04,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 465,
-   "per_hand_shares": 464.83333374999995,
-   "market": "深",
-   "total_score": 62,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤13.75 | 卖出≥17.57 | 安全垫4.2%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "14.08元"
-    },
-    "隐形流通量评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "5.60亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长6.04%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "PE=58.95"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交8.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 14.08,
-   "hidden_circulation": 5.6,
-   "total": 62,
-   "issue_amount": 8.0,
-   "safety_pct": 4.2,
-   "per_share_allotment": 2.1513
-  },
-  {
-   "stock_code": "301297",
-   "stock_name": "富乐德",
-   "bond_name": "富乐德转债",
-   "industry": "其他",
-   "total_scale": 11.76,
-   "per_share_amount": 5.76,
-   "progress": "董事会预案",
-   "progress_date": "2026-08-15",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 31.36,
-   "cb_amount": 5.66,
-   "b_shares": 0.0,
-   "price": 28.96,
-   "change_pct": -1.8,
-   "pb": 3.39,
-   "ma20_price": 31.36,
-   "circ_mv": 8.23,
-   "circ_mv_score_factor": 8.23,
-   "pe": 55.69,
-   "turnover_rate": null,
-   "amount": 11.76,
-   "q1_growth": 46.26,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 600,
-   "per_hand_shares": 599.4004957482994,
-   "market": "深",
-   "total_score": 62,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤26.06 | 卖出≥33.3 | 安全垫1.7%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "5.76元"
-    },
-    "隐形流通量评分": {
-     "score": 12,
-     "max": 40,
-     "factor": "8.23亿"
-    },
-    "业绩评分": {
-     "score": 30,
-     "max": 40,
-     "factor": "Q1增长46.26%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=55.69"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交11.8亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 5.76,
-   "hidden_circulation": 8.23,
-   "total": 62,
-   "issue_amount": 11.76,
-   "safety_pct": 1.7,
-   "per_share_allotment": 1.6683
-  },
-  {
-   "stock_code": "301263",
-   "stock_name": "泰恩康",
-   "bond_name": "泰恩康转债",
-   "industry": "医药",
-   "total_scale": 8.01,
-   "per_share_amount": 9.6,
-   "progress": "股东大会通过",
-   "progress_date": "2026-05-20",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 16.29,
-   "cb_amount": 9.57,
-   "b_shares": 0.0,
-   "price": 16.34,
-   "change_pct": -0.31,
-   "pb": 5.58,
-   "ma20_price": 16.29,
-   "circ_mv": 5.61,
-   "circ_mv_score_factor": 5.61,
-   "pe": 58.36,
-   "turnover_rate": null,
-   "amount": 8.01,
-   "q1_growth": -9.39,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 638,
-   "per_hand_shares": 637.4494382022473,
-   "market": "深",
-   "total_score": 60,
-   "rating": "B+",
-   "action": "观望",
-   "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤14.71 | 卖出≥18.79 | 安全垫2.9%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "9.60元"
-    },
-    "隐形流通量评分": {
-     "score": 15,
-     "max": 40,
-     "factor": "5.61亿"
-    },
-    "业绩评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "Q1增长-9.39%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -3,
-     "max": 0,
-     "factor": "PE=58.36"
-    },
-    "行业加减分": {
-     "score": 5,
-     "max": 10,
-     "factor": "医药"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交8.0亿"
-    },
-    "行业热度": {
-     "score": 3,
-     "max": 5,
-     "factor": "医药"
-    }
-   },
-   "weighted_amount": 9.6,
-   "hidden_circulation": 5.61,
-   "total": 60,
-   "issue_amount": 8.01,
-   "safety_pct": 2.9,
-   "per_share_allotment": 1.5688
   },
   {
    "stock_code": "688719",
@@ -3159,7 +2529,7 @@
    "bond_name": "爱科赛博转债",
    "industry": "其他",
    "total_scale": 6.5,
-   "per_share_amount": 14.96,
+   "per_share_amount": 15.01,
    "progress": "董事会预案",
    "progress_date": "2026-11-30",
    "registration_date": "",
@@ -3168,11 +2538,11 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 38.93,
-   "cb_amount": 15.16,
+   "cb_amount": 15.01,
    "b_shares": 0.0,
-   "price": 37.66,
-   "change_pct": 1.37,
-   "pb": 2.65,
+   "price": 37.53,
+   "change_pct": 1.02,
+   "pb": 2.64,
    "ma20_price": 38.93,
    "circ_mv": 4.55,
    "circ_mv_score_factor": 4.55,
@@ -3184,16 +2554,16 @@
    "one_hand_shares": 100,
    "per_hand_shares": 177.5160276923077,
    "market": "沪",
-   "total_score": 60,
+   "total_score": 65,
    "rating": "B+",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤33.89 | 卖出≥43.31 | 安全垫8.0%",
+   "action_price": "买入≤33.78 | 卖出≥43.16 | 安全垫8.0%",
    "score_details": {
     "含权量评分": {
-     "score": 15,
+     "score": 20,
      "max": 30,
-     "factor": "14.96元"
+     "factor": "15.01元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -3236,12 +2606,642 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 14.96,
+   "weighted_amount": 15.01,
    "hidden_circulation": 4.55,
-   "total": 60,
+   "total": 65,
    "issue_amount": 6.5,
    "safety_pct": 8.0,
    "per_share_allotment": 5.6333
+  },
+  {
+   "stock_code": "603499",
+   "stock_name": "翔港科技",
+   "bond_name": "翔港科技转债",
+   "industry": "AI/科技",
+   "total_scale": 4.7,
+   "per_share_amount": 11.68,
+   "progress": "交易所受理",
+   "progress_date": "2026-08-26",
+   "registration_date": "2026-08-26",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 9.77,
+   "cb_amount": 11.68,
+   "b_shares": 0.0,
+   "price": 9.5,
+   "change_pct": 0.96,
+   "pb": 4.07,
+   "ma20_price": 9.77,
+   "circ_mv": 3.29,
+   "circ_mv_score_factor": 3.29,
+   "pe": 23.47,
+   "turnover_rate": null,
+   "amount": 4.7,
+   "q1_growth": -25.66,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 500,
+   "per_hand_shares": 901.3449914893617,
+   "market": "沪",
+   "total_score": 64,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤8.55 | 卖出≥10.92 | 安全垫6.3%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "11.68元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.29亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-25.66%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=23.47"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交4.7亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 11.68,
+   "hidden_circulation": 3.29,
+   "total": 64,
+   "issue_amount": 4.7,
+   "safety_pct": 6.3,
+   "per_share_allotment": 1.1095
+  },
+  {
+   "stock_code": "603061",
+   "stock_name": "金海通",
+   "bond_name": "金海转债",
+   "industry": "交通运输",
+   "total_scale": 8.5,
+   "per_share_amount": 5.18,
+   "progress": "发行中",
+   "progress_date": "2026-12-28",
+   "registration_date": "2026-07-31",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "AA",
+   "record_dt": "2026-12-25",
+   "convert_price": 226.97,
+   "cb_amount": 5.1,
+   "b_shares": 0.0,
+   "price": 188.58,
+   "change_pct": -2.58,
+   "pb": 8.36,
+   "ma20_price": 228.27,
+   "circ_mv": 5.95,
+   "circ_mv_score_factor": 5.95,
+   "pe": 33.2,
+   "turnover_rate": null,
+   "amount": 8.5,
+   "q1_growth": 221.54,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 100,
+   "per_hand_shares": 102.3529411764706,
+   "market": "沪",
+   "total_score": 63,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤169.72 | 卖出≥216.87 | 安全垫1.6%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "5.18元"
+    },
+    "隐形流通量评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "5.95亿"
+    },
+    "业绩评分": {
+     "score": 40,
+     "max": 40,
+     "factor": "Q1增长221.54%"
+    },
+    "潜伏期扣分": {
+     "score": -12,
+     "max": 0,
+     "factor": "2026-07"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=33.2"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "交通运输"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交8.5亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "交通运输"
+    }
+   },
+   "weighted_amount": 5.18,
+   "hidden_circulation": 5.95,
+   "total": 63,
+   "issue_amount": 8.5,
+   "safety_pct": 1.6,
+   "per_share_allotment": 9.7701
+  },
+  {
+   "stock_code": "301252",
+   "stock_name": "同星科技",
+   "bond_name": "同星科技转债",
+   "industry": "AI/科技",
+   "total_scale": 6.5,
+   "per_share_amount": 6.27,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-03",
+   "registration_date": "2026-12-03",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 53.6,
+   "cb_amount": 6.26,
+   "b_shares": 0.0,
+   "price": 60.97,
+   "change_pct": -0.99,
+   "pb": 8.04,
+   "ma20_price": 53.6,
+   "circ_mv": 4.55,
+   "circ_mv_score_factor": 4.55,
+   "pe": 117.25,
+   "turnover_rate": null,
+   "amount": 6.5,
+   "q1_growth": -38.55,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 262,
+   "per_hand_shares": 261.67740153846154,
+   "market": "深",
+   "total_score": 63,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤54.87 | 卖出≥70.12 | 安全垫1.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "6.27元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "4.55亿"
+    },
+    "业绩评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "Q1增长-38.55%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -5,
+     "max": 0,
+     "factor": "PE=117.25"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交6.5亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 6.27,
+   "hidden_circulation": 4.55,
+   "total": 63,
+   "issue_amount": 6.5,
+   "safety_pct": 1.9,
+   "per_share_allotment": 3.8215
+  },
+  {
+   "stock_code": "688372",
+   "stock_name": "伟测科技",
+   "bond_name": "伟测科技转债",
+   "industry": "AI/科技",
+   "total_scale": 20.0,
+   "per_share_amount": 15.0,
+   "progress": "同意注册",
+   "progress_date": "2026-11-13",
+   "registration_date": "2026-08-26",
+   "approval_date": "",
+   "board": "科创板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 101.64,
+   "cb_amount": 15.0,
+   "b_shares": 0.0,
+   "price": 78.84,
+   "change_pct": -2.62,
+   "pb": 3.07,
+   "ma20_price": 101.64,
+   "circ_mv": 14.0,
+   "circ_mv_score_factor": 14.0,
+   "pe": 41.46,
+   "turnover_rate": null,
+   "amount": 20.0,
+   "q1_growth": 173.39,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 100,
+   "per_hand_shares": 84.53941,
+   "market": "沪",
+   "total_score": 62,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤70.96 | 卖出≥90.67 | 安全垫3.8%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "15.00元"
+    },
+    "隐形流通量评分": {
+     "score": 8,
+     "max": 40,
+     "factor": "14.00亿"
+    },
+    "业绩评分": {
+     "score": 40,
+     "max": 40,
+     "factor": "Q1增长173.39%"
+    },
+    "潜伏期扣分": {
+     "score": -9,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": -15,
+     "max": 0,
+     "factor": "科创板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=41.46"
+    },
+    "行业加减分": {
+     "score": 8,
+     "max": 10,
+     "factor": "AI/科技"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交20.0亿"
+    },
+    "行业热度": {
+     "score": 5,
+     "max": 5,
+     "factor": "AI/科技"
+    }
+   },
+   "weighted_amount": 15.0,
+   "hidden_circulation": 14.0,
+   "total": 62,
+   "issue_amount": 20.0,
+   "safety_pct": 3.8,
+   "per_share_allotment": 11.8288
+  },
+  {
+   "stock_code": "301522",
+   "stock_name": "上大股份",
+   "bond_name": "上大股份转债",
+   "industry": "其他",
+   "total_scale": 8.0,
+   "per_share_amount": 13.92,
+   "progress": "股东大会通过",
+   "progress_date": "2026-05-20",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 16.48,
+   "cb_amount": 13.92,
+   "b_shares": 0.0,
+   "price": 15.46,
+   "change_pct": -0.45,
+   "pb": 2.96,
+   "ma20_price": 16.48,
+   "circ_mv": 5.6,
+   "circ_mv_score_factor": 5.6,
+   "pe": 59.65,
+   "turnover_rate": null,
+   "amount": 8.0,
+   "q1_growth": 6.04,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 465,
+   "per_hand_shares": 464.83333374999995,
+   "market": "深",
+   "total_score": 62,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤13.91 | 卖出≥17.78 | 安全垫4.2%",
+   "score_details": {
+    "含权量评分": {
+     "score": 15,
+     "max": 30,
+     "factor": "13.92元"
+    },
+    "隐形流通量评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "5.60亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长6.04%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=59.65"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交8.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 13.92,
+   "hidden_circulation": 5.6,
+   "total": 62,
+   "issue_amount": 8.0,
+   "safety_pct": 4.2,
+   "per_share_allotment": 2.1513
+  },
+  {
+   "stock_code": "301297",
+   "stock_name": "富乐德",
+   "bond_name": "富乐德转债",
+   "industry": "其他",
+   "total_scale": 11.76,
+   "per_share_amount": 5.83,
+   "progress": "董事会预案",
+   "progress_date": "2026-08-15",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 31.36,
+   "cb_amount": 5.83,
+   "b_shares": 0.0,
+   "price": 28.64,
+   "change_pct": -2.88,
+   "pb": 3.35,
+   "ma20_price": 31.36,
+   "circ_mv": 8.23,
+   "circ_mv_score_factor": 8.23,
+   "pe": 55.08,
+   "turnover_rate": null,
+   "amount": 11.76,
+   "q1_growth": 46.26,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 600,
+   "per_hand_shares": 599.4004957482994,
+   "market": "深",
+   "total_score": 62,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤25.78 | 卖出≥32.94 | 安全垫1.7%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "5.83元"
+    },
+    "隐形流通量评分": {
+     "score": 12,
+     "max": 40,
+     "factor": "8.23亿"
+    },
+    "业绩评分": {
+     "score": 30,
+     "max": 40,
+     "factor": "Q1增长46.26%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=55.08"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交11.8亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 5.83,
+   "hidden_circulation": 8.23,
+   "total": 62,
+   "issue_amount": 11.76,
+   "safety_pct": 1.7,
+   "per_share_allotment": 1.6683
+  },
+  {
+   "stock_code": "301263",
+   "stock_name": "泰恩康",
+   "bond_name": "泰恩康转债",
+   "industry": "医药",
+   "total_scale": 8.01,
+   "per_share_amount": 9.55,
+   "progress": "股东大会通过",
+   "progress_date": "2026-05-20",
+   "registration_date": "",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 16.29,
+   "cb_amount": 9.57,
+   "b_shares": 0.0,
+   "price": 16.42,
+   "change_pct": 0.18,
+   "pb": 5.6,
+   "ma20_price": 16.29,
+   "circ_mv": 5.61,
+   "circ_mv_score_factor": 5.61,
+   "pe": 58.64,
+   "turnover_rate": null,
+   "amount": 8.01,
+   "q1_growth": -9.39,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 638,
+   "per_hand_shares": 637.4494382022473,
+   "market": "深",
+   "total_score": 60,
+   "rating": "B+",
+   "action": "观望",
+   "action_reason": "中分，等待回调再入",
+   "action_price": "买入≤14.78 | 卖出≥18.88 | 安全垫2.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "9.55元"
+    },
+    "隐形流通量评分": {
+     "score": 15,
+     "max": 40,
+     "factor": "5.61亿"
+    },
+    "业绩评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "Q1增长-9.39%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "未知"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -3,
+     "max": 0,
+     "factor": "PE=58.64"
+    },
+    "行业加减分": {
+     "score": 5,
+     "max": 10,
+     "factor": "医药"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交8.0亿"
+    },
+    "行业热度": {
+     "score": 3,
+     "max": 5,
+     "factor": "医药"
+    }
+   },
+   "weighted_amount": 9.55,
+   "hidden_circulation": 5.61,
+   "total": 60,
+   "issue_amount": 8.01,
+   "safety_pct": 2.9,
+   "per_share_allotment": 1.5688
   },
   {
    "stock_code": "605020",
@@ -3249,7 +3249,7 @@
    "bond_name": "永和股份转债",
    "industry": "其他",
    "total_scale": 20.5,
-   "per_share_amount": 14.57,
+   "per_share_amount": 14.55,
    "progress": "上市委通过",
    "progress_date": "2026-12-09",
    "registration_date": "2026-08-17",
@@ -3258,15 +3258,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 28.41,
-   "cb_amount": 14.52,
+   "cb_amount": 14.55,
    "b_shares": 0.0,
-   "price": 28.06,
-   "change_pct": -0.28,
+   "price": 28.09,
+   "change_pct": -0.18,
    "pb": 2.33,
    "ma20_price": 28.41,
    "circ_mv": 14.35,
    "circ_mv_score_factor": 14.35,
-   "pe": 20.04,
+   "pe": 20.06,
    "turnover_rate": null,
    "amount": 20.5,
    "q1_growth": 85.11,
@@ -3278,12 +3278,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤25.82 | 卖出≥30.87 | 安全垫5.3%",
+   "action_price": "买入≤25.84 | 卖出≥30.9 | 安全垫5.3%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "14.57元"
+     "factor": "14.55元"
     },
     "隐形流通量评分": {
      "score": 8,
@@ -3308,7 +3308,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=20.04"
+     "factor": "PE=20.06"
     },
     "行业加减分": {
      "score": 0,
@@ -3326,7 +3326,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 14.57,
+   "weighted_amount": 14.55,
    "hidden_circulation": 14.35,
    "total": 59,
    "issue_amount": 20.5,
@@ -3339,7 +3339,7 @@
    "bond_name": "福达股份转债",
    "industry": "其他",
    "total_scale": 10.0,
-   "per_share_amount": 13.0,
+   "per_share_amount": 12.91,
    "progress": "交易所受理",
    "progress_date": "2026-10-10",
    "registration_date": "2026-10-10",
@@ -3348,15 +3348,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 12.65,
-   "cb_amount": 12.78,
+   "cb_amount": 12.91,
    "b_shares": 0.0,
-   "price": 11.93,
-   "change_pct": -1.65,
-   "pb": 2.74,
+   "price": 12.01,
+   "change_pct": -0.99,
+   "pb": 2.76,
    "ma20_price": 12.65,
    "circ_mv": 7.0,
    "circ_mv_score_factor": 7.0,
-   "pe": 24.85,
+   "pe": 25.02,
    "turnover_rate": null,
    "amount": 10.0,
    "q1_growth": 15.36,
@@ -3368,12 +3368,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤10.98 | 卖出≥13.12 | 安全垫6.3%",
+   "action_price": "买入≤11.05 | 卖出≥13.21 | 安全垫6.2%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "13.00元"
+     "factor": "12.91元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -3398,7 +3398,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=24.85"
+     "factor": "PE=25.02"
     },
     "行业加减分": {
      "score": 0,
@@ -3416,11 +3416,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 13.0,
+   "weighted_amount": 12.91,
    "hidden_circulation": 7.0,
    "total": 59,
    "issue_amount": 10.0,
-   "safety_pct": 6.3,
+   "safety_pct": 6.2,
    "per_share_allotment": 1.5505
   },
   {
@@ -3429,7 +3429,7 @@
    "bond_name": "金杯电工转债",
    "industry": "化工/材料",
    "total_scale": 13.67,
-   "per_share_amount": 17.23,
+   "per_share_amount": 17.01,
    "progress": "董事会预案",
    "progress_date": "2026-12-19",
    "registration_date": "",
@@ -3438,15 +3438,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 10.73,
-   "cb_amount": 17.1,
+   "cb_amount": 17.03,
    "b_shares": 0.0,
-   "price": 10.81,
-   "change_pct": -0.73,
-   "pb": 1.71,
+   "price": 10.95,
+   "change_pct": 0.55,
+   "pb": 1.73,
    "ma20_price": 10.73,
    "circ_mv": 9.57,
    "circ_mv_score_factor": 9.57,
-   "pe": 14.93,
+   "pe": 15.12,
    "turnover_rate": null,
    "amount": 13.67,
    "q1_growth": -3.52,
@@ -3458,12 +3458,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤9.95 | 卖出≥11.89 | 安全垫5.2%",
+   "action_price": "买入≤10.07 | 卖出≥12.04 | 安全垫5.1%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "17.23元"
+     "factor": "17.01元"
     },
     "隐形流通量评分": {
      "score": 12,
@@ -3488,7 +3488,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=14.93"
+     "factor": "PE=15.12"
     },
     "行业加减分": {
      "score": -3,
@@ -3506,11 +3506,11 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 17.23,
+   "weighted_amount": 17.01,
    "hidden_circulation": 9.57,
    "total": 59,
    "issue_amount": 13.67,
-   "safety_pct": 5.2,
+   "safety_pct": 5.1,
    "per_share_allotment": 1.8625
   },
   {
@@ -3519,7 +3519,7 @@
    "bond_name": "天山电子转债",
    "industry": "AI/科技",
    "total_scale": 6.97,
-   "per_share_amount": 17.66,
+   "per_share_amount": 17.69,
    "progress": "上市委通过",
    "progress_date": "2026-12-15",
    "registration_date": "2026-03-11",
@@ -3528,15 +3528,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 14.86,
-   "cb_amount": 17.66,
+   "cb_amount": 17.68,
    "b_shares": 0.0,
-   "price": 14.22,
-   "change_pct": 0.0,
-   "pb": 2.68,
+   "price": 14.2,
+   "change_pct": -0.14,
+   "pb": 2.67,
    "ma20_price": 14.86,
    "circ_mv": 4.88,
    "circ_mv_score_factor": 4.88,
-   "pe": 35.3,
+   "pe": 35.25,
    "turnover_rate": null,
    "amount": 6.97,
    "q1_growth": -45.01,
@@ -3548,12 +3548,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤13.08 | 卖出≥15.64 | 安全垫5.3%",
+   "action_price": "买入≤13.06 | 卖出≥15.62 | 安全垫5.3%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "17.66元"
+     "factor": "17.69元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -3578,7 +3578,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=35.3"
+     "factor": "PE=35.25"
     },
     "行业加减分": {
      "score": 8,
@@ -3596,7 +3596,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 17.66,
+   "weighted_amount": 17.69,
    "hidden_circulation": 4.88,
    "total": 58,
    "issue_amount": 6.97,
@@ -3609,7 +3609,7 @@
    "bond_name": "汇创达转债",
    "industry": "其他",
    "total_scale": 6.5,
-   "per_share_amount": 8.74,
+   "per_share_amount": 8.02,
    "progress": "同意注册",
    "progress_date": "2026-08-07",
    "registration_date": "2025-10-27",
@@ -3618,15 +3618,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 40.07,
-   "cb_amount": 8.49,
+   "cb_amount": 8.09,
    "b_shares": 0.0,
-   "price": 43.02,
-   "change_pct": -2.78,
-   "pb": 3.69,
+   "price": 46.86,
+   "change_pct": 5.9,
+   "pb": 3.99,
    "ma20_price": 40.07,
    "circ_mv": 4.55,
    "circ_mv_score_factor": 4.55,
-   "pe": 179.25,
+   "pe": 195.25,
    "turnover_rate": null,
    "amount": 6.5,
    "q1_growth": 100.28,
@@ -3638,12 +3638,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤39.58 | 卖出≥47.32 | 安全垫2.6%",
+   "action_price": "买入≤43.11 | 卖出≥51.55 | 安全垫2.4%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.74元"
+     "factor": "8.02元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -3668,7 +3668,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=179.25"
+     "factor": "PE=195.25"
     },
     "行业加减分": {
      "score": 0,
@@ -3686,11 +3686,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 8.74,
+   "weighted_amount": 8.02,
    "hidden_circulation": 4.55,
    "total": 57,
    "issue_amount": 6.5,
-   "safety_pct": 2.6,
+   "safety_pct": 2.4,
    "per_share_allotment": 3.7578
   },
   {
@@ -3699,7 +3699,7 @@
    "bond_name": "艾比森转债",
    "industry": "其他",
    "total_scale": 8.1,
-   "per_share_amount": 18.58,
+   "per_share_amount": 18.48,
    "progress": "交易所受理",
    "progress_date": "2026-10-21",
    "registration_date": "2026-10-21",
@@ -3708,15 +3708,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 11.53,
-   "cb_amount": 18.36,
+   "cb_amount": 18.48,
    "b_shares": 0.0,
-   "price": 11.73,
-   "change_pct": -1.18,
-   "pb": 2.3,
+   "price": 11.79,
+   "change_pct": -0.67,
+   "pb": 2.31,
    "ma20_price": 11.53,
    "circ_mv": 5.67,
    "circ_mv_score_factor": 5.67,
-   "pe": 27.56,
+   "pe": 27.7,
    "turnover_rate": null,
    "amount": 8.1,
    "q1_growth": 7.87,
@@ -3728,12 +3728,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤10.79 | 卖出≥12.9 | 安全垫5.6%",
+   "action_price": "买入≤10.85 | 卖出≥12.97 | 安全垫5.5%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "18.58元"
+     "factor": "18.48元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -3758,7 +3758,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=27.56"
+     "factor": "PE=27.7"
     },
     "行业加减分": {
      "score": 0,
@@ -3776,11 +3776,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 18.58,
+   "weighted_amount": 18.48,
    "hidden_circulation": 5.67,
    "total": 57,
    "issue_amount": 8.1,
-   "safety_pct": 5.6,
+   "safety_pct": 5.5,
    "per_share_allotment": 2.179
   },
   {
@@ -3798,7 +3798,7 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 11.97,
-   "cb_amount": 10.86,
+   "cb_amount": 10.97,
    "b_shares": 0.0,
    "price": 11.76,
    "change_pct": -1.01,
@@ -3879,7 +3879,7 @@
    "bond_name": "三联锻造转债",
    "industry": "其他",
    "total_scale": 6.2,
-   "per_share_amount": 16.43,
+   "per_share_amount": 16.37,
    "progress": "同意注册",
    "progress_date": "2026-12-08",
    "registration_date": "2026-04-02",
@@ -3888,15 +3888,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 16.59,
-   "cb_amount": 16.3,
+   "cb_amount": 16.35,
    "b_shares": 0.0,
-   "price": 16.98,
-   "change_pct": -0.82,
-   "pb": 2.26,
+   "price": 17.05,
+   "change_pct": -0.41,
+   "pb": 2.27,
    "ma20_price": 16.59,
    "circ_mv": 4.26,
    "circ_mv_score_factor": 4.26,
-   "pe": 35.38,
+   "pe": 35.52,
    "turnover_rate": null,
    "amount": 6.2,
    "q1_growth": -8.7,
@@ -3908,12 +3908,12 @@
    "rating": "B",
    "action": "观望",
    "action_reason": "中分，等待回调再入",
-   "action_price": "买入≤15.62 | 卖出≥18.68 | 安全垫4.9%",
+   "action_price": "买入≤15.69 | 卖出≥18.76 | 安全垫4.9%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "16.43元"
+     "factor": "16.37元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -3938,7 +3938,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=35.38"
+     "factor": "PE=35.52"
     },
     "行业加减分": {
      "score": 0,
@@ -3956,7 +3956,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 16.43,
+   "weighted_amount": 16.37,
    "hidden_circulation": 4.26,
    "total": 55,
    "issue_amount": 6.2,
@@ -3969,7 +3969,7 @@
    "bond_name": "五洲交通转债",
    "industry": "交通运输",
    "total_scale": 30.0,
-   "per_share_amount": 48.16,
+   "per_share_amount": 47.91,
    "progress": "同意注册",
    "progress_date": "2026-08-21",
    "registration_date": "2026-05-23",
@@ -3978,15 +3978,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 4.02,
-   "cb_amount": 48.16,
+   "cb_amount": 47.91,
    "b_shares": 0.0,
-   "price": 3.87,
-   "change_pct": 0.0,
-   "pb": 0.83,
+   "price": 3.89,
+   "change_pct": 0.52,
+   "pb": 0.84,
    "ma20_price": 4.02,
    "circ_mv": 21.0,
    "circ_mv_score_factor": 21.0,
-   "pe": 7.9,
+   "pe": 7.94,
    "turnover_rate": null,
    "amount": 30.0,
    "q1_growth": 0.68,
@@ -3998,12 +3998,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤3.56 | 卖出≥4.26 | 安全垫25.8%",
+   "action_price": "买入≤3.58 | 卖出≥4.28 | 安全垫25.7%",
    "score_details": {
     "含权量评分": {
      "score": 30,
      "max": 30,
-     "factor": "48.16元"
+     "factor": "47.91元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -4028,7 +4028,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=7.9"
+     "factor": "PE=7.94"
     },
     "行业加减分": {
      "score": 0,
@@ -4046,11 +4046,11 @@
      "factor": "交通运输"
     }
    },
-   "weighted_amount": 48.16,
+   "weighted_amount": 47.91,
    "hidden_circulation": 21.0,
    "total": 54,
    "issue_amount": 30.0,
-   "safety_pct": 25.8,
+   "safety_pct": 25.7,
    "per_share_allotment": 1.8638
   },
   {
@@ -4059,7 +4059,7 @@
    "bond_name": "安琪酵母转债",
    "industry": "其他",
    "total_scale": 34.2,
-   "per_share_amount": 10.81,
+   "per_share_amount": 10.77,
    "progress": "董事会预案",
    "progress_date": "2026-09-25",
    "registration_date": "",
@@ -4068,15 +4068,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 37.76,
-   "cb_amount": 10.79,
+   "cb_amount": 10.77,
    "b_shares": 0.0,
-   "price": 36.45,
-   "change_pct": -0.25,
-   "pb": 2.47,
+   "price": 36.59,
+   "change_pct": 0.14,
+   "pb": 2.48,
    "ma20_price": 37.76,
    "circ_mv": 23.94,
    "circ_mv_score_factor": 23.94,
-   "pe": 18.23,
+   "pe": 18.3,
    "turnover_rate": null,
    "amount": 34.2,
    "q1_growth": 15.08,
@@ -4088,12 +4088,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤33.53 | 卖出≥40.1 | 安全垫4.1%",
+   "action_price": "买入≤33.66 | 卖出≥40.25 | 安全垫4.1%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.81元"
+     "factor": "10.77元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -4118,7 +4118,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=18.23"
+     "factor": "PE=18.3"
     },
     "行业加减分": {
      "score": 0,
@@ -4136,7 +4136,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 10.81,
+   "weighted_amount": 10.77,
    "hidden_circulation": 23.94,
    "total": 54,
    "issue_amount": 34.2,
@@ -4149,7 +4149,7 @@
    "bond_name": "青岛银行转债",
    "industry": "金融",
    "total_scale": 48.0,
-   "per_share_amount": 12.5,
+   "per_share_amount": 12.4,
    "progress": "董事会预案",
    "progress_date": "2025-08-29",
    "registration_date": "",
@@ -4158,15 +4158,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 6.69,
-   "cb_amount": 20.55,
+   "cb_amount": 20.46,
    "b_shares": 0.0,
-   "price": 6.6,
-   "change_pct": -0.3,
+   "price": 6.65,
+   "change_pct": 0.45,
    "pb": 0.68,
    "ma20_price": 6.69,
    "circ_mv": 29.05,
    "circ_mv_score_factor": 29.05,
-   "pe": 6.35,
+   "pe": 6.39,
    "turnover_rate": null,
    "amount": 48.0,
    "q1_growth": 21.16,
@@ -4178,12 +4178,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤6.07 | 卖出≥7.26 | 安全垫3.7%",
+   "action_price": "买入≤6.12 | 卖出≥7.32 | 安全垫3.7%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "12.50元"
+     "factor": "12.40元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -4208,7 +4208,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=6.35"
+     "factor": "PE=6.39"
     },
     "行业加减分": {
      "score": 0,
@@ -4226,7 +4226,7 @@
      "factor": "金融"
     }
    },
-   "weighted_amount": 12.5,
+   "weighted_amount": 12.4,
    "hidden_circulation": 29.05,
    "total": 54,
    "issue_amount": 48.0,
@@ -4239,7 +4239,7 @@
    "bond_name": "争光股份转债",
    "industry": "其他",
    "total_scale": 5.77,
-   "per_share_amount": 11.73,
+   "per_share_amount": 11.79,
    "progress": "交易所受理",
    "progress_date": "2026-09-04",
    "registration_date": "2026-09-04",
@@ -4248,15 +4248,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 41.41,
-   "cb_amount": 11.64,
+   "cb_amount": 11.8,
    "b_shares": 0.0,
-   "price": 36.57,
-   "change_pct": -0.73,
-   "pb": 2.49,
+   "price": 36.37,
+   "change_pct": -1.28,
+   "pb": 2.47,
    "ma20_price": 41.41,
    "circ_mv": 2.62,
    "circ_mv_score_factor": 2.62,
-   "pe": 70.33,
+   "pe": 69.94,
    "turnover_rate": null,
    "amount": 5.77,
    "q1_growth": -27.05,
@@ -4268,12 +4268,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤33.64 | 卖出≥40.23 | 安全垫3.5%",
+   "action_price": "买入≤33.46 | 卖出≥40.01 | 安全垫3.5%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "11.73元"
+     "factor": "11.79元"
     },
     "隐形流通量评分": {
      "score": 25,
@@ -4298,7 +4298,7 @@
     "PE扣分": {
      "score": -3,
      "max": 0,
-     "factor": "PE=70.33"
+     "factor": "PE=69.94"
     },
     "行业加减分": {
      "score": 0,
@@ -4316,7 +4316,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 11.73,
+   "weighted_amount": 11.79,
    "hidden_circulation": 2.62,
    "total": 53,
    "issue_amount": 5.77,
@@ -4338,7 +4338,7 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 8.95,
-   "cb_amount": 20.9,
+   "cb_amount": 21.07,
    "b_shares": 0.0,
    "price": 8.36,
    "change_pct": -0.83,
@@ -4419,7 +4419,7 @@
    "bond_name": "江苏新能转债",
    "industry": "其他",
    "total_scale": 12.4,
-   "per_share_amount": 13.64,
+   "per_share_amount": 13.52,
    "progress": "股东大会通过",
    "progress_date": "2026-03-25",
    "registration_date": "",
@@ -4428,15 +4428,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 10.48,
-   "cb_amount": 13.57,
+   "cb_amount": 13.52,
    "b_shares": 0.0,
-   "price": 10.2,
-   "change_pct": -0.49,
-   "pb": 1.27,
+   "price": 10.29,
+   "change_pct": 0.39,
+   "pb": 1.28,
    "ma20_price": 10.48,
    "circ_mv": 8.68,
    "circ_mv_score_factor": 8.68,
-   "pe": 21.25,
+   "pe": 21.44,
    "turnover_rate": null,
    "amount": 12.4,
    "q1_growth": -33.11,
@@ -4448,12 +4448,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤9.38 | 卖出≥11.22 | 安全垫7.4%",
+   "action_price": "买入≤9.47 | 卖出≥11.32 | 安全垫7.3%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "13.64元"
+     "factor": "13.52元"
     },
     "隐形流通量评分": {
      "score": 12,
@@ -4478,7 +4478,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=21.25"
+     "factor": "PE=21.44"
     },
     "行业加减分": {
      "score": 0,
@@ -4496,11 +4496,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 13.64,
+   "weighted_amount": 13.52,
    "hidden_circulation": 8.68,
    "total": 52,
    "issue_amount": 12.4,
-   "safety_pct": 7.4,
+   "safety_pct": 7.3,
    "per_share_allotment": 1.391
   },
   {
@@ -4509,7 +4509,7 @@
    "bond_name": "景旺电子转债",
    "industry": "AI/科技",
    "total_scale": 45.19,
-   "per_share_amount": 8.92,
+   "per_share_amount": 8.87,
    "progress": "董事会预案",
    "progress_date": "2026-12-22",
    "registration_date": "",
@@ -4518,15 +4518,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 59.92,
-   "cb_amount": 9.5,
+   "cb_amount": 9.52,
    "b_shares": 0.0,
-   "price": 47.1,
-   "change_pct": -0.8,
-   "pb": 2.72,
+   "price": 47.36,
+   "change_pct": -0.25,
+   "pb": 2.73,
    "ma20_price": 59.92,
    "circ_mv": 31.63,
    "circ_mv_score_factor": 31.63,
-   "pe": 49.06,
+   "pe": 49.33,
    "turnover_rate": null,
    "amount": 45.19,
    "q1_growth": -28.37,
@@ -4538,12 +4538,12 @@
    "rating": "B",
    "action": "小仓关注",
    "action_reason": "低分但属AI板块，小仓参与",
-   "action_price": "买入≤43.33 | 卖出≥51.81 | 安全垫3.2%",
+   "action_price": "买入≤43.57 | 卖出≥52.1 | 安全垫3.2%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.92元"
+     "factor": "8.87元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -4568,7 +4568,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=49.06"
+     "factor": "PE=49.33"
     },
     "行业加减分": {
      "score": 8,
@@ -4586,7 +4586,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 8.92,
+   "weighted_amount": 8.87,
    "hidden_circulation": 31.63,
    "total": 52,
    "issue_amount": 45.19,
@@ -4599,7 +4599,7 @@
    "bond_name": "德科立转债",
    "industry": "其他",
    "total_scale": 12.0,
-   "per_share_amount": 11.37,
+   "per_share_amount": 11.29,
    "progress": "董事会预案",
    "progress_date": "2026-12-19",
    "registration_date": "",
@@ -4608,15 +4608,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 90.76,
-   "cb_amount": 11.49,
+   "cb_amount": 11.29,
    "b_shares": 0.0,
-   "price": 66.25,
-   "change_pct": 1.01,
-   "pb": 4.39,
+   "price": 66.73,
+   "change_pct": 1.74,
+   "pb": 4.42,
    "ma20_price": 90.76,
    "circ_mv": 8.4,
    "circ_mv_score_factor": 8.4,
-   "pe": 138.02,
+   "pe": 139.02,
    "turnover_rate": null,
    "amount": 12.0,
    "q1_growth": 35.08,
@@ -4628,12 +4628,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤60.95 | 卖出≥72.88 | 安全垫4.5%",
+   "action_price": "买入≤61.39 | 卖出≥73.4 | 安全垫4.5%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "11.37元"
+     "factor": "11.29元"
     },
     "隐形流通量评分": {
      "score": 12,
@@ -4658,7 +4658,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=138.02"
+     "factor": "PE=139.02"
     },
     "行业加减分": {
      "score": 0,
@@ -4676,7 +4676,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 11.37,
+   "weighted_amount": 11.29,
    "hidden_circulation": 8.4,
    "total": 52,
    "issue_amount": 12.0,
@@ -4689,7 +4689,7 @@
    "bond_name": "广酒转债",
    "industry": "消费",
    "total_scale": 7.74,
-   "per_share_amount": 9.33,
+   "per_share_amount": 9.28,
    "progress": "发行中",
    "progress_date": "2026-12-21",
    "registration_date": "2026-08-01",
@@ -4700,13 +4700,13 @@
    "convert_price": 15.29,
    "cb_amount": 9.1,
    "b_shares": 0.0,
-   "price": 14.66,
-   "change_pct": 0.41,
-   "pb": 1.99,
+   "price": 14.75,
+   "change_pct": 1.03,
+   "pb": 2.0,
    "ma20_price": 14.99,
    "circ_mv": 5.42,
    "circ_mv_score_factor": 5.42,
-   "pe": 39.49,
+   "pe": 39.74,
    "turnover_rate": null,
    "amount": 7.74,
    "q1_growth": 3.42,
@@ -4718,12 +4718,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤13.49 | 卖出≥16.13 | 安全垫5.1%",
+   "action_price": "买入≤13.57 | 卖出≥16.23 | 安全垫5.1%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "9.33元"
+     "factor": "9.28元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -4748,7 +4748,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=39.49"
+     "factor": "PE=39.74"
     },
     "行业加减分": {
      "score": 3,
@@ -4766,7 +4766,7 @@
      "factor": "消费"
     }
    },
-   "weighted_amount": 9.33,
+   "weighted_amount": 9.28,
    "hidden_circulation": 5.42,
    "total": 51,
    "issue_amount": 7.74,
@@ -4779,7 +4779,7 @@
    "bond_name": "悍高集团转债",
    "industry": "其他",
    "total_scale": 12.0,
-   "per_share_amount": 7.02,
+   "per_share_amount": 6.9,
    "progress": "上市委通过",
    "progress_date": "2026-12-21",
    "registration_date": "2026-06-08",
@@ -4788,15 +4788,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 40.4,
-   "cb_amount": 6.96,
+   "cb_amount": 6.9,
    "b_shares": 0.0,
-   "price": 42.72,
-   "change_pct": -0.88,
-   "pb": 5.41,
+   "price": 43.47,
+   "change_pct": 0.86,
+   "pb": 5.5,
    "ma20_price": 40.4,
    "circ_mv": 3.6,
    "circ_mv_score_factor": 3.6,
-   "pe": 33.38,
+   "pe": 33.96,
    "turnover_rate": null,
    "amount": 12.0,
    "q1_growth": 11.19,
@@ -4808,12 +4808,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤39.3 | 卖出≥46.99 | 安全垫2.1%",
+   "action_price": "买入≤39.99 | 卖出≥47.82 | 安全垫2.1%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "7.02元"
+     "factor": "6.90元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -4838,7 +4838,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=33.38"
+     "factor": "PE=33.96"
     },
     "行业加减分": {
      "score": 0,
@@ -4856,7 +4856,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 7.02,
+   "weighted_amount": 6.9,
    "hidden_circulation": 3.6,
    "total": 50,
    "issue_amount": 12.0,
@@ -4869,7 +4869,7 @@
    "bond_name": "乖宝宠物转债",
    "industry": "其他",
    "total_scale": 11.0,
-   "per_share_amount": 8.68,
+   "per_share_amount": 8.8,
    "progress": "股东大会通过",
    "progress_date": "2026-09-23",
    "registration_date": "",
@@ -4878,15 +4878,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 34.66,
-   "cb_amount": 8.6,
+   "cb_amount": 8.8,
    "b_shares": 0.0,
-   "price": 31.6,
-   "change_pct": -0.91,
-   "pb": 2.78,
+   "price": 31.16,
+   "change_pct": -2.29,
+   "pb": 2.74,
    "ma20_price": 34.66,
    "circ_mv": 5.22,
    "circ_mv_score_factor": 5.22,
-   "pe": 25.48,
+   "pe": 25.13,
    "turnover_rate": null,
    "amount": 11.0,
    "q1_growth": -39.5,
@@ -4898,12 +4898,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤29.07 | 卖出≥34.76 | 安全垫2.6%",
+   "action_price": "买入≤28.67 | 卖出≥34.28 | 安全垫2.6%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.68元"
+     "factor": "8.80元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -4928,7 +4928,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=25.48"
+     "factor": "PE=25.13"
     },
     "行业加减分": {
      "score": 0,
@@ -4946,7 +4946,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 8.68,
+   "weighted_amount": 8.8,
    "hidden_circulation": 5.22,
    "total": 50,
    "issue_amount": 11.0,
@@ -4959,7 +4959,7 @@
    "bond_name": "精研科技转债",
    "industry": "AI/科技",
    "total_scale": 5.78,
-   "per_share_amount": 9.38,
+   "per_share_amount": 9.22,
    "progress": "股东大会通过",
    "progress_date": "2025-08-19",
    "registration_date": "",
@@ -4968,11 +4968,11 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 36.38,
-   "cb_amount": 9.32,
+   "cb_amount": 9.22,
    "b_shares": 0.0,
-   "price": 33.0,
-   "change_pct": -0.66,
-   "pb": 2.61,
+   "price": 33.57,
+   "change_pct": 1.05,
+   "pb": 2.66,
    "ma20_price": 36.38,
    "circ_mv": 4.05,
    "circ_mv_score_factor": 4.05,
@@ -4988,12 +4988,12 @@
    "rating": "B",
    "action": "小仓关注",
    "action_reason": "低分但属AI板块，小仓参与",
-   "action_price": "买入≤30.36 | 卖出≥36.3 | 安全垫2.8%",
+   "action_price": "买入≤30.88 | 卖出≥36.93 | 安全垫2.8%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "9.38元"
+     "factor": "9.22元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -5036,7 +5036,7 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 9.38,
+   "weighted_amount": 9.22,
    "hidden_circulation": 4.05,
    "total": 50,
    "issue_amount": 5.78,
@@ -5049,7 +5049,7 @@
    "bond_name": "新疆交建转债",
    "industry": "交通运输",
    "total_scale": 15.0,
-   "per_share_amount": 22.44,
+   "per_share_amount": 22.25,
    "progress": "董事会预案",
    "progress_date": "2026-09-16",
    "registration_date": "",
@@ -5060,9 +5060,9 @@
    "convert_price": 9.51,
    "cb_amount": 22.25,
    "b_shares": 0.0,
-   "price": 9.16,
-   "change_pct": -0.87,
-   "pb": 1.34,
+   "price": 9.24,
+   "change_pct": 0.0,
+   "pb": 1.36,
    "ma20_price": 9.51,
    "circ_mv": 10.5,
    "circ_mv_score_factor": 10.5,
@@ -5078,12 +5078,12 @@
    "rating": "B",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤8.43 | 卖出≥10.08 | 安全垫6.7%",
+   "action_price": "买入≤8.5 | 卖出≥10.16 | 安全垫6.7%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "22.44元"
+     "factor": "22.25元"
     },
     "隐形流通量评分": {
      "score": 10,
@@ -5126,7 +5126,7 @@
      "factor": "交通运输"
     }
    },
-   "weighted_amount": 22.44,
+   "weighted_amount": 22.25,
    "hidden_circulation": 10.5,
    "total": 50,
    "issue_amount": 15.0,
@@ -5139,7 +5139,7 @@
    "bond_name": "杭叉集团转债",
    "industry": "其他",
    "total_scale": 22.59,
-   "per_share_amount": 6.23,
+   "per_share_amount": 6.09,
    "progress": "交易所受理",
    "progress_date": "2026-12-23",
    "registration_date": "2026-12-23",
@@ -5148,15 +5148,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 25.37,
-   "cb_amount": 6.19,
+   "cb_amount": 6.09,
    "b_shares": 0.0,
-   "price": 27.7,
-   "change_pct": -0.65,
-   "pb": 2.85,
+   "price": 28.34,
+   "change_pct": 1.65,
+   "pb": 2.92,
    "ma20_price": 25.37,
    "circ_mv": 15.81,
    "circ_mv_score_factor": 15.81,
-   "pe": 19.24,
+   "pe": 19.68,
    "turnover_rate": null,
    "amount": 22.59,
    "q1_growth": 9.17,
@@ -5168,12 +5168,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤25.48 | 卖出≥30.47 | 安全垫3.6%",
+   "action_price": "买入≤26.07 | 卖出≥31.17 | 安全垫3.5%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "6.23元"
+     "factor": "6.09元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -5198,7 +5198,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=19.24"
+     "factor": "PE=19.68"
     },
     "行业加减分": {
      "score": 0,
@@ -5216,11 +5216,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 6.23,
+   "weighted_amount": 6.09,
    "hidden_circulation": 15.81,
    "total": 49,
    "issue_amount": 22.59,
-   "safety_pct": 3.6,
+   "safety_pct": 3.5,
    "per_share_allotment": 1.7247
   },
   {
@@ -5229,7 +5229,7 @@
    "bond_name": "瑞丰银行转债",
    "industry": "金融",
    "total_scale": 50.0,
-   "per_share_amount": 46.5,
+   "per_share_amount": 46.33,
    "progress": "交易所受理",
    "progress_date": "2023-01-20",
    "registration_date": "2023-01-20",
@@ -5240,13 +5240,13 @@
    "convert_price": 8.99,
    "cb_amount": 46.33,
    "b_shares": 0.0,
-   "price": 5.48,
-   "change_pct": -0.36,
+   "price": 5.5,
+   "change_pct": 0.0,
    "pb": 0.52,
    "ma20_price": 5.41,
    "circ_mv": 35.0,
    "circ_mv_score_factor": 35.0,
-   "pe": 6.23,
+   "pe": 6.25,
    "turnover_rate": null,
    "amount": 50.0,
    "q1_growth": -0.5,
@@ -5258,12 +5258,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤5.04 | 卖出≥6.03 | 安全垫27.4%",
+   "action_price": "买入≤5.06 | 卖出≥6.05 | 安全垫27.3%",
    "score_details": {
     "含权量评分": {
      "score": 30,
      "max": 30,
-     "factor": "46.50元"
+     "factor": "46.33元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -5288,7 +5288,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=6.23"
+     "factor": "PE=6.25"
     },
     "行业加减分": {
      "score": 0,
@@ -5306,11 +5306,11 @@
      "factor": "金融"
     }
    },
-   "weighted_amount": 46.5,
+   "weighted_amount": 46.33,
    "hidden_circulation": 35.0,
    "total": 49,
    "issue_amount": 50.0,
-   "safety_pct": 27.4,
+   "safety_pct": 27.3,
    "per_share_allotment": 2.5482
   },
   {
@@ -5319,7 +5319,7 @@
    "bond_name": "长沙银行转债",
    "industry": "金融",
    "total_scale": 110.0,
-   "per_share_amount": 26.79,
+   "per_share_amount": 26.84,
    "progress": "交易所受理",
    "progress_date": "2022-09-28",
    "registration_date": "2022-09-28",
@@ -5328,15 +5328,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 12.19,
-   "cb_amount": 26.71,
+   "cb_amount": 26.84,
    "b_shares": 0.0,
-   "price": 10.21,
-   "change_pct": -0.29,
-   "pb": 0.48,
+   "price": 10.19,
+   "change_pct": -0.49,
+   "pb": 0.47,
    "ma20_price": 10.13,
    "circ_mv": 77.0,
    "circ_mv_score_factor": 77.0,
-   "pe": 4.48,
+   "pe": 4.47,
    "turnover_rate": null,
    "amount": 110.0,
    "q1_growth": 5.77,
@@ -5348,12 +5348,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤9.39 | 卖出≥11.23 | 安全垫14.7%",
+   "action_price": "买入≤9.37 | 卖出≥11.21 | 安全垫14.7%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "26.79元"
+     "factor": "26.84元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -5378,7 +5378,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=4.48"
+     "factor": "PE=4.47"
     },
     "行业加减分": {
      "score": 0,
@@ -5396,7 +5396,7 @@
      "factor": "金融"
     }
    },
-   "weighted_amount": 26.79,
+   "weighted_amount": 26.84,
    "hidden_circulation": 77.0,
    "total": 49,
    "issue_amount": 110.0,
@@ -5508,7 +5508,7 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 19.4,
-   "cb_amount": 8.23,
+   "cb_amount": 8.27,
    "b_shares": 0.0,
    "price": 20.81,
    "change_pct": -0.48,
@@ -5589,7 +5589,7 @@
    "bond_name": "精达股份转债",
    "industry": "其他",
    "total_scale": 8.96,
-   "per_share_amount": 6.08,
+   "per_share_amount": 5.99,
    "progress": "交易所受理",
    "progress_date": "2025-06-26",
    "registration_date": "2025-06-26",
@@ -5598,15 +5598,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 6.82,
-   "cb_amount": 6.03,
+   "cb_amount": 5.99,
    "b_shares": 0.0,
-   "price": 6.6,
-   "change_pct": -0.9,
-   "pb": 2.2,
+   "price": 6.7,
+   "change_pct": 0.6,
+   "pb": 2.23,
    "ma20_price": 6.82,
    "circ_mv": 6.27,
    "circ_mv_score_factor": 6.27,
-   "pe": 27.5,
+   "pe": 27.92,
    "turnover_rate": null,
    "amount": 8.96,
    "q1_growth": 9.07,
@@ -5618,12 +5618,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤6.07 | 卖出≥7.26 | 安全垫3.5%",
+   "action_price": "买入≤6.16 | 卖出≥7.37 | 安全垫3.4%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "6.08元"
+     "factor": "5.99元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -5648,7 +5648,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=27.5"
+     "factor": "PE=27.92"
     },
     "行业加减分": {
      "score": 0,
@@ -5666,11 +5666,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 6.08,
+   "weighted_amount": 5.99,
    "hidden_circulation": 6.27,
    "total": 45,
    "issue_amount": 8.96,
-   "safety_pct": 3.5,
+   "safety_pct": 3.4,
    "per_share_allotment": 0.4015
   },
   {
@@ -5679,7 +5679,7 @@
    "bond_name": "中科磁业转债",
    "industry": "其他",
    "total_scale": 6.09,
-   "per_share_amount": 12.24,
+   "per_share_amount": 11.28,
    "progress": "股东大会通过",
    "progress_date": "2026-11-13",
    "registration_date": "",
@@ -5690,13 +5690,13 @@
    "convert_price": 39.3,
    "cb_amount": 11.29,
    "b_shares": 0.0,
-   "price": 40.1,
-   "change_pct": -7.82,
-   "pb": 3.92,
+   "price": 43.52,
+   "change_pct": 0.05,
+   "pb": 4.25,
    "ma20_price": 39.3,
    "circ_mv": 3.89,
    "circ_mv_score_factor": 3.89,
-   "pe": 200.5,
+   "pe": 217.6,
    "turnover_rate": null,
    "amount": 6.09,
    "q1_growth": -54.04,
@@ -5708,12 +5708,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤36.89 | 卖出≥44.11 | 安全垫3.7%",
+   "action_price": "买入≤40.04 | 卖出≥47.87 | 安全垫3.4%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "12.24元"
+     "factor": "11.28元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -5738,7 +5738,7 @@
     "PE扣分": {
      "score": -10,
      "max": 0,
-     "factor": "PE=200.5"
+     "factor": "PE=217.6"
     },
     "行业加减分": {
      "score": 0,
@@ -5756,11 +5756,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 12.24,
+   "weighted_amount": 11.28,
    "hidden_circulation": 3.89,
    "total": 45,
    "issue_amount": 6.09,
-   "safety_pct": 3.7,
+   "safety_pct": 3.4,
    "per_share_allotment": 4.91
   },
   {
@@ -5769,7 +5769,7 @@
    "bond_name": "恒辉安防转债",
    "industry": "其他",
    "total_scale": 8.0,
-   "per_share_amount": 16.05,
+   "per_share_amount": 16.29,
    "progress": "股东大会通过",
    "progress_date": "2026-11-14",
    "registration_date": "",
@@ -5778,15 +5778,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 19.13,
-   "cb_amount": 15.83,
+   "cb_amount": 16.27,
    "b_shares": 0.0,
-   "price": 20.65,
-   "change_pct": -1.38,
-   "pb": 2.82,
+   "price": 20.35,
+   "change_pct": -2.82,
+   "pb": 2.78,
    "ma20_price": 19.13,
    "circ_mv": 4.93,
    "circ_mv_score_factor": 4.93,
-   "pe": 135.86,
+   "pe": 133.88,
    "turnover_rate": null,
    "amount": 8.0,
    "q1_growth": -75.87,
@@ -5798,12 +5798,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤19.0 | 卖出≥22.71 | 安全垫4.8%",
+   "action_price": "买入≤18.72 | 卖出≥22.39 | 安全垫4.9%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "16.05元"
+     "factor": "16.29元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -5828,7 +5828,7 @@
     "PE扣分": {
      "score": -5,
      "max": 0,
-     "factor": "PE=135.86"
+     "factor": "PE=133.88"
     },
     "行业加减分": {
      "score": 0,
@@ -5846,11 +5846,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 16.05,
+   "weighted_amount": 16.29,
    "hidden_circulation": 4.93,
    "total": 42,
    "issue_amount": 8.0,
-   "safety_pct": 4.8,
+   "safety_pct": 4.9,
    "per_share_allotment": 3.3153
   },
   {
@@ -5859,7 +5859,7 @@
    "bond_name": "兆丰股份转债",
    "industry": "其他",
    "total_scale": 14.0,
-   "per_share_amount": 21.18,
+   "per_share_amount": 20.14,
    "progress": "股东大会通过",
    "progress_date": "2026-07-31",
    "registration_date": "",
@@ -5868,11 +5868,11 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 72.62,
-   "cb_amount": 20.9,
+   "cb_amount": 20.39,
    "b_shares": 0.0,
-   "price": 64.65,
-   "change_pct": -1.31,
-   "pb": 2.27,
+   "price": 67.98,
+   "change_pct": 3.77,
+   "pb": 2.36,
    "ma20_price": 72.62,
    "circ_mv": 9.8,
    "circ_mv_score_factor": 9.8,
@@ -5888,12 +5888,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤59.48 | 卖出≥71.12 | 安全垫6.3%",
+   "action_price": "买入≤62.54 | 卖出≥74.78 | 安全垫6.0%",
    "score_details": {
     "含权量评分": {
      "score": 25,
      "max": 30,
-     "factor": "21.18元"
+     "factor": "20.14元"
     },
     "隐形流通量评分": {
      "score": 12,
@@ -5936,11 +5936,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 21.18,
+   "weighted_amount": 20.14,
    "hidden_circulation": 9.8,
    "total": 42,
    "issue_amount": 14.0,
-   "safety_pct": 6.3,
+   "safety_pct": 6.0,
    "per_share_allotment": 13.691
   },
   {
@@ -5949,7 +5949,7 @@
    "bond_name": "艾森股份转债",
    "industry": "其他",
    "total_scale": 5.14,
-   "per_share_amount": 7.82,
+   "per_share_amount": 7.95,
    "progress": "交易所受理",
    "progress_date": "2026-08-15",
    "registration_date": "2026-08-15",
@@ -5958,15 +5958,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 54.79,
-   "cb_amount": 7.73,
+   "cb_amount": 7.95,
    "b_shares": 0.0,
-   "price": 53.59,
-   "change_pct": -1.13,
-   "pb": 6.11,
+   "price": 52.7,
+   "change_pct": -2.77,
+   "pb": 6.01,
    "ma20_price": 54.79,
    "circ_mv": 3.6,
    "circ_mv_score_factor": 3.6,
-   "pe": 133.97,
+   "pe": 131.75,
    "turnover_rate": null,
    "amount": 5.14,
    "q1_growth": 24.5,
@@ -5978,12 +5978,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤49.3 | 卖出≥58.95 | 安全垫2.8%",
+   "action_price": "买入≤48.48 | 卖出≥57.97 | 安全垫2.8%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "7.82元"
+     "factor": "7.95元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -6008,7 +6008,7 @@
     "PE扣分": {
      "score": -5,
      "max": 0,
-     "factor": "PE=133.97"
+     "factor": "PE=131.75"
     },
     "行业加减分": {
      "score": 0,
@@ -6026,7 +6026,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 7.82,
+   "weighted_amount": 7.95,
    "hidden_circulation": 3.6,
    "total": 41,
    "issue_amount": 5.14,
@@ -6039,7 +6039,7 @@
    "bond_name": "大中矿业转债",
    "industry": "有色/钢铁",
    "total_scale": 24.8,
-   "per_share_amount": 10.57,
+   "per_share_amount": 10.36,
    "progress": "股东大会通过",
    "progress_date": "2026-06-02",
    "registration_date": "",
@@ -6048,15 +6048,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 15.87,
-   "cb_amount": 10.44,
+   "cb_amount": 10.34,
    "b_shares": 0.0,
-   "price": 15.31,
-   "change_pct": -1.23,
-   "pb": 3.28,
+   "price": 15.62,
+   "change_pct": 0.77,
+   "pb": 3.35,
    "ma20_price": 15.87,
    "circ_mv": 17.36,
    "circ_mv_score_factor": 17.36,
-   "pe": 38.27,
+   "pe": 39.05,
    "turnover_rate": null,
    "amount": 24.8,
    "q1_growth": -29.89,
@@ -6068,12 +6068,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤14.09 | 卖出≥16.84 | 安全垫3.2%",
+   "action_price": "买入≤14.37 | 卖出≥17.18 | 安全垫3.1%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "10.57元"
+     "factor": "10.36元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -6098,7 +6098,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=38.27"
+     "factor": "PE=39.05"
     },
     "行业加减分": {
      "score": -3,
@@ -6116,11 +6116,11 @@
      "factor": "有色/钢铁"
     }
    },
-   "weighted_amount": 10.57,
+   "weighted_amount": 10.36,
    "hidden_circulation": 17.36,
    "total": 41,
    "issue_amount": 24.8,
-   "safety_pct": 3.2,
+   "safety_pct": 3.1,
    "per_share_allotment": 1.6177
   },
   {
@@ -6129,7 +6129,7 @@
    "bond_name": "明阳电路转债",
    "industry": "其他",
    "total_scale": 12.0,
-   "per_share_amount": 18.43,
+   "per_share_amount": 18.24,
    "progress": "交易所受理",
    "progress_date": "2026-08-12",
    "registration_date": "2026-08-12",
@@ -6138,15 +6138,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 20.85,
-   "cb_amount": 18.33,
+   "cb_amount": 18.24,
    "b_shares": 0.0,
-   "price": 17.44,
-   "change_pct": -0.51,
-   "pb": 2.29,
+   "price": 17.62,
+   "change_pct": 0.51,
+   "pb": 2.31,
    "ma20_price": 20.85,
    "circ_mv": 8.4,
    "circ_mv_score_factor": 8.4,
-   "pe": 109.0,
+   "pe": 110.12,
    "turnover_rate": null,
    "amount": 12.0,
    "q1_growth": 21.73,
@@ -6158,12 +6158,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤16.04 | 卖出≥19.18 | 安全垫5.5%",
+   "action_price": "买入≤16.21 | 卖出≥19.38 | 安全垫5.5%",
    "score_details": {
     "含权量评分": {
      "score": 20,
      "max": 30,
-     "factor": "18.43元"
+     "factor": "18.24元"
     },
     "隐形流通量评分": {
      "score": 12,
@@ -6188,7 +6188,7 @@
     "PE扣分": {
      "score": -5,
      "max": 0,
-     "factor": "PE=109.0"
+     "factor": "PE=110.12"
     },
     "行业加减分": {
      "score": 0,
@@ -6206,7 +6206,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 18.43,
+   "weighted_amount": 18.24,
    "hidden_circulation": 8.4,
    "total": 40,
    "issue_amount": 12.0,
@@ -6219,7 +6219,7 @@
    "bond_name": "松原安全转债",
    "industry": "其他",
    "total_scale": 10.55,
-   "per_share_amount": 13.85,
+   "per_share_amount": 13.77,
    "progress": "交易所受理",
    "progress_date": "2026-06-12",
    "registration_date": "2026-06-12",
@@ -6228,15 +6228,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 16.87,
-   "cb_amount": 13.69,
+   "cb_amount": 13.77,
    "b_shares": 0.0,
-   "price": 16.06,
-   "change_pct": -1.17,
-   "pb": 3.43,
+   "price": 16.15,
+   "change_pct": -0.62,
+   "pb": 3.45,
    "ma20_price": 16.87,
    "circ_mv": 5.6,
    "circ_mv_score_factor": 5.6,
-   "pe": 25.25,
+   "pe": 25.39,
    "turnover_rate": null,
    "amount": 10.55,
    "q1_growth": 2.32,
@@ -6248,12 +6248,12 @@
    "rating": "C",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤14.78 | 卖出≥17.67 | 安全垫4.2%",
+   "action_price": "买入≤14.86 | 卖出≥17.77 | 安全垫4.1%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "13.85元"
+     "factor": "13.77元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -6278,7 +6278,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=25.25"
+     "factor": "PE=25.39"
     },
     "行业加减分": {
      "score": 0,
@@ -6296,11 +6296,11 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 13.85,
+   "weighted_amount": 13.77,
    "hidden_circulation": 5.6,
    "total": 40,
    "issue_amount": 10.55,
-   "safety_pct": 4.2,
+   "safety_pct": 4.1,
    "per_share_allotment": 2.2245
   },
   {
@@ -6309,7 +6309,7 @@
    "bond_name": "国瓷材料转债",
    "industry": "化工/材料",
    "total_scale": 10.0,
-   "per_share_amount": 2.95,
+   "per_share_amount": 2.94,
    "progress": "董事会预案",
    "progress_date": "2026-11-24",
    "registration_date": "",
@@ -6320,13 +6320,13 @@
    "convert_price": 39.36,
    "cb_amount": 2.94,
    "b_shares": 0.0,
-   "price": 34.0,
-   "change_pct": -0.21,
-   "pb": 4.53,
+   "price": 34.06,
+   "change_pct": -0.03,
+   "pb": 4.54,
    "ma20_price": 39.36,
    "circ_mv": 7.0,
    "circ_mv_score_factor": 7.0,
-   "pe": 60.71,
+   "pe": 60.82,
    "turnover_rate": null,
    "amount": 10.0,
    "q1_growth": 4.79,
@@ -6338,12 +6338,12 @@
    "rating": "D",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤31.28 | 卖出≥37.4 | 安全垫0.9%",
+   "action_price": "买入≤31.34 | 卖出≥37.47 | 安全垫0.9%",
    "score_details": {
     "含权量评分": {
      "score": 5,
      "max": 30,
-     "factor": "2.95元"
+     "factor": "2.94元"
     },
     "隐形流通量评分": {
      "score": 15,
@@ -6368,7 +6368,7 @@
     "PE扣分": {
      "score": -3,
      "max": 0,
-     "factor": "PE=60.71"
+     "factor": "PE=60.82"
     },
     "行业加减分": {
      "score": -3,
@@ -6386,7 +6386,7 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 2.95,
+   "weighted_amount": 2.94,
    "hidden_circulation": 7.0,
    "total": 39,
    "issue_amount": 10.0,
@@ -6399,7 +6399,7 @@
    "bond_name": "锐捷网络转债",
    "industry": "其他",
    "total_scale": 26.0,
-   "per_share_amount": 3.53,
+   "per_share_amount": 3.56,
    "progress": "董事会预案",
    "progress_date": "2026-09-18",
    "registration_date": "",
@@ -6408,15 +6408,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 79.77,
-   "cb_amount": 3.51,
+   "cb_amount": 3.56,
    "b_shares": 0.0,
-   "price": 66.2,
-   "change_pct": -0.44,
-   "pb": 12.76,
+   "price": 65.6,
+   "change_pct": -1.34,
+   "pb": 12.63,
    "ma20_price": 79.77,
    "circ_mv": 18.2,
    "circ_mv_score_factor": 18.2,
-   "pe": 107.12,
+   "pe": 106.15,
    "turnover_rate": null,
    "amount": 26.0,
    "q1_growth": 14.59,
@@ -6428,12 +6428,12 @@
    "rating": "D",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤60.9 | 卖出≥72.82 | 安全垫1.1%",
+   "action_price": "买入≤60.35 | 卖出≥72.16 | 安全垫1.1%",
    "score_details": {
     "含权量评分": {
      "score": 5,
      "max": 30,
-     "factor": "3.53元"
+     "factor": "3.56元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -6458,7 +6458,7 @@
     "PE扣分": {
      "score": -5,
      "max": 0,
-     "factor": "PE=107.12"
+     "factor": "PE=106.15"
     },
     "行业加减分": {
      "score": 0,
@@ -6476,7 +6476,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 3.53,
+   "weighted_amount": 3.56,
    "hidden_circulation": 18.2,
    "total": 39,
    "issue_amount": 26.0,
@@ -6489,7 +6489,7 @@
    "bond_name": "颀中科技转债",
    "industry": "AI/科技",
    "total_scale": 20.0,
-   "per_share_amount": 12.45,
+   "per_share_amount": 12.57,
    "progress": "董事会预案",
    "progress_date": "2026-11-13",
    "registration_date": "",
@@ -6498,11 +6498,11 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 15.01,
-   "cb_amount": 12.36,
+   "cb_amount": 12.57,
    "b_shares": 0.0,
-   "price": 13.5,
-   "change_pct": -0.74,
-   "pb": 2.68,
+   "price": 13.38,
+   "change_pct": -1.62,
+   "pb": 2.66,
    "ma20_price": 15.01,
    "circ_mv": 14.0,
    "circ_mv_score_factor": 14.0,
@@ -6518,12 +6518,12 @@
    "rating": "D",
    "action": "小仓关注",
    "action_reason": "低分但属AI板块，小仓参与",
-   "action_price": "买入≤12.42 | 卖出≥14.85 | 安全垫7.4%",
+   "action_price": "买入≤12.31 | 卖出≥14.72 | 安全垫7.5%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "12.45元"
+     "factor": "12.57元"
     },
     "隐形流通量评分": {
      "score": 8,
@@ -6566,11 +6566,11 @@
      "factor": "AI/科技"
     }
    },
-   "weighted_amount": 12.45,
+   "weighted_amount": 12.57,
    "hidden_circulation": 14.0,
    "total": 36,
    "issue_amount": 20.0,
-   "safety_pct": 7.4,
+   "safety_pct": 7.5,
    "per_share_allotment": 1.6813
   },
   {
@@ -6579,7 +6579,7 @@
    "bond_name": "富佳股份转债",
    "industry": "其他",
    "total_scale": 4.6,
-   "per_share_amount": 6.92,
+   "per_share_amount": 6.87,
    "progress": "股东大会通过",
    "progress_date": "2026-01-24",
    "registration_date": "",
@@ -6588,15 +6588,15 @@
    "rating_cd": "",
    "record_dt": "",
    "convert_price": 12.21,
-   "cb_amount": 6.82,
+   "cb_amount": 6.87,
    "b_shares": 0.0,
-   "price": 11.84,
-   "change_pct": -1.5,
-   "pb": 3.95,
+   "price": 11.92,
+   "change_pct": -0.83,
+   "pb": 3.98,
    "ma20_price": 12.21,
    "circ_mv": 3.22,
    "circ_mv_score_factor": 3.22,
-   "pe": 1557.89,
+   "pe": 1568.42,
    "turnover_rate": null,
    "amount": 4.6,
    "q1_growth": -98.03,
@@ -6608,12 +6608,12 @@
    "rating": "D",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤10.89 | 卖出≥13.02 | 安全垫3.6%",
+   "action_price": "买入≤10.97 | 卖出≥13.11 | 安全垫3.6%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "6.92元"
+     "factor": "6.87元"
     },
     "隐形流通量评分": {
      "score": 20,
@@ -6638,7 +6638,7 @@
     "PE扣分": {
      "score": -10,
      "max": 0,
-     "factor": "PE=1557.89"
+     "factor": "PE=1568.42"
     },
     "行业加减分": {
      "score": 0,
@@ -6656,7 +6656,7 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 6.92,
+   "weighted_amount": 6.87,
    "hidden_circulation": 3.22,
    "total": 35,
    "issue_amount": 4.6,
@@ -6669,7 +6669,7 @@
    "bond_name": "智领转债",
    "industry": "其他",
    "total_scale": 40.52,
-   "per_share_amount": 14.36,
+   "per_share_amount": 14.08,
    "progress": "发行中",
    "progress_date": "2026-12-21",
    "registration_date": "2026-06-22",
@@ -6680,13 +6680,13 @@
    "convert_price": 16.83,
    "cb_amount": 16.53,
    "b_shares": 0.0,
-   "price": 15.82,
-   "change_pct": -0.13,
-   "pb": 1.09,
+   "price": 16.13,
+   "change_pct": 1.83,
+   "pb": 1.11,
    "ma20_price": 16.08,
    "circ_mv": 28.36,
    "circ_mv_score_factor": 28.36,
-   "pe": 7.74,
+   "pe": 7.89,
    "turnover_rate": null,
    "amount": 40.52,
    "q1_growth": -18.06,
@@ -6698,12 +6698,12 @@
    "rating": "D",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤14.55 | 卖出≥17.4 | 安全垫6.3%",
+   "action_price": "买入≤14.84 | 卖出≥17.74 | 安全垫6.2%",
    "score_details": {
     "含权量评分": {
      "score": 15,
      "max": 30,
-     "factor": "14.36元"
+     "factor": "14.08元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -6728,7 +6728,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=7.74"
+     "factor": "PE=7.89"
     },
     "行业加减分": {
      "score": 0,
@@ -6746,102 +6746,12 @@
      "factor": "其他"
     }
    },
-   "weighted_amount": 14.36,
+   "weighted_amount": 14.08,
    "hidden_circulation": 28.36,
    "total": 34,
    "issue_amount": 40.52,
-   "safety_pct": 6.3,
+   "safety_pct": 6.2,
    "per_share_allotment": 2.2715
-  },
-  {
-   "stock_code": "603565",
-   "stock_name": "中谷物流",
-   "bond_name": "中谷物流转债",
-   "industry": "交通运输",
-   "total_scale": 27.3,
-   "per_share_amount": 10.04,
-   "progress": "上市委通过",
-   "progress_date": "2026-12-14",
-   "registration_date": "2026-07-03",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 12.81,
-   "cb_amount": 10.03,
-   "b_shares": 0.0,
-   "price": 12.95,
-   "change_pct": -0.08,
-   "pb": 2.3,
-   "ma20_price": 12.81,
-   "circ_mv": 19.11,
-   "circ_mv_score_factor": 19.11,
-   "pe": 12.95,
-   "turnover_rate": null,
-   "amount": 27.3,
-   "q1_growth": -3.63,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 400,
-   "per_hand_shares": 769.253883882784,
-   "market": "沪",
-   "total_score": 34,
-   "rating": "D",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤11.91 | 卖出≥14.25 | 安全垫5.8%",
-   "score_details": {
-    "含权量评分": {
-     "score": 15,
-     "max": 30,
-     "factor": "10.04元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "19.11亿"
-    },
-    "业绩评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "Q1增长-3.63%"
-    },
-    "潜伏期扣分": {
-     "score": -15,
-     "max": 0,
-     "factor": "2026-07"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "PE=12.95"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "交通运输"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交27.3亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "交通运输"
-    }
-   },
-   "weighted_amount": 10.04,
-   "hidden_circulation": 19.11,
-   "total": 34,
-   "issue_amount": 27.3,
-   "safety_pct": 5.8,
-   "per_share_allotment": 1.3
   },
   {
    "stock_code": "600089",
@@ -6849,7 +6759,7 @@
    "bond_name": "特变电工转债",
    "industry": "化工/材料",
    "total_scale": 80.0,
-   "per_share_amount": 8.97,
+   "per_share_amount": 8.95,
    "progress": "交易所受理",
    "progress_date": "2025-09-27",
    "registration_date": "2025-09-27",
@@ -6860,13 +6770,13 @@
    "convert_price": 18.25,
    "cb_amount": 8.95,
    "b_shares": 0.0,
-   "price": 17.77,
-   "change_pct": -0.17,
+   "price": 17.81,
+   "change_pct": 0.06,
    "pb": 1.17,
    "ma20_price": 18.25,
    "circ_mv": 56.0,
    "circ_mv_score_factor": 56.0,
-   "pe": 12.29,
+   "pe": 12.32,
    "turnover_rate": null,
    "amount": 80.0,
    "q1_growth": 13.4,
@@ -6878,12 +6788,12 @@
    "rating": "D",
    "action": "回避",
    "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤16.35 | 卖出≥19.55 | 安全垫4.2%",
+   "action_price": "买入≤16.39 | 卖出≥19.59 | 安全垫4.2%",
    "score_details": {
     "含权量评分": {
      "score": 10,
      "max": 30,
-     "factor": "8.97元"
+     "factor": "8.95元"
     },
     "隐形流通量评分": {
      "score": 4,
@@ -6908,7 +6818,7 @@
     "PE扣分": {
      "score": 0,
      "max": 0,
-     "factor": "PE=12.29"
+     "factor": "PE=12.32"
     },
     "行业加减分": {
      "score": -3,
@@ -6926,12 +6836,102 @@
      "factor": "化工/材料"
     }
    },
-   "weighted_amount": 8.97,
+   "weighted_amount": 8.95,
    "hidden_circulation": 56.0,
    "total": 31,
    "issue_amount": 80.0,
    "safety_pct": 4.2,
    "per_share_allotment": 1.5935
+  },
+  {
+   "stock_code": "603565",
+   "stock_name": "中谷物流",
+   "bond_name": "中谷物流转债",
+   "industry": "交通运输",
+   "total_scale": 27.3,
+   "per_share_amount": 9.98,
+   "progress": "上市委通过",
+   "progress_date": "2026-12-14",
+   "registration_date": "2026-07-03",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 12.81,
+   "cb_amount": 9.98,
+   "b_shares": 0.0,
+   "price": 13.03,
+   "change_pct": 0.54,
+   "pb": 2.32,
+   "ma20_price": 12.81,
+   "circ_mv": 19.11,
+   "circ_mv_score_factor": 19.11,
+   "pe": 13.03,
+   "turnover_rate": null,
+   "amount": 27.3,
+   "q1_growth": -3.63,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 400,
+   "per_hand_shares": 769.253883882784,
+   "market": "沪",
+   "total_score": 29,
+   "rating": "D",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤11.99 | 卖出≥14.33 | 安全垫5.8%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "9.98元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "19.11亿"
+    },
+    "业绩评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "Q1增长-3.63%"
+    },
+    "潜伏期扣分": {
+     "score": -15,
+     "max": 0,
+     "factor": "2026-07"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "PE=13.03"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "交通运输"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交27.3亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "交通运输"
+    }
+   },
+   "weighted_amount": 9.98,
+   "hidden_circulation": 19.11,
+   "total": 29,
+   "issue_amount": 27.3,
+   "safety_pct": 5.8,
+   "per_share_allotment": 1.3
   }
  ]
 }
