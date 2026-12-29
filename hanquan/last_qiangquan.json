@@ -1,6 +1,6 @@
 {
  "total": 77,
- "generated_at": "2026-12-29 07:57:02",
+ "generated_at": "2026-12-29 08:12:31",
  "source": "live",
  "bonds": [
   {
@@ -5944,96 +5944,6 @@
    "per_share_allotment": 13.691
   },
   {
-   "stock_code": "688720",
-   "stock_name": "艾森股份",
-   "bond_name": "艾森股份转债",
-   "industry": "其他",
-   "total_scale": 5.14,
-   "per_share_amount": 7.7,
-   "progress": "交易所受理",
-   "progress_date": "2026-08-15",
-   "registration_date": "2026-08-15",
-   "approval_date": "",
-   "board": "科创板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 55.01,
-   "cb_amount": 7.7,
-   "b_shares": 0.0,
-   "price": 54.4,
-   "change_pct": 0.37,
-   "pb": 6.2,
-   "ma20_price": 55.01,
-   "circ_mv": 3.6,
-   "circ_mv_score_factor": 3.6,
-   "pe": 136.0,
-   "turnover_rate": null,
-   "amount": 5.14,
-   "q1_growth": 24.5,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 200,
-   "per_hand_shares": 238.5952937743191,
-   "market": "沪",
-   "total_score": 41,
-   "rating": "C",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤50.05 | 卖出≥59.84 | 安全垫2.8%",
-   "score_details": {
-    "含权量评分": {
-     "score": 10,
-     "max": 30,
-     "factor": "7.70元"
-    },
-    "隐形流通量评分": {
-     "score": 20,
-     "max": 40,
-     "factor": "3.60亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长24.5%"
-    },
-    "潜伏期扣分": {
-     "score": -9,
-     "max": 0,
-     "factor": "2026-08"
-    },
-    "300/688折扣": {
-     "score": -10,
-     "max": 0,
-     "factor": "科创板"
-    },
-    "PE扣分": {
-     "score": -5,
-     "max": 0,
-     "factor": "PE=136.0"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交5.1亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 7.7,
-   "hidden_circulation": 3.6,
-   "total": 41,
-   "issue_amount": 5.14,
-   "safety_pct": 2.8,
-   "per_share_allotment": 4.1912
-  },
-  {
    "stock_code": "001203",
    "stock_name": "大中矿业",
    "bond_name": "大中矿业转债",
@@ -6482,6 +6392,96 @@
    "issue_amount": 26.0,
    "safety_pct": 1.0,
    "per_share_allotment": 2.3347
+  },
+  {
+   "stock_code": "688720",
+   "stock_name": "艾森股份",
+   "bond_name": "艾森股份转债",
+   "industry": "其他",
+   "total_scale": 5.14,
+   "per_share_amount": 7.7,
+   "progress": "交易所受理",
+   "progress_date": "2026-08-15",
+   "registration_date": "2026-08-15",
+   "approval_date": "",
+   "board": "科创板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 55.01,
+   "cb_amount": 7.7,
+   "b_shares": 0.0,
+   "price": 54.4,
+   "change_pct": 0.37,
+   "pb": 6.2,
+   "ma20_price": 55.01,
+   "circ_mv": 3.6,
+   "circ_mv_score_factor": 3.6,
+   "pe": 136.0,
+   "turnover_rate": null,
+   "amount": 5.14,
+   "q1_growth": 24.5,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 200,
+   "per_hand_shares": 238.5952937743191,
+   "market": "沪",
+   "total_score": 38,
+   "rating": "D",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤50.05 | 卖出≥59.84 | 安全垫2.8%",
+   "score_details": {
+    "含权量评分": {
+     "score": 10,
+     "max": 30,
+     "factor": "7.70元"
+    },
+    "隐形流通量评分": {
+     "score": 20,
+     "max": 40,
+     "factor": "3.60亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长24.5%"
+    },
+    "潜伏期扣分": {
+     "score": -12,
+     "max": 0,
+     "factor": "2026-08"
+    },
+    "300/688折扣": {
+     "score": -10,
+     "max": 0,
+     "factor": "科创板"
+    },
+    "PE扣分": {
+     "score": -5,
+     "max": 0,
+     "factor": "PE=136.0"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交5.1亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 7.7,
+   "hidden_circulation": 3.6,
+   "total": 38,
+   "issue_amount": 5.14,
+   "safety_pct": 2.8,
+   "per_share_allotment": 4.1912
   },
   {
    "stock_code": "688352",
