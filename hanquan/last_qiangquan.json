@@ -1,6 +1,6 @@
 {
  "total": 77,
- "generated_at": "2026-12-30 07:26:22",
+ "generated_at": "2026-12-30 07:43:10",
  "source": "live",
  "bonds": [
   {
@@ -6214,6 +6214,96 @@
    "per_share_allotment": 2.2245
   },
   {
+   "stock_code": "301165",
+   "stock_name": "锐捷网络",
+   "bond_name": "锐捷网络转债",
+   "industry": "其他",
+   "total_scale": 26.0,
+   "per_share_amount": 3.11,
+   "progress": "交易所受理",
+   "progress_date": "2026-12-29",
+   "registration_date": "2026-12-29",
+   "approval_date": "",
+   "board": "主板",
+   "rating_cd": "",
+   "record_dt": "",
+   "convert_price": 78.95,
+   "cb_amount": 3.11,
+   "b_shares": 0.0,
+   "price": 75.13,
+   "change_pct": 12.34,
+   "pb": 14.48,
+   "ma20_price": 78.95,
+   "circ_mv": 18.2,
+   "circ_mv_score_factor": 18.2,
+   "pe": 121.57,
+   "turnover_rate": null,
+   "amount": 26.0,
+   "q1_growth": 14.59,
+   "major_shareholder_ratio": 0.3,
+   "one_hand_shares": 429,
+   "per_hand_shares": 428.3216780769231,
+   "market": "深",
+   "total_score": 39,
+   "rating": "D",
+   "action": "回避",
+   "action_reason": "评分偏低，不建议参与",
+   "action_price": "买入≤69.12 | 卖出≥82.64 | 安全垫0.9%",
+   "score_details": {
+    "含权量评分": {
+     "score": 5,
+     "max": 30,
+     "factor": "3.11元"
+    },
+    "隐形流通量评分": {
+     "score": 4,
+     "max": 40,
+     "factor": "18.20亿"
+    },
+    "业绩评分": {
+     "score": 25,
+     "max": 40,
+     "factor": "Q1增长14.59%"
+    },
+    "潜伏期扣分": {
+     "score": 0,
+     "max": 0,
+     "factor": "2026-12"
+    },
+    "300/688折扣": {
+     "score": 0,
+     "max": 0,
+     "factor": "主板"
+    },
+    "PE扣分": {
+     "score": -5,
+     "max": 0,
+     "factor": "PE=121.57"
+    },
+    "行业加减分": {
+     "score": 0,
+     "max": 10,
+     "factor": "其他"
+    },
+    "市场热度": {
+     "score": 10,
+     "max": 10,
+     "factor": "成交26.0亿"
+    },
+    "行业热度": {
+     "score": 0,
+     "max": 5,
+     "factor": "其他"
+    }
+   },
+   "weighted_amount": 3.11,
+   "hidden_circulation": 18.2,
+   "total": 39,
+   "issue_amount": 26.0,
+   "safety_pct": 0.9,
+   "per_share_allotment": 2.3347
+  },
+  {
    "stock_code": "300285",
    "stock_name": "国瓷材料",
    "bond_name": "国瓷材料转债",
@@ -6302,96 +6392,6 @@
    "issue_amount": 10.0,
    "safety_pct": 0.9,
    "per_share_allotment": 1.003
-  },
-  {
-   "stock_code": "301165",
-   "stock_name": "锐捷网络",
-   "bond_name": "锐捷网络转债",
-   "industry": "其他",
-   "total_scale": 26.0,
-   "per_share_amount": 3.11,
-   "progress": "董事会预案",
-   "progress_date": "2026-09-18",
-   "registration_date": "",
-   "approval_date": "",
-   "board": "主板",
-   "rating_cd": "",
-   "record_dt": "",
-   "convert_price": 78.95,
-   "cb_amount": 3.11,
-   "b_shares": 0.0,
-   "price": 75.13,
-   "change_pct": 12.34,
-   "pb": 14.48,
-   "ma20_price": 78.95,
-   "circ_mv": 18.2,
-   "circ_mv_score_factor": 18.2,
-   "pe": 121.57,
-   "turnover_rate": null,
-   "amount": 26.0,
-   "q1_growth": 14.59,
-   "major_shareholder_ratio": 0.3,
-   "one_hand_shares": 429,
-   "per_hand_shares": 428.3216780769231,
-   "market": "深",
-   "total_score": 39,
-   "rating": "D",
-   "action": "回避",
-   "action_reason": "评分偏低，不建议参与",
-   "action_price": "买入≤69.12 | 卖出≥82.64 | 安全垫0.9%",
-   "score_details": {
-    "含权量评分": {
-     "score": 5,
-     "max": 30,
-     "factor": "3.11元"
-    },
-    "隐形流通量评分": {
-     "score": 4,
-     "max": 40,
-     "factor": "18.20亿"
-    },
-    "业绩评分": {
-     "score": 25,
-     "max": 40,
-     "factor": "Q1增长14.59%"
-    },
-    "潜伏期扣分": {
-     "score": 0,
-     "max": 0,
-     "factor": "未知"
-    },
-    "300/688折扣": {
-     "score": 0,
-     "max": 0,
-     "factor": "主板"
-    },
-    "PE扣分": {
-     "score": -5,
-     "max": 0,
-     "factor": "PE=121.57"
-    },
-    "行业加减分": {
-     "score": 0,
-     "max": 10,
-     "factor": "其他"
-    },
-    "市场热度": {
-     "score": 10,
-     "max": 10,
-     "factor": "成交26.0亿"
-    },
-    "行业热度": {
-     "score": 0,
-     "max": 5,
-     "factor": "其他"
-    }
-   },
-   "weighted_amount": 3.11,
-   "hidden_circulation": 18.2,
-   "total": 39,
-   "issue_amount": 26.0,
-   "safety_pct": 0.9,
-   "per_share_allotment": 2.3347
   },
   {
    "stock_code": "688720",
