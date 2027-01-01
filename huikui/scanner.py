@@ -39,11 +39,15 @@ import httpx
 _CST = timezone(timedelta(hours=8))
 
 # _CST 定义后计算（见上）：
-# 只收录最近 N 天内的活动（含当天）。过期信息对股东已无意义，
-# 因此不保留历史，扫描/推送/快照/页面统一按此滚动窗口截取，
-# 在 Actions 的 UTC 环境下也按北京时间换算，避免早/晚一天。
-LOOKBACK_DAYS = 7
+# 扫描候选/推送的公告日期回溯窗口（含当天）。股东回馈活动公告后往往持续
+# 数周甚至 1~2 个月（如双塔食品 2026-12-15 公告、活动到 2027-01-31），
+# 因此扫描回溯放宽到 60 天，避免活动仍在进行就被漏掉或无法补回。
+# 页面/快照是否保留则按每条活动的截止日判断（见 is_event_active）。
+LOOKBACK_DAYS = 60
 MIN_NOTICE_DATE = (datetime.now(_CST) - timedelta(days=LOOKBACK_DAYS - 1)).strftime("%Y-%m-%d")
+
+# 未写明活动截止日的记录，按公告日保留的天数（含公告当天）
+EVENT_KEEP_DAYS = 30
 
 
 def _epoch_to_cn_date(sec: float) -> str:
@@ -83,10 +87,10 @@ OLD_STOP = 5
 SCAN_PAGE_LIMIT = 300
 # 首次无游标/回扫时最多扫描页数（尽力覆盖列表接口可达窗口，约一个月）
 INITIAL_PAGE_LIMIT = 1000
-# 拉页并发数（列表接口轻量，6 路并发即可显著提速，又不会触发限流）
-FEED_CONCURRENCY = 6
-# 连续空页数达到该值才认为数据到底（容忍单页偶发失败）
-EMPTY_STOP = 3
+# 拉页并发数：过高会被东财限流返回空页，4 路并发可稳定扫完整个回看窗口
+FEED_CONCURRENCY = 4
+# 连续空页数达到该值才认为数据到底（容忍偶发限流/单页失败）
+EMPTY_STOP = 8
 
 
 # ---------------- 文本/日期工具 ----------------
@@ -242,12 +246,63 @@ def parse_requirement(text: str) -> str:
     return ""
 
 
+_DATE_TOKEN = r"(?:19|20)\d{2}\s*[年./\-]\s*\d{1,2}\s*[月./\-]\s*\d{1,2}\s*日?"
+_DATE_RANGE_RE = re.compile(
+    r"(?P<d1>" + _DATE_TOKEN + r")\s*(?:\d{1,2}\s*[:：]\s*\d{2})?\s*"
+    r"(?:至|到|—|–|－|~|～)\s*(?P<d2>" + _DATE_TOKEN + r")"
+)
+_ACTIVITY_CTX = ["活动时间", "活动期间", "活动周期", "活动日期", "活动期",
+                 "申领时间", "申请时间", "参与时间", "兑换时间", "有效期",
+                 "活动申请"]
+
+
+def parse_end_date(text: str) -> str:
+    """抽取活动截止日（活动时间/申领期间等「起始 至 截止」中的截止日）。"""
+    if not text:
+        return ""
+    text = _clean(text)
+    for m in _DATE_RANGE_RE.finditer(text):
+        ctx = text[max(0, m.start() - 80):m.start()]
+        if any(k in ctx for k in _ACTIVITY_CTX) or ("活动" in ctx and "时间" in ctx):
+            d = norm_date(m.group("d2"))
+            if d:
+                return d
+    return ""
+
+
 def parse_fields(title: str, body: str) -> dict:
     return {
         "shares": parse_shares(body),
         "reward": parse_reward(body),
         "requirement": parse_requirement(body),
+        "end_date": parse_end_date(body),
     }
+
+
+def _today_cn() -> str:
+    return datetime.now(_CST).strftime("%Y-%m-%d")
+
+
+def event_end_date(e: dict) -> str:
+    """记录的失效日：优先活动截止日，否则公告日 + EVENT_KEEP_DAYS - 1 天。"""
+    end = (e.get("end_date") or "")[:10]
+    if end:
+        return end
+    notice = (e.get("notice_date") or "")[:10]
+    if not notice:
+        return ""
+    try:
+        d = datetime.strptime(notice, "%Y-%m-%d") + timedelta(days=EVENT_KEEP_DAYS - 1)
+        return d.strftime("%Y-%m-%d")
+    except Exception:
+        return notice
+
+
+def is_event_active(e: dict, today: str | None = None) -> bool:
+    """活动是否仍在展示期（含截止日当天，按北京时间）。"""
+    today = today or _today_cn()
+    end = event_end_date(e)
+    return bool(end) and end >= today
 
 
 # ---------------- 东财公告抓取 ----------------
@@ -404,6 +459,7 @@ def build_event(item: dict) -> dict | None:
         "shares": fields.get("shares", ""),
         "reward": fields.get("reward", ""),
         "requirement": fields.get("requirement", ""),
+        "end_date": fields.get("end_date", ""),
         "link": (f"https://data.eastmoney.com/notices/detail/"
                  f"{item['code']}/{item['art_code']}.html"),
         "pdf": detail.get("pdf", ""),
@@ -433,7 +489,8 @@ CNINFO_HEADERS = {
 
 # 全文检索关键词：接口在「标题 + 正文」上做匹配，可捞到标题不含「股东」的活动
 CNINFO_KEYWORDS = ["股东回馈", "回馈股东", "股东福利", "股东专享",
-                   "股东感恩回馈", "股东答谢", "股东礼遇", "持股有礼"]
+                   "股东感恩回馈", "股东答谢", "股东礼遇", "持股有礼",
+                   "股东品鉴"]
 CNINFO_PAGE_SIZE = 30
 # 单关键词最多翻页数（防异常失控；实测全量约 5 页）
 CNINFO_PAGE_LIMIT = 20
@@ -567,6 +624,7 @@ def build_cninfo_event(item: dict) -> dict | None:
         "shares": fields.get("shares", ""),
         "reward": fields.get("reward", ""),
         "requirement": fields.get("requirement", ""),
+        "end_date": fields.get("end_date", ""),
         "link": item["link"],
         "pdf": item.get("pdf", ""),
         "created_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -737,6 +795,7 @@ def build_wechat_event(item: dict) -> dict | None:
         "shares": fields.get("shares", ""),
         "reward": reward,
         "requirement": fields.get("requirement", ""),
+        "end_date": fields.get("end_date", ""),
         "link": item.get("link", ""),
         "pdf": "",
         "created_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -884,6 +943,7 @@ def build_website_event(item: dict) -> dict | None:
         "shares": "",
         "reward": "",
         "requirement": "",
+        "end_date": "",
         "link": item.get("link") or "",
         "pdf": "",
         "created_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),

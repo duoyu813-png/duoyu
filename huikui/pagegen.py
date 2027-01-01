@@ -1,7 +1,8 @@
 """股东回馈活动 · 静态看板页生成器
 
 生成 dist/huikui.html：自包含原生 JS 页面（排序/年份过滤/搜索），数据内嵌。
-收录当年全部活动：排序 / 公司(代码) / 发布公告时间 / 股数要求 /
+保留仍在活动期内的记录（按活动截止日，未写明截止日的保留近 EVENT_KEEP_DAYS 天）：
+排序 / 公司(代码) / 发布公告时间 / 活动截止 / 股数要求 /
 回馈内容 / 股东要求 / 公告链接。
 """
 import json
@@ -9,7 +10,7 @@ import os
 import time
 from datetime import datetime, timedelta, timezone
 
-from .scanner import MIN_NOTICE_DATE
+from .scanner import EVENT_KEEP_DAYS, is_event_active
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(BASE, "dist")
@@ -68,6 +69,7 @@ def _clean_event(e: dict) -> dict:
         "shares": str(e.get("shares") or ""),
         "reward": str(e.get("reward") or ""),
         "requirement": str(e.get("requirement") or ""),
+        "end_date": str(e.get("end_date") or ""),
         "link": str(e.get("link") or "#"),
         "pdf": str(e.get("pdf") or ""),
     }
@@ -86,7 +88,8 @@ def build_page(events: list[dict], now: str, year: str, total_all: int) -> str:
         span = f"{years[0]} 年"
     else:
         span = "暂无数据"
-    sub = (f"共 {n} 条 · 覆盖 {span}（仅保留近一周新增，过期自动移除） · "
+    sub = (f"共 {n} 条 · 覆盖 {span}（保留进行中的活动，活动截止后自动移除；"
+           f"未写明截止日的保留近 {EVENT_KEEP_DAYS} 天） · "
            f"数据源：东方财富公告 · 巨潮资讯 · 上市公司官网 · "
            f"字段为自动解析（仅供参考，不构成投资建议）")
     ts = now
@@ -111,7 +114,7 @@ __CSS__
     <input class="search" id="q" placeholder="搜公司/代码/标题">
   </div>
   <div class="card"><div id="wrap"></div></div>
-  <p class="sub" style="text-align:center;margin-top:14px">发现方式：自动扫描东方财富全市场公告 + 巨潮资讯全文检索 + 上市公司官网关注清单，命中「股东回馈/回馈股东/股东福利/股东专享/感恩回馈」等关键词即收录并推送微信「股东回馈活动」（仅保留近一周新增）</p>
+  <p class="sub" style="text-align:center;margin-top:14px">发现方式：自动扫描东方财富全市场公告 + 巨潮资讯全文检索 + 上市公司官网关注清单，命中「股东回馈/回馈股东/股东福利/股东专享/感恩回馈」等关键词即收录并推送微信「股东回馈活动」（活动结束自动下架）</p>
 </div>
 <script>
 var DATA = __DATA__;
@@ -147,7 +150,7 @@ function view(){
   });
   if(!list.length){ document.getElementById("wrap").innerHTML="<div class='empty'>该年份暂无股东回馈活动</div>"; return; }
   var SRC = {eastmoney:"东财公告", auto:"东财公告", cninfo:"巨潮资讯", website:"官网", wechat:"公众号", seed:"手动补充"};
-  var cols = [["seq","排序"],["name","公司（代码）"],["notice_date","发布公告时间"],["source","来源"],["shares","股数要求"],["reward","回馈内容"],["requirement","股东要求"],["","公告链接"]];
+  var cols = [["seq","排序"],["name","公司（代码）"],["notice_date","发布公告时间"],["end_date","活动截止"],["source","来源"],["shares","股数要求"],["reward","回馈内容"],["requirement","股东要求"],["","公告链接"]];
   var h = "<table><thead><tr>";
   cols.forEach(function(c){
     var k=c[0], l=c[1], arrow = k===sortField?("<span class='ic'>"+(sortDesc?"↓":"↑")+"</span>"):"";
@@ -161,6 +164,7 @@ function view(){
       "<td class='td-l'><div class='name'>"+esc(e.name)+"</div><div class='code'>"+esc(e.code)+"</div>"+
         "<div class='act-title' title='"+esc(e.title)+"'>"+esc(e.title)+"</div></td>"+
       "<td>"+fmt(esc(e.notice_date))+"</td>"+
+      "<td>"+fmt(esc(e.end_date))+"</td>"+
       "<td><span class='src'>"+(SRC[e.source]||esc(e.source||""))+"</span></td>"+
       "<td title='"+esc(e.shares)+"'><span class='cell td-l' style='max-width:140px'>"+fmt(esc(e.shares))+"</span></td>"+
       "<td title='"+esc(e.reward)+"'><span class='cell td-l'>"+fmt(esc(e.reward))+"</span></td>"+
@@ -266,7 +270,7 @@ def render(events_all: list[dict], now: str = "") -> None:
     seen = set()
     for e in events_all:
         date = (e.get("notice_date") or "")[:10]
-        if not date or date < MIN_NOTICE_DATE:
+        if not date or not is_event_active(e):
             continue
         key = e.get("id") or (str(e.get("code") or "") + "|" + date)
         if not key or key in seen:

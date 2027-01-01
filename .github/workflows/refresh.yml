@@ -22,6 +22,10 @@ on:
         description: '股东回馈活动：是否补扫历史公告(加大页数), 填 true'
         required: false
         default: 'false'
+      huikui_repush:
+        description: '股东回馈活动：把当前进行中的活动重新推送一次, 填 true'
+        required: false
+        default: 'false'
       rotation_force:
         description: '强制推送每周轮动(跳过交易日判定), 填 true'
         required: false
@@ -64,6 +68,9 @@ jobs:
             python huikui.py backfill || echo "huikui backfill failed, keeping last snapshot"
           else
             python huikui.py scan || echo "huikui scan failed, keeping last snapshot"
+          fi
+          if [ "${{ inputs.huikui_repush }}" == "true" ]; then
+            python huikui.py repush || echo "huikui repush failed"
           fi
 
       - name: Restore CB backtest history cache

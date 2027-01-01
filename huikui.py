@@ -5,6 +5,7 @@
                                数据源：东方财富公告 + 巨潮资讯全文检索 + 上市公司官网关注清单
   python huikui.py backfill    加大扫描页数补历史（东财列表接口可达的近月窗口）
   python huikui.py gen         仅用本地快照+种子数据重新生成页面（无网络）
+  python huikui.py repush      把当前仍在活动期内的记录重新推送一次
   python huikui.py test <art_code> [code] [title]
                                用指定公告 art_code 实测解析效果（本地验证用）
 
@@ -22,6 +23,7 @@ import asyncio
 import json
 import os
 import sys
+import time
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, BASE)
@@ -61,6 +63,7 @@ def _norm_seed(e: dict) -> dict:
         "shares": str(e.get("shares") or ""),
         "reward": str(e.get("reward") or ""),
         "requirement": str(e.get("requirement") or ""),
+        "end_date": str(e.get("end_date") or "")[:10],
         "link": str(e.get("link") or ""),
         "pdf": str(e.get("pdf") or ""),
         "created_at": str(e.get("created_at") or ""),
@@ -86,30 +89,41 @@ def _pair_key(e: dict) -> tuple | None:
 
 
 def _push_event(ev: dict) -> bool:
-    """PushPlus 推送一条股东回馈活动（标题固定为「多鱼推送—股东回馈活动」）。"""
+    """PushPlus 推送一条股东回馈活动（标题带公司名/代码，避免多次推送同名被折叠）。"""
     try:
         from notify import _send
     except Exception as e:
         print(f"[huikui] 无法导入推送模块: {e}")
         return False
+    name = ev.get("name") or "-"
+    code = ev.get("code") or "-"
+    title = f"股东回馈活动·{name}({code})"
     lines = [
         "## 股东回馈活动",
-        f"- **公司**：{ev.get('name') or '-'}（{ev.get('code') or '-'}）",
+        f"- **公司**：{name}（{code}）",
         f"- **公告时间**：{(ev.get('notice_date') or '')[:10]}",
         f"- **活动标题**：{ev.get('title') or '-'}",
         f"- **股数要求**：{ev.get('shares') or '见公告原文'}",
         f"- **股东要求**：{ev.get('requirement') or '见公告原文'}",
         f"- **回馈内容**：{ev.get('reward') or '见公告原文'}",
+        f"- **活动截止**：{ev.get('end_date') or '见公告原文'}",
         f"- **公告链接**：{ev.get('link') or '-'}",
         "",
-        "> 近一周股东回馈活动见网站「股东回馈活动」板块（自动扫描 + 自动解析，仅供参考）",
+        "> 进行中的股东回馈活动见网站「股东回馈活动」板块（自动扫描 + 自动解析，仅供参考）",
     ]
-    return _send("股东回馈活动", "\n".join(lines))
+    content = "\n".join(lines)
+    for attempt in range(1, 3):
+        if _send(title, content):
+            return True
+        print(f"[huikui] 推送失败，重试 {attempt}/2：{name}({code})")
+        time.sleep(2)
+    return False
 
 
 def _key_state(store: dict) -> str:
     return json.dumps({"events": store.get("events") or [],
-                       "scan": store.get("scan") or {}}, ensure_ascii=False)
+                       "scan": store.get("scan") or {},
+                       "handled": store.get("handled") or {}}, ensure_ascii=False)
 
 
 def cmd_scan(backfill: bool = False) -> int:
@@ -120,13 +134,21 @@ def cmd_scan(backfill: bool = False) -> int:
     if not isinstance(seeds, dict) or "events" not in seeds:
         seeds = {"events": []}
 
-    cursor = {} if backfill else (store.get("scan") or {})
+    # 已确认过期/处理过的候选 id（避免每次扫描重复下载解析巨潮 PDF）
+    handled = {str(k): str(v or "") for k, v in (store.get("handled") or {}).items()
+               if str(v or "")[:10] >= scanner.MIN_NOTICE_DATE}
+
+    prev_scan = dict(store.get("scan") or {})
+    cursor = {} if backfill else prev_scan
     page_limit = (scanner.INITIAL_PAGE_LIMIT if backfill
                   else (scanner.SCAN_PAGE_LIMIT if cursor.get("last_date")
                         else scanner.INITIAL_PAGE_LIMIT))
 
     mode = "回扫(补历史)" if backfill else "增量扫描"
     matched, new_cursor = asyncio.run(scanner.scan_feed(cursor, page_limit=page_limit))
+    # 回扫/拉页失败时不要把已有游标清空，避免下次退化为全量重扫
+    if not (new_cursor or {}).get("last_date"):
+        new_cursor = prev_scan
     print(f"[huikui] {mode}完成：标题候选 {len(matched)} 条，游标 last_date={new_cursor.get('last_date') or '-'}")
 
     known_ids = {str(e.get("id")) for e in (store.get("events") or [])}
@@ -166,7 +188,8 @@ def cmd_scan(backfill: bool = False) -> int:
         cn_candidates = []
     to_build = []
     for it in cn_candidates:
-        if ("cninfo:" + it["announcementId"]) in known_ids:
+        cid = "cninfo:" + it["announcementId"]
+        if cid in known_ids or cid in handled:
             continue
         pk = (str(it.get("code") or ""), (it.get("notice_date") or "")[:10])
         if pk[0] and pk[1] and pk in known_keys:
@@ -204,17 +227,28 @@ def cmd_scan(backfill: bool = False) -> int:
     else:
         print("[huikui] 公众号源已关闭（仅使用东财/巨潮官方公告）")
 
+    # 仅保留仍在活动期内的新记录（避免回扫把已结束的历史活动重新收录/推送）
+    expired = [e for e in new_events if not scanner.is_event_active(e)]
+    if expired:
+        print(f"[huikui] 过滤掉 {len(expired)} 条已结束活动")
+        for e in expired:
+            handled[str(e.get("id") or "")] = str(e.get("notice_date") or "")[:10]
+        new_events = [e for e in new_events if scanner.is_event_active(e)]
+
     # 新的在前，推送优先推最近的活动
     new_events.sort(key=lambda e: e.get("notice_date") or "", reverse=True)
 
-    # 只保留 MIN_NOTICE_DATE（含）起的活动，顺带裁剪旧快照
+    # 保留仍在活动期内的记录（按活动截止日；无截止日的保留近 EVENT_KEEP_DAYS 天）
     prev_events = store.get("events") or []
-    kept = [e for e in prev_events
-            if (e.get("notice_date") or "")[:10] >= scanner.MIN_NOTICE_DATE]
+    kept = [e for e in prev_events if scanner.is_event_active(e)]
     if len(kept) != len(prev_events):
-        print(f"[huikui] 裁剪掉 {len(prev_events) - len(kept)} 条早于 {scanner.MIN_NOTICE_DATE} 的旧记录")
+        print(f"[huikui] 裁剪掉 {len(prev_events) - len(kept)} 条已过期活动记录")
+        for e in prev_events:
+            if not scanner.is_event_active(e):
+                handled[str(e.get("id") or "")] = str(e.get("notice_date") or "")[:10]
     store["events"] = kept
     store["scan"] = new_cursor
+    store["handled"] = {k: v for k, v in handled.items() if k}
 
     if new_events:
         print(f"[huikui] 新收录 {len(new_events)} 条")
@@ -224,6 +258,8 @@ def cmd_scan(backfill: bool = False) -> int:
         for i, ev in enumerate(new_events[:MAX_PUSH_PER_RUN], 1):
             ok = _push_event(ev)
             print(f"[huikui] 推送 {i}/{min(len(new_events), MAX_PUSH_PER_RUN)} -> {'成功' if ok else '跳过'}")
+            if i < min(len(new_events), MAX_PUSH_PER_RUN):
+                time.sleep(1.5)
         if len(new_events) > MAX_PUSH_PER_RUN:
             print(f"[huikui] 其余 {len(new_events) - MAX_PUSH_PER_RUN} 条不再逐条推送，见网站板块")
 
@@ -249,6 +285,30 @@ def cmd_gen() -> int:
         seeds = {"events": []}
     pagegen.render(_all_events(store, seeds))
     return 0
+
+
+def cmd_repush() -> int:
+    store = _load(LAST_EVENTS)
+    seeds = _load(SEEDS)
+    if not isinstance(store, dict):
+        store = {"events": []}
+    if not isinstance(seeds, dict):
+        seeds = {"events": []}
+    events = [e for e in _all_events(store, seeds) if scanner.is_event_active(e)]
+    events.sort(key=lambda e: e.get("notice_date") or "", reverse=True)
+    if not events:
+        print("[huikui] 当前没有进行中的活动可推送")
+        return 0
+    ok = 0
+    for i, ev in enumerate(events, 1):
+        sent = _push_event(ev)
+        if sent:
+            ok += 1
+        print(f"[huikui] 重新推送 {i}/{len(events)} {ev.get('name')}({ev.get('code')}) -> {'成功' if sent else '失败'}")
+        if i < len(events):
+            time.sleep(1.5)
+    print(f"[huikui] 重新推送完成：{ok}/{len(events)}")
+    return 0 if ok == len(events) else 1
 
 
 def cmd_test(art_code: str, code: str = "", title: str = "") -> int:
@@ -278,6 +338,8 @@ def main() -> int:
         return cmd_scan(backfill=True)
     if mode == "gen":
         return cmd_gen()
+    if mode == "repush":
+        return cmd_repush()
     if mode == "test":
         return cmd_test(*args[1:])
     print(__doc__)
